@@ -84,6 +84,10 @@
     .acts button{background:transparent;color:var(--accent);border:1px solid #2f4d42;border-radius:5px;
       padding:3px 8px;font-size:10.5px}
     .acts button:hover{background:#1e2a26}
+    #langrow button{background:transparent;color:var(--fg3);border:1px solid var(--line);
+      border-radius:6px;padding:3px 9px;font-size:11px;font-family:inherit}
+    #langrow button:hover{color:var(--fg);background:#1e222a}
+    #langrow button.on{background:var(--accent);color:#0d2820;border-color:var(--accent);font-weight:600}
     #ask{border-top:1px solid var(--line);padding:11px 12px;display:flex;gap:7px}
     #q{flex:1;background:#0f1216;border:1px solid var(--line);border-radius:7px;color:var(--fg);
       padding:8px 10px;font-size:12.5px;font-family:inherit;resize:none;height:58px;line-height:1.45}
@@ -103,7 +107,8 @@
     <div id="phead">
       <h2>Ask the cell</h2>
       <p>Answers come only from four process cards and the 3,494 ingredients in the model.</p>
-      <p id="mode" style="margin-top:5px;color:var(--fg3)">checking what this page can do…</p>
+      <div id="langrow" style="display:flex;gap:4px;margin-top:9px"></div>
+      <p id="mode" style="margin-top:7px;color:var(--fg3)">checking what this page can do…</p>
     </div>
     <div id="log"></div>
     <div class="chips" id="chips"></div>
@@ -131,19 +136,119 @@ const bootbar = document.getElementById('bootbar');
 const step = (msg, pct) => { bootmsg.textContent = msg; bootbar.style.width = pct + '%'; };
 
 // ---------------------------------------------------------------- data
-let CORPUS, CARDS, CHUNKS, INVERTED, BY_ID = new Map();
+const LANGS = ['en', 'es', 'pt'];
+let LANG = 'en';
+try {
+  const saved = localStorage.getItem('vcell-lang');
+  const guess = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  LANG = LANGS.includes(saved) ? saved : (LANGS.includes(guess) ? guess : 'en');
+} catch (e) { /* storage can be unavailable; English is a fine default */ }
+
+const corpusFile = l => l === 'en' ? '../index/corpus.json' : `../index/corpus.${l}.json`;
+
+let CORPUS, CARDS, CHUNKS, INVERTED, STOPSET = new Set(), BRIDGE = {}, BY_ID = new Map();
+
+async function loadCorpus(lang) {
+  const c = await fetch(corpusFile(lang)).then(r => r.json());
+  CORPUS = c; CHUNKS = c.chunks; INVERTED = c.inverted;
+  STOPSET = new Set(c.stop || []);
+  BRIDGE = c.bridge || {};
+  BY_ID = new Map();
+  for (const ch of CHUNKS) if (ch.kind === 'ingredient') BY_ID.set(ch.id, ch);
+}
+
 try {
   step('loading the model…', 15);
-  const [c, k] = await Promise.all([
-    fetch('../index/corpus.json').then(r => r.json()),
-    fetch('../index/cards.json').then(r => r.json())
-  ]);
-  CORPUS = c; CARDS = k; CHUNKS = c.chunks; INVERTED = c.inverted;
-  for (const ch of CHUNKS) if (ch.kind === 'ingredient') BY_ID.set(ch.id, ch);
+  const [, k] = await Promise.all([loadCorpus(LANG), fetch('../index/cards.json').then(r => r.json())]);
+  CARDS = k;
 } catch (e) {
   bootmsg.textContent = 'could not load the data files: ' + e.message;
   throw e;
 }
+
+// ---------------------------------------------------------------- interface strings
+const UI = {
+  en: {
+    title: 'Ask the cell',
+    sub: 'Answers come only from four process cards and the 3,494 ingredients in the model.',
+    placeholder: 'How does the cell divide?', send: 'Ask', thinking: 'Thinking…',
+    modeClaude: 'Claude is answering — written for your question, from the cards and records.',
+    modeOffline: 'Offline mode — answers assembled from the cards. No account needed.',
+    checking: 'checking what this page can do…',
+    from: 'answered from:', draft: 'draft, not yet reviewed',
+    record: 'ingredient record', records: 'ingredient records',
+    walk: '▸ walk through it in the cell', more: '+ more detail', less: '− less',
+    hint: 'drag to orbit · scroll to zoom · click a legend row to isolate',
+    compartments: 'Compartments', clear: 'clear', cut: 'cut',
+    views: {whole: 'whole', nucleoid: 'nucleoid', midcell: 'midcell', membrane: 'envelope'},
+    comps: {cytoplasm: 'cytoplasm', nucleoid: 'nucleoid', 'inner membrane': 'inner membrane',
+            periplasm: 'periplasm', 'outer membrane': 'outer membrane', extracellular: 'extracellular'},
+    hasNo: 'E. coli has no', instead: 'What it has instead.',
+    nothing: "I don't have anything on that in this model.",
+    covered: 'The processes covered are',
+    alsoAsk: 'You can also ask about any of the 3,494 molecules by gene name.',
+    rateLimited: 'Rate limited by Claude, so this answer was assembled from the card instead.',
+    intro: "Ask me how something in this cell works. Every molecule you see is placed from the real model: **6.7 million molecules**, **3,494 species**, with measured copy numbers and real radii.\n\nI answer only from four process cards and the ingredient records — if something isn't in there, I'll say so rather than guess.",
+    caveat: 'Preview build. The four cards were drafted by Claude and have not been checked against their sources yet, so treat the biology as provisional.',
+    chips: ['How does the cell divide?', 'What is a nucleosome?', 'How is the DNA copied?',
+            'What does EF-Tu do?', "What's in the periplasm?", 'How many ribosomes are there?'],
+    molecules: 'molecules in the cell', drawn: 'drawn', speciesWord: 'species', beads: 'DNA beads'
+  },
+  es: {
+    title: 'Pregúntale a la célula',
+    sub: 'Las respuestas salen solo de cuatro fichas de procesos y de los 3.494 ingredientes del modelo.',
+    placeholder: '¿Cómo se divide la célula?', send: 'Preguntar', thinking: 'Pensando…',
+    modeClaude: 'Responde Claude: escrito para tu pregunta, a partir de las fichas y los registros.',
+    modeOffline: 'Modo sin conexión: respuestas armadas desde las fichas. No hace falta cuenta.',
+    checking: 'comprobando qué puede hacer esta página…',
+    from: 'respuesta tomada de:', draft: 'borrador, sin revisar todavía',
+    record: 'registro de ingrediente', records: 'registros de ingredientes',
+    walk: '▸ recorrerlo paso a paso en la célula', more: '+ más detalle', less: '− menos',
+    hint: 'arrastra para girar · rueda para acercar · haz clic en la leyenda para aislar',
+    compartments: 'Compartimentos', clear: 'limpiar', cut: 'corte',
+    views: {whole: 'completa', nucleoid: 'nucleoide', midcell: 'centro', membrane: 'envoltura'},
+    comps: {cytoplasm: 'citoplasma', nucleoid: 'nucleoide', 'inner membrane': 'membrana interna',
+            periplasm: 'periplasma', 'outer membrane': 'membrana externa', extracellular: 'extracelular'},
+    hasNo: 'E. coli no tiene', instead: 'Lo que tiene en su lugar.',
+    nothing: 'No tengo nada sobre eso en este modelo.',
+    covered: 'Los procesos cubiertos son',
+    alsoAsk: 'También puedes preguntar por cualquiera de las 3.494 moléculas usando el nombre del gen.',
+    rateLimited: 'Límite de uso de Claude alcanzado, así que esta respuesta se armó desde la ficha.',
+    intro: 'Pregúntame cómo funciona algo de esta célula. Cada molécula que ves está colocada a partir del modelo real: **6,7 millones de moléculas**, **3.494 especies**, con números de copia medidos y radios reales.\n\nSolo respondo desde cuatro fichas de procesos y los registros de ingredientes; si algo no está ahí, lo digo en vez de inventarlo.',
+    caveat: 'Versión preliminar. Las cuatro fichas las redactó Claude y aún no se han contrastado con sus fuentes, así que trata la biología como provisional.',
+    chips: ['¿Cómo se divide la célula?', '¿Qué es un nucleosoma?', '¿Cómo se copia el ADN?',
+            '¿Qué hace EF-Tu?', '¿Qué hay en el periplasma?', '¿Cuántos ribosomas hay?'],
+    molecules: 'moléculas en la célula', drawn: 'dibujadas', speciesWord: 'especies', beads: 'cuentas de ADN'
+  },
+  pt: {
+    title: 'Pergunte à célula',
+    sub: 'As respostas vêm apenas de quatro fichas de processos e dos 3.494 ingredientes do modelo.',
+    placeholder: 'Como a célula se divide?', send: 'Perguntar', thinking: 'Pensando…',
+    modeClaude: 'Quem responde é o Claude: escrito para a sua pergunta, a partir das fichas e dos registros.',
+    modeOffline: 'Modo sem conexão: respostas montadas a partir das fichas. Não precisa de conta.',
+    checking: 'verificando o que esta página pode fazer…',
+    from: 'resposta tirada de:', draft: 'rascunho, ainda não revisado',
+    record: 'registro de ingrediente', records: 'registros de ingredientes',
+    walk: '▸ percorrer passo a passo na célula', more: '+ mais detalhe', less: '− menos',
+    hint: 'arraste para girar · role para aproximar · clique na legenda para isolar',
+    compartments: 'Compartimentos', clear: 'limpar', cut: 'corte',
+    views: {whole: 'inteira', nucleoid: 'nucleoide', midcell: 'meio', membrane: 'envelope'},
+    comps: {cytoplasm: 'citoplasma', nucleoid: 'nucleoide', 'inner membrane': 'membrana interna',
+            periplasm: 'periplasma', 'outer membrane': 'membrana externa', extracellular: 'extracelular'},
+    hasNo: 'A E. coli não tem', instead: 'O que ela tem no lugar.',
+    nothing: 'Não tenho nada sobre isso neste modelo.',
+    covered: 'Os processos cobertos são',
+    alsoAsk: 'Você também pode perguntar sobre qualquer uma das 3.494 moléculas pelo nome do gene.',
+    rateLimited: 'Limite de uso do Claude atingido, então esta resposta foi montada a partir da ficha.',
+    intro: 'Pergunte como alguma coisa funciona nesta célula. Cada molécula que você vê vem do modelo real: **6,7 milhões de moléculas**, **3.494 espécies**, com números de cópia medidos e raios reais.\n\nSó respondo a partir de quatro fichas de processos e dos registros de ingredientes; se algo não estiver ali, eu digo em vez de inventar.',
+    caveat: 'Versão preliminar. As quatro fichas foram redigidas pelo Claude e ainda não foram conferidas com suas fontes, então trate a biologia como provisória.',
+    chips: ['Como a célula se divide?', 'O que é um nucleossomo?', 'Como o DNA é copiado?',
+            'O que faz a EF-Tu?', 'O que há no periplasma?', 'Quantos ribossomos existem?'],
+    molecules: 'moléculas na célula', drawn: 'desenhadas', speciesWord: 'espécies', beads: 'contas de DNA'
+  }
+};
+const t = () => UI[LANG] || UI.en;
+const LANG_NAMES = {en: 'English', es: 'Español', pt: 'Português'};
 
 // ---------------------------------------------------------------- cell geometry (nm)
 const R = 400, L = 1400, HALF = L / 2, TIP = HALF + R;
@@ -476,14 +581,10 @@ window.vcell = {
 // Query-side stop words. Longer than the index's, on purpose: question words like
 // "many" and "long" are not search terms, and E. coli has genes literally spelled
 // manY and lonG that would otherwise win every "how many" question.
-const STOP = new Set(('a an and are as at be by for from has have in is it its of on or that the to with '
-  + 'this these those was were will can could which what how why when where who whom whose do does '
-  + 'many much big long there about into make makes made work works happen happens inside tell me '
-  + 'explain show give between like some any more most other same each').split(/\s+/));
-
-// The index stores singulars ("ribosome"), learners type plurals ("ribosomes").
+// Stop list and term bridge come from the corpus file, so each language brings its own.
 function variants(t) {
   const out = [t];
+  if (BRIDGE[t]) out.push(BRIDGE[t]);
   if (t.endsWith('ies') && t.length > 4) out.push(t.slice(0, -3) + 'y');
   else if (t.endsWith('es') && t.length > 3) out.push(t.slice(0, -2));
   if (t.endsWith('s') && t.length > 3) out.push(t.slice(0, -1));
@@ -491,7 +592,8 @@ function variants(t) {
   return out;
 }
 
-const tok = s => (s || '').toLowerCase().match(/[a-z0-9]+/g)?.filter(t => !STOP.has(t) && t.length > 1) || [];
+const tok = s => (s || '').toLowerCase().match(/[a-z0-9áéíóúüñãõâêôçà]+/g)
+  ?.filter(x => !STOPSET.has(x) && x.length > 1) || [];
 
 function search(query, kind = 'any', limit = 6) {
   const terms = tok(query);
@@ -561,13 +663,14 @@ function provenance(el, cardIds, ingIds) {
     const c = CARDS[id];
     if (!c) continue;
     const draft = c.review && c.review.status !== 'reviewed';
-    bits.push(`<b>${esc(c.title)}</b>` + (draft ? ' <span class="draft">· draft, not yet reviewed</span>' : ''));
+    const title = (LANG !== 'en' && (c.i18n || {})[LANG] || {}).title || c.title;
+    bits.push(`<b>${esc(title)}</b>` + (draft ? ` <span class="draft">· ${esc(t().draft)}</span>` : ''));
   }
-  if (ingIds.length) bits.push(`${ingIds.length} ingredient record${ingIds.length > 1 ? 's' : ''}`);
+  if (ingIds.length) bits.push(`${ingIds.length} ${ingIds.length > 1 ? t().records : t().record}`);
   if (!bits.length) return;
   const d = document.createElement('div');
   d.className = 'src';
-  d.innerHTML = 'answered from: ' + bits.join(' · ');
+  d.innerHTML = esc(t().from) + ' ' + bits.join(' · ');
   el.appendChild(d);
 
   if (cardIds.length) {
@@ -576,13 +679,13 @@ function provenance(el, cardIds, ingIds) {
       const acts = document.createElement('div');
       acts.className = 'acts';
       const b = document.createElement('button');
-      b.textContent = '▸ walk through it in the cell';
+      b.textContent = t().walk;
       b.onclick = () => window.vcell.playSteps(card.id);
       acts.appendChild(b);
       for (const r of (card.related || []).slice(0, 2)) {
         if (!CARDS[r]) continue;
         const rb = document.createElement('button');
-        rb.textContent = CARDS[r].title;
+        rb.textContent = (LANG !== 'en' && (CARDS[r].i18n || {})[LANG] || {}).title || CARDS[r].title;
         rb.onclick = () => ask(CARDS[r].title);
         acts.appendChild(rb);
       }
@@ -678,9 +781,8 @@ let sampler = null, history = [];
 function setMode(withClaude) {
   const el = document.getElementById('mode');
   if (!el) return;
-  el.textContent = withClaude
-    ? 'Claude is answering — written for your question, from the cards and records.'
-    : 'Offline mode — answers assembled from the cards. No account needed.';
+  el.textContent = withClaude ? t().modeClaude : t().modeOffline;
+  el.dataset.claude = withClaude ? '1' : '0';
   el.style.color = withClaude ? 'var(--accent)' : 'var(--fg3)';
 }
 try {
@@ -704,38 +806,52 @@ function composeAnswer(question, hits) {
 
   if (!cardHit) {
     if (!ingHits.length) {
-      return {text: "I don't have anything on that in this model.\n\nThe processes covered are: "
-        + Object.values(CARDS).map(c => c.title).join('; ')
-        + ". You can also ask about any of the 3,494 molecules by gene name.",
-        cards: [], ings: [], detail: null};
+      const titles = Object.values(CARDS)
+        .map(c => (LANG !== 'en' && (c.i18n || {})[LANG] || {}).title || c.title).join('; ');
+      return {text: t().nothing + '\n\n' + t().covered + ': ' + titles + '. ' + t().alsoAsk,
+              cards: [], ings: [], detail: null};
     }
     return {text: ingHits.map(i => '**' + i.title + '**\n' + i.text).join('\n\n'),
             cards: [], ings: ingHits.map(i => i.id), detail: null};
   }
 
   const c = CARDS[cardHit.id];
+  const loc = LANG === 'en' ? null : (c.i18n || {})[LANG];
+  const L = {
+    summary: (loc && loc.summary) || c.summary,
+    key_points: (loc && loc.key_points) || c.key_points,
+    contrast: (loc && loc.contrast) || ((c.contrast || {}).explanation || '')
+  };
   const parts = [];
 
   // Did they ask using a eukaryotic word this card explicitly contrasts? If so that
   // is the real question, and answering it head-on beats reciting the summary.
-  const notIn = (c.contrast && c.contrast.not_in_ecoli) || [];
-  const term = notIn.find(t => q.includes(' ' + t.toLowerCase()) || q.includes(t.toLowerCase() + ' '));
-  if (term && c.contrast.explanation) {
-    parts.push('**E. coli has no ' + term + '.** ' + c.contrast.explanation);
-    parts.push('**What it has instead.** ' + c.summary);
+  // Match the eukaryotic term in the language the question was asked in, so the answer
+  // does not open with "E. coli no tiene nucleosome".
+  const notIn = (loc && loc.not_in_ecoli) || (c.contrast && c.contrast.not_in_ecoli) || [];
+  const term = notIn.find(x => q.includes(' ' + x.toLowerCase()) || q.includes(x.toLowerCase() + ' '))
+            || notIn.find(x => {
+                 const stem = x.toLowerCase().slice(0, Math.max(5, x.length - 2));
+                 return stem.length > 4 && q.includes(stem);
+               });
+  if (term && L.contrast) {
+    parts.push('**' + t().hasNo + ' ' + term + '.** ' + L.contrast);
+    parts.push('**' + t().instead + '** ' + L.summary);
   } else {
-    parts.push(c.summary);
+    parts.push(L.summary);
   }
 
-  parts.push(c.key_points.map(k => '- ' + k).join('\n'));
+  parts.push(L.key_points.map(k => '- ' + k).join('\n'));
 
   // If they named a molecule, give its measured numbers rather than leaving it general.
   // Match on a prefix, not a whole word: "how many ribosomes" must still find
   // the 'ribosome' record, and "porins" must find 'ompC'.
   const qTokens = new Set();
-  for (const t of (q.match(/[a-z0-9_]+/g) || [])) {
-    qTokens.add(t);
-    if (t.endsWith('s') && t.length > 3) qTokens.add(t.slice(0, -1));
+  for (const tk of (q.match(/[a-z0-9_áéíóúüñãõâêôçà]+/g) || [])) {
+    qTokens.add(tk);
+    if (tk.endsWith('s') && tk.length > 3) qTokens.add(tk.slice(0, -1));
+    // "ribossomos" must reach the ingredient whose id is "ribosome"
+    if (BRIDGE[tk]) qTokens.add(BRIDGE[tk]);
   }
   const named = ingHits.filter(i => {
     const id = i.id.toLowerCase();
@@ -746,12 +862,14 @@ function composeAnswer(question, hits) {
   if (named.length) {
     const block = named.map(i => '**' + i.title + '** — ' + i.text).join('\n\n');
     // A "how many" or "how big" question wants the number first, not a process summary.
-    if (/how many|how much|how big|copies|abundan|number of/.test(q)) parts.unshift(block);
+    const COUNT_Q = /how many|how much|how big|copies|abundan|number of|cu[aá]nt[oa]s?|qu[aá]nt[oa]s?|cu[aá]nto|copias|c[oó]pias|tama[nñ]o/;
+    if (COUNT_Q.test(q)) parts.unshift(block);
     else parts.push(block);
   }
 
+  // detail text has no translation yet, so it is only offered in English
   return {text: parts.join('\n\n'), cards: [c.id], ings: named.map(i => i.id),
-          detail: c.detail || null};
+          detail: LANG === 'en' ? (c.detail || null) : null};
 }
 
 function renderDetail(el, detail) {
@@ -760,7 +878,7 @@ function renderDetail(el, detail) {
   wrap.className = 'acts';
   const b = document.createElement('button');
   let open = false;
-  b.textContent = '+ more detail';
+  b.textContent = t().more;
   const body = document.createElement('div');
   body.style.display = 'none';
   body.style.marginTop = '9px';
@@ -768,7 +886,7 @@ function renderDetail(el, detail) {
   b.onclick = () => {
     open = !open;
     body.style.display = open ? 'block' : 'none';
-    b.textContent = open ? '- less' : '+ more detail';
+    b.textContent = open ? t().less : t().more;
   };
   wrap.appendChild(b);
   el.appendChild(wrap);
@@ -784,7 +902,7 @@ async function ask(question) {
 
   usedCards.clear(); usedIngredients.clear();
   const el = bubble('ai');
-  el.innerHTML = '<p style="color:var(--fg3)">Thinking…</p>';
+  el.innerHTML = '<p style="color:var(--fg3)">' + esc(t().thinking) + '</p>';
 
   const hits = search(question, 'any', 6);
   const top = hits.find(h => h.kind === 'card');
@@ -801,7 +919,8 @@ async function ask(question) {
 
     history.push({role: 'user', content: question});
     const input = [
-      {role: 'user', content: SYSTEM + '\n\n---\n\nLearner asks: ' + question}
+      {role: 'user', content: SYSTEM + (LANG_INSTRUCTION[LANG] || '')
+        + '\n\n---\n\nLearner asks: ' + question}
     ];
     for (let i = Math.max(0, history.length - 7); i < history.length - 1; i++) input.unshift(history[i]);
 
@@ -836,14 +955,94 @@ async function ask(question) {
 sendEl.onclick = () => ask(qEl.value);
 qEl.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(qEl.value); } };
 
-const CHIPS = ['How does the cell divide?', 'What is a nucleosome?', 'How is the DNA copied?',
-               'What does EF-Tu do?', "What's in the periplasm?", 'How many ribosomes are there?'];
 const chipsEl = document.getElementById('chips');
-for (const c of CHIPS) {
-  const b = document.createElement('button');
-  b.textContent = c;
-  b.onclick = () => ask(c);
-  chipsEl.appendChild(b);
+
+// Null-safe: the panel's markup changes often and a missing element should not take
+// the whole language switch down with it.
+const setText = (sel, v) => { const el = document.querySelector(sel); if (el) el.textContent = v; };
+
+function applyStrings() {
+  const T = t();
+  document.documentElement.lang = LANG;
+  setText('#phead h2', T.title);
+  setText('#phead p', T.sub);
+  if (qEl) qEl.placeholder = T.placeholder;
+  if (sendEl) sendEl.textContent = T.send;
+  setText('#hint', T.hint);
+  setText('#legend h1', T.compartments);
+  setText('#clearhl', T.clear);
+  const cutLabel = document.querySelector('#ctrls label');
+  if (cutLabel && cutLabel.firstChild) cutLabel.firstChild.textContent = T.cut + ' ';
+  document.querySelectorAll('#ctrls button[data-f]').forEach(b => {
+    b.textContent = T.views[b.dataset.f] || b.dataset.f;
+  });
+  document.querySelectorAll('#legendrows .lrow').forEach(r => {
+    if (r.lastChild) r.lastChild.textContent = T.comps[r.dataset.k] || r.dataset.k;
+  });
+  const modeEl = document.getElementById('mode');
+  if (modeEl) {
+    modeEl.textContent = modeEl.dataset.claude === undefined
+      ? T.checking : (modeEl.dataset.claude === '1' ? T.modeClaude : T.modeOffline);
+  }
+  setText('#stats',
+    `${fmtNum(totalCopies / 1e6, 1)} M ${T.molecules} · ${fmtNum(n, 0)} ${T.drawn} · `
+    + `${fmtNum(species.length, 0)} ${T.speciesWord} · ${fmtNum(DNA_N, 0)} ${T.beads}`);
+
+  chipsEl.innerHTML = '';
+  for (const c of T.chips) {
+    const b = document.createElement('button');
+    b.textContent = c;
+    b.onclick = () => ask(c);
+    chipsEl.appendChild(b);
+  }
+}
+
+const fmtNum = (x, places) => {
+  const str = places ? x.toFixed(places) : Math.round(x).toLocaleString('en-US');
+  return LANG === 'en' ? str
+    : (places ? str.replace('.', ',') : str.replace(/,/g, '.'));
+};
+
+const langRow = document.getElementById('langrow');
+function renderLangs() {
+  langRow.innerHTML = '';
+  for (const l of LANGS) {
+    const b = document.createElement('button');
+    b.textContent = LANG_NAMES[l];
+    b.className = l === LANG ? 'on' : '';
+    b.onclick = () => switchLang(l);
+    langRow.appendChild(b);
+  }
+}
+
+let switching = false;
+async function switchLang(l) {
+  if (l === LANG || switching) return;
+  switching = true;
+  const prev = LANG;
+  try {
+    await loadCorpus(l);
+    LANG = l;
+    try { localStorage.setItem('vcell-lang', l); } catch (e) {}
+    history.length = 0;
+    logEl.innerHTML = '';
+    applyStrings();
+    renderLangs();
+    showIntro();
+  } catch (e) {
+    LANG = prev;
+    await loadCorpus(prev).catch(() => {});
+  } finally { switching = false; }
+}
+
+function showIntro() {
+  const el = bubble('ai');
+  el.innerHTML = md(t().intro);
+  const note = document.createElement('div');
+  note.className = 'note';
+  note.style.marginTop = '9px';
+  note.textContent = t().caveat;
+  el.appendChild(note);
 }
 
 // ---------------------------------------------------------------- hud
@@ -851,6 +1050,7 @@ const legendRows = document.getElementById('legendrows');
 for (const k of COMP_KEYS) {
   const d = document.createElement('div');
   d.className = 'lrow';
+  d.dataset.k = k;
   const sw = document.createElement('span');
   sw.className = 'sw';
   sw.style.background = '#' + COMPARTMENTS[k].color.toString(16).padStart(6, '0');
@@ -865,9 +1065,7 @@ document.getElementById('cut').oninput = e =>
   setClip(-TIP + (e.target.value / 100) * (2 * TIP));
 setClip(DEFAULT_CLIP);
 
-document.getElementById('stats').textContent =
-  `${(totalCopies/1e6).toFixed(1)} M molecules in the cell · ${n.toLocaleString()} drawn · `
-  + `${species.length.toLocaleString()} species · ${DNA_N.toLocaleString()} DNA beads`;
+
 
 // ---------------------------------------------------------------- loop
 function resize() {
@@ -888,13 +1086,9 @@ function tick() {
 step('ready', 100);
 boot.remove();
 
-const intro = bubble('ai');
-intro.innerHTML = md("Ask me how something in this cell works. Every molecule you see is placed from the real model: **6.7 million molecules**, **3,494 species**, with measured copy numbers and real radii.\n\nI answer only from four process cards and the ingredient records — if something isn't in there, I'll say so rather than guess.");
-const n2 = document.createElement('div');
-n2.className = 'note';
-n2.style.marginTop = '9px';
-n2.textContent = 'Preview build. The four cards were drafted by Claude and have not been checked against their sources yet, so treat the biology as provisional.';
-intro.appendChild(n2);
+renderLangs();
+applyStrings();
+showIntro();
 
 tick();
 </script>

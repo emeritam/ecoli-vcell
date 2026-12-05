@@ -19,38 +19,62 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-CORPUS = HERE / "index" / "corpus.json"
-
-STOP = set("""a an and are as at be by for from has have in is it its of on or that the to with
-this these those was were will can could which what how why when where who whom whose do does""".split())
-
-
-def tokenize(text: str) -> list[str]:
-    return [t for t in re.findall(r"[a-z0-9]+", (text or "").lower())
-            if t not in STOP and len(t) > 1]
-
+def corpus_path(lang="en"):
+    return HERE / "index" / ("corpus.json" if lang == "en" else f"corpus.{lang}.json")
 
 class Index:
-    def __init__(self, path: Path = CORPUS):
+    """Mirrors the JavaScript in engine/preview: same stop list, same plural handling,
+    same term bridge, same card boost. Kept in Python so routing can be tested in CI
+    without a headless browser."""
+
+    def __init__(self, lang: str = "en"):
+        path = corpus_path(lang)
         data = json.loads(path.read_text(encoding="utf-8"))
+        self.lang = lang
         self.chunks = data["chunks"]
         self.inverted = data["inverted"]
+        self.stop = set(data.get("stop") or [])
+        self.bridge = data.get("bridge") or {}
         self.N = len(self.chunks)
 
+    def tokenize(self, text):
+        return [t for t in re.findall(r"[a-z0-9áéíóúüñãõâêôçà]+", (text or "").lower())
+                if t not in self.stop and len(t) > 1]
+
+    def variants(self, t):
+        out = [t]
+        if t in self.bridge:
+            out.append(self.bridge[t])
+        if t.endswith("ies") and len(t) > 4:
+            out.append(t[:-3] + "y")
+        elif t.endswith("es") and len(t) > 3:
+            out.append(t[:-2])
+        if t.endswith("s") and len(t) > 3:
+            out.append(t[:-1])
+        else:
+            out.append(t + "s")
+        return out
+
     def search(self, query: str, kind: str = "any", limit: int = 6) -> list[dict]:
-        terms = tokenize(query)
+        terms = self.tokenize(query)
         if not terms:
             return []
 
         scores: dict[int, float] = {}
         for t in terms:
-            postings = self.inverted.get(t)
-            if not postings:
-                continue
-            # idf: a term in half the corpus says almost nothing; a rare gene name says a lot
-            idf = math.log(1 + self.N / len(postings))
-            for i in postings:
-                scores[i] = scores.get(i, 0.0) + idf
+            seen = set()
+            for n, v in enumerate(self.variants(t)):
+                if v in seen:
+                    continue
+                seen.add(v)
+                postings = self.inverted.get(v)
+                if not postings:
+                    continue
+                # idf: a term in half the corpus says almost nothing; a rare gene name
+                # says a lot. A bridged or pluralised guess counts for less.
+                idf = math.log(1 + self.N / len(postings)) * (1.0 if n == 0 else 0.7)
+                for i in postings:
+                    scores[i] = scores.get(i, 0.0) + idf
 
         results = []
         for i, s in scores.items():
@@ -73,6 +97,32 @@ class Index:
                 for s, c in results[:limit]]
 
 
+SELFTESTS_ES = [
+    ("cómo se divide la célula", "binary-fission"),
+    ("fisión binaria", "binary-fission"),
+    ("mitosis", "binary-fission"),
+    ("qué es un nucleosoma", "nucleoid-organization"),
+    ("hay núcleo", "nucleoid-organization"),
+    ("histonas", "nucleoid-organization"),
+    ("cómo se copia el ADN", "dna-replication"),
+    ("fragmentos de Okazaki", "dna-replication"),
+    ("cómo se fabrican las proteínas", "transcription-translation"),
+    ("qué hace el ribosoma", "transcription-translation"),
+]
+
+SELFTESTS_PT = [
+    ("como a célula se divide", "binary-fission"),
+    ("fissão binária", "binary-fission"),
+    ("mitose", "binary-fission"),
+    ("o que é um nucleossomo", "nucleoid-organization"),
+    ("existe núcleo", "nucleoid-organization"),
+    ("histonas", "nucleoid-organization"),
+    ("como o DNA é copiado", "dna-replication"),
+    ("fragmentos de Okazaki", "dna-replication"),
+    ("como as proteínas são feitas", "transcription-translation"),
+    ("o que faz o ribossomo", "transcription-translation"),
+]
+
 SELFTESTS = [
     ("how does the cell divide", "binary-fission"),
     ("binary fission", "binary-fission"),
@@ -92,9 +142,9 @@ SELFTESTS = [
 ]
 
 
-def selftest(idx: Index) -> int:
+def selftest(idx: Index, cases=None) -> int:
     failures = 0
-    for query, expect in SELFTESTS:
+    for query, expect in (cases or SELFTESTS):
         hits = idx.search(query, limit=3)
         top_card = next((h["id"] for h in hits if h["kind"] == "card"), None)
         ok = top_card == expect
@@ -102,8 +152,9 @@ def selftest(idx: Index) -> int:
             failures += 1
         print(f"  {'ok ' if ok else 'FAIL'}  {query!r:38} -> {top_card}"
               + ("" if ok else f"   (expected {expect})"))
-    print(f"\n{len(SELFTESTS) - failures}/{len(SELFTESTS)} routed correctly")
-    return 1 if failures else 0
+    n = len(cases or SELFTESTS)
+    print(f"  {n - failures}/{n} routed correctly\n")
+    return failures
 
 
 def main() -> int:
@@ -112,16 +163,25 @@ def main() -> int:
     ap.add_argument("--kind", default="any", choices=["any", "card", "ingredient"])
     ap.add_argument("--limit", type=int, default=6)
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--lang", default="en", choices=["en", "es", "pt"])
     args = ap.parse_args()
 
-    if not CORPUS.exists():
-        print(f"ERROR: {CORPUS} missing — run engine/build_index.py first", file=sys.stderr)
-        return 1
-    idx = Index()
-
     if args.selftest:
-        print(f"routing self-test against {idx.N:,} chunks\n")
-        return selftest(idx)
+        failures = 0
+        for lang, cases in (("en", SELFTESTS), ("es", SELFTESTS_ES), ("pt", SELFTESTS_PT)):
+            if not corpus_path(lang).exists():
+                print(f"ERROR: {corpus_path(lang)} missing — run build_index.py", file=sys.stderr)
+                return 1
+            idx = Index(lang)
+            print(f"[{lang}] routing self-test against {idx.N:,} chunks")
+            failures += selftest(idx, cases)
+        print("ALL PASS" if not failures else f"{failures} FAILURE(S)")
+        return 1 if failures else 0
+
+    if not corpus_path(args.lang).exists():
+        print(f"ERROR: {corpus_path(args.lang)} missing — run build_index.py", file=sys.stderr)
+        return 1
+    idx = Index(args.lang)
 
     if not args.query:
         ap.error("give a query, or --selftest")

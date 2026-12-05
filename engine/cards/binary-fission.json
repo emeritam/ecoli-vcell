@@ -24,56 +24,181 @@
     "There is no spindle, no centrosome and no mitosis — the chromosome is moved by other means"
   ],
   "ingredients": [
-    "ftsZ", "ftsA", "zipA", "ftsK", "ftsQ", "ftsL", "ftsN", "ftsI",
-    "minC", "minD", "minE", "slmA", "matP", "zapA", "amiC", "envC"
+    "ftsZ",
+    "ftsA",
+    "zipA",
+    "ftsK",
+    "ftsQ",
+    "ftsL",
+    "ftsN",
+    "ftsI",
+    "minC",
+    "minD",
+    "minE",
+    "slmA",
+    "matP",
+    "zapA",
+    "amiC",
+    "envC"
   ],
   "scene": {
     "focus": "midcell",
-    "highlight": ["ftsZ", "ftsA", "zipA"],
-    "layers": { "membranes": true, "dna": true },
+    "highlight": [
+      "ftsZ",
+      "ftsA",
+      "zipA"
+    ],
+    "layers": {
+      "membranes": true,
+      "dna": true
+    },
     "steps": [
       {
         "caption": "Min proteins oscillate pole to pole, leaving midcell as the only place FtsZ can assemble.",
-        "highlight": ["minC", "minD", "minE"],
+        "highlight": [
+          "minC",
+          "minD",
+          "minE"
+        ],
         "focus": "whole"
       },
       {
         "caption": "SlmA keeps the ring off the chromosome until the two copies have moved apart.",
-        "highlight": ["slmA", "matP"],
+        "highlight": [
+          "slmA",
+          "matP"
+        ],
         "focus": "nucleoid"
       },
       {
         "caption": "FtsZ polymerises into a ring at midcell, tethered to the membrane by FtsA and ZipA.",
-        "highlight": ["ftsZ", "ftsA", "zipA"],
+        "highlight": [
+          "ftsZ",
+          "ftsA",
+          "zipA"
+        ],
         "focus": "midcell"
       },
       {
         "caption": "The divisome assembles around it and FtsI builds new wall inward.",
-        "highlight": ["ftsK", "ftsQ", "ftsL", "ftsN", "ftsI"],
+        "highlight": [
+          "ftsK",
+          "ftsQ",
+          "ftsL",
+          "ftsN",
+          "ftsI"
+        ],
         "focus": "midcell"
       },
       {
         "caption": "Amidases cut the shared wall and the daughter cells separate.",
-        "highlight": ["amiC", "envC"],
+        "highlight": [
+          "amiC",
+          "envC"
+        ],
         "focus": "midcell"
       }
     ]
   },
   "contrast": {
-    "not_in_ecoli": ["mitosis", "mitotic spindle", "centrosome", "kinetochore", "nuclear envelope breakdown"],
+    "not_in_ecoli": [
+      "mitosis",
+      "mitotic spindle",
+      "centrosome",
+      "kinetochore",
+      "nuclear envelope breakdown"
+    ],
     "explanation": "If you learned cell division from a eukaryotic textbook, almost none of that apparatus is here. E. coli has no nucleus to break down, no spindle and no centrosomes. Chromosome copies are moved apart by a combination of the replication machinery itself, entropic demixing of the two daughter chromosomes, and MukBEF; the Z ring handles only the pinching. The one deep connection is FtsZ itself, which is structurally homologous to tubulin — the same ancient protein fold doing a different job."
   },
-  "related": ["dna-replication", "nucleoid-organization"],
+  "related": [
+    "dna-replication",
+    "nucleoid-organization"
+  ],
   "sources": [
-    { "label": "Bi & Lutkenhaus 1991, FtsZ ring structure associated with division in Escherichia coli, Nature 354:161", "doi": "10.1038/354161a0" },
-    { "label": "Bisson-Filho et al. 2017, Treadmilling by FtsZ filaments drives peptidoglycan synthesis and bacterial cell division, Science 355:739", "doi": "10.1126/science.aak9973" },
-    { "label": "Du & Lutkenhaus 2017, Assembly and activation of the Escherichia coli divisome, Trends in Microbiology 25:781", "doi": "10.1016/j.tim.2017.04.008" },
-    { "label": "EcoCyc: cell division", "url": "https://ecocyc.org" }
+    {
+      "label": "Bi & Lutkenhaus 1991, FtsZ ring structure associated with division in Escherichia coli, Nature 354:161",
+      "doi": "10.1038/354161a0"
+    },
+    {
+      "label": "Bisson-Filho et al. 2017, Treadmilling by FtsZ filaments drives peptidoglycan synthesis and bacterial cell division, Science 355:739",
+      "doi": "10.1126/science.aak9973"
+    },
+    {
+      "label": "Du & Lutkenhaus 2017, Assembly and activation of the Escherichia coli divisome, Trends in Microbiology 25:781",
+      "doi": "10.1016/j.tim.2017.04.008"
+    },
+    {
+      "label": "EcoCyc: cell division",
+      "url": "https://ecocyc.org"
+    }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
     "notes": "Written by Claude from general knowledge and not yet checked against the cited sources. Verify the divisome assembly order and the Min/SlmA description before this is shown to learners."
+  },
+  "i18n": {
+    "es": {
+      "title": "Cómo se divide E. coli",
+      "aliases": [
+        "cómo se divide la célula",
+        "división celular",
+        "fisión binaria",
+        "citocinesis",
+        "septo",
+        "anillo Z",
+        "divisoma",
+        "mitosis",
+        "cómo se reproducen las bacterias",
+        "cómo se parte la célula"
+      ],
+      "summary": "E. coli se divide por fisión binaria: crece, copia su único cromosoma circular, separa las dos copias y después construye una pared justo por la mitad. La máquina que la construye es un anillo de FtsZ, una proteína emparentada con la tubulina de los microtúbulos eucariotas. El anillo se ensambla sobre la cara interna de la membrana interna, en el centro de la célula, recluta alrededor de una docena de proteínas más y guía la síntesis de pared nueva hacia adentro hasta estrangular la célula en dos.",
+      "key_points": [
+        "La máquina de división es un anillo de FtsZ, pariente de la tubulina, sobre la cara interna de la membrana interna",
+        "Los filamentos de FtsZ no se contraen: avanzan por treadmilling alrededor del anillo",
+        "El sistema Min y la oclusión por nucleoide colocan juntos el anillo en el centro",
+        "FtsI y FtsW construyen la pared nueva; después las amidasas la cortan para separar las hijas",
+        "No hay huso, ni centrosoma, ni mitosis: el cromosoma se mueve por otros medios"
+      ],
+      "contrast": "Si aprendiste la división celular en un libro de eucariotas, casi nada de ese aparato está aquí. E. coli no tiene núcleo que desensamblar, ni huso, ni centrosomas. Las copias del cromosoma se separan por una combinación de la propia maquinaria de replicación, la demezcla entrópica de los dos cromosomas hijos y MukBEF; el anillo Z solo se encarga del estrangulamiento. La conexión profunda es FtsZ misma, homóloga estructural de la tubulina: el mismo plegamiento antiguo haciendo otro trabajo.",
+      "not_in_ecoli": [
+        "mitosis",
+        "huso mitótico",
+        "centrosoma",
+        "cinetocoro",
+        "desensamblaje de la envoltura nuclear"
+      ]
+    },
+    "pt": {
+      "title": "Como a E. coli se divide",
+      "aliases": [
+        "como a célula se divide",
+        "divisão celular",
+        "fissão binária",
+        "citocinese",
+        "septo",
+        "anel Z",
+        "divissomo",
+        "mitose",
+        "como as bactérias se reproduzem"
+      ],
+      "summary": "A E. coli divide-se por fissão binária: cresce, copia o seu único cromossomo circular, afasta as duas cópias e depois constrói uma parede bem ao meio. A máquina que a constrói é um anel de FtsZ, uma proteína aparentada com a tubulina dos microtúbulos eucarióticos. O anel monta-se na face interna da membrana interna, no meio da célula, recruta cerca de uma dúzia de outras proteínas e guia a síntese de parede nova para dentro até estrangular a célula em duas.",
+      "key_points": [
+        "A máquina de divisão é um anel de FtsZ, parente da tubulina, na face interna da membrana interna",
+        "Os filamentos de FtsZ não se contraem: deslocam-se por treadmilling ao redor do anel",
+        "O sistema Min e a oclusão pelo nucleoide posicionam juntos o anel no meio da célula",
+        "FtsI e FtsW constroem a parede nova; em seguida as amidases cortam-na para separar as filhas",
+        "Não há fuso, nem centrossomo, nem mitose: o cromossomo é movido por outros meios"
+      ],
+      "contrast": "Se você aprendeu divisão celular num livro de eucariotos, quase nada daquele aparato está aqui. A E. coli não tem núcleo para desmontar, nem fuso, nem centrossomos. As cópias do cromossomo são separadas por uma combinação da própria maquinaria de replicação, da desmistura entrópica dos dois cromossomos filhos e do MukBEF; o anel Z cuida apenas do estrangulamento. A ligação profunda é a própria FtsZ, homóloga estrutural da tubulina: o mesmo enovelamento antigo fazendo outro trabalho.",
+      "not_in_ecoli": [
+        "mitose",
+        "fuso mitótico",
+        "centrossomo",
+        "cinetocoro",
+        "desmontagem do envoltório nuclear"
+      ]
+    }
   }
 }

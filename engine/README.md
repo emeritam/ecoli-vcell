@@ -74,6 +74,36 @@ assembly are **not** separate ingredients. There is no `rpoB`, no `gyrA`, no `tu
 no `hupA` — they are folded into `rnap`, `gyrase`, `ef_tu` and `hu`. The build will tell
 you if you get this wrong.
 
+## Languages
+
+The engine answers in **English, Spanish and Portuguese**. A card holds its translations
+in an `i18n` block beside the English, so one file is one process in three languages:
+
+```json
+"i18n": {
+  "es": { "title": "...", "summary": "...", "key_points": [...],
+          "contrast": "...", "not_in_ecoli": [...], "aliases": [...] },
+  "pt": { ... }
+}
+```
+
+`build_index.py` writes one corpus per language — `corpus.json`, `corpus.es.json`,
+`corpus.pt.json` — and the page loads only the one in use. They cannot share an index:
+a Spanish question has to match Spanish terms.
+
+Two details worth knowing before you add a language:
+
+- **Protein names are not translated.** GroEL, FtsZ and the 70S ribosome are called
+  that in a Spanish or Portuguese biochemistry course. Only the sentence around them is
+  localized, along with compartment names and number formatting (`136.908` rather than
+  `136,908`).
+- **`TERM_BRIDGE` in `build_index.py`** maps everyday Spanish and Portuguese words onto
+  the English vocabulary UniProt gives us — `ribosoma` and `ribossomos` to `ribosome`,
+  `girasa` to `gyrase`. Without it a question in Spanish never reaches the molecules.
+  Add entries as you notice gaps.
+
+`retrieve.py --selftest` runs routing cases in all three languages.
+
 ## Build and test
 
 ```bash

@@ -16,13 +16,13 @@
     ],
     "level": "intro",
     "summary": "E. coli divides by binary fission: it grows, copies its single circular chromosome, moves the two copies apart, and then builds a wall straight across the middle. The machine that does the building is a ring of FtsZ, a protein related to the tubulin that makes eukaryotic microtubules. The ring assembles on the inner face of the inner membrane at midcell, recruits about a dozen other proteins, and guides the synthesis of new cell wall inward until the cell is pinched into two.",
-    "detail": "**Where the ring goes.** Two systems decide on midcell. The Min system (MinC, MinD, MinE) oscillates from pole to pole every minute or so; MinC inhibits FtsZ assembly wherever it is, and because the oscillation spends least time at the centre, the time-averaged inhibition is lowest there. Nucleoid occlusion does the other half: SlmA, bound to sites spread over the chromosome, blocks FtsZ polymerisation over the DNA, so the ring cannot form on top of an unsegregated nucleoid.\n\n**Building the ring.** FtsZ polymerises into short filaments that are tethered to the membrane by FtsA and ZipA. The filaments do not contract like a muscle \u2014 they *treadmill*, adding subunits at one end and losing them at the other, so the pattern of filaments rotates around the ring. Treadmilling distributes the wall-building enzymes around the circumference.\n\n**Building the wall.** FtsK, FtsQ, FtsL, FtsB, FtsW and FtsI (also called PBP3) join in a roughly fixed order to make the divisome. FtsW and FtsI synthesise septal peptidoglycan. FtsK also pumps any chromosomal DNA still caught in the closing septum out of the way, reading directional sequences in the DNA to know which way to push.\n\n**Splitting.** The new wall is shared between the two daughters until amidases \u2014 AmiA, AmiB and AmiC, switched on by EnvC and NlpD \u2014 cut it down the middle, and the daughters separate.\n\n**Timing.** At fast growth E. coli divides every 20 minutes or so, which is faster than it can copy its own chromosome. It manages this by starting the next round of replication before the current one finishes, so a fast-growing cell contains several partially copied chromosomes at once.",
+    "detail": "**Where the ring goes.** Two systems decide on midcell. The Min system (MinC, MinD, MinE) oscillates from pole to pole every minute or so; MinC inhibits FtsZ assembly wherever it is, and because the oscillation spends least time at the centre, the time-averaged inhibition is lowest there. Nucleoid occlusion does the other half: SlmA, bound to sites spread over the chromosome, blocks FtsZ polymerisation over the DNA, so the ring cannot form on top of an unsegregated nucleoid.\n\n**Building the ring.** FtsZ polymerises into short filaments that are tethered to the membrane by FtsA and ZipA. The filaments do not contract like a muscle — they *treadmill*, adding subunits at one end and losing them at the other, so the pattern of filaments rotates around the ring. Treadmilling distributes the wall-building enzymes around the circumference.\n\n**Building the wall.** FtsK, FtsQ, FtsL, FtsB, FtsW and FtsI (also called PBP3) join in a roughly fixed order to make the divisome. FtsW and FtsI synthesise septal peptidoglycan. FtsK also pumps any chromosomal DNA still caught in the closing septum out of the way, reading directional sequences in the DNA to know which way to push.\n\n**Splitting.** The new wall is shared between the two daughters until amidases — AmiA, AmiB and AmiC, switched on by EnvC and NlpD — cut it down the middle, and the daughters separate.\n\n**Timing.** At fast growth E. coli divides every 20 minutes or so, which is faster than it can copy its own chromosome. It manages this by starting the next round of replication before the current one finishes, so a fast-growing cell contains several partially copied chromosomes at once.",
     "key_points": [
       "The division machine is a ring of FtsZ, a tubulin relative, on the inside of the inner membrane",
       "FtsZ filaments treadmill around the ring rather than contracting",
       "Min oscillation and nucleoid occlusion together place the ring at midcell",
       "FtsI and FtsW build the new wall; amidases then cut it to separate the daughters",
-      "There is no spindle, no centrosome and no mitosis \u2014 the chromosome is moved by other means"
+      "There is no spindle, no centrosome and no mitosis — the chromosome is moved by other means"
     ],
     "ingredients": [
       "ftsZ",
@@ -109,7 +109,7 @@
         "kinetochore",
         "nuclear envelope breakdown"
       ],
-      "explanation": "If you learned cell division from a eukaryotic textbook, almost none of that apparatus is here. E. coli has no nucleus to break down, no spindle and no centrosomes. Chromosome copies are moved apart by a combination of the replication machinery itself, entropic demixing of the two daughter chromosomes, and MukBEF; the Z ring handles only the pinching. The one deep connection is FtsZ itself, which is structurally homologous to tubulin \u2014 the same ancient protein fold doing a different job."
+      "explanation": "If you learned cell division from a eukaryotic textbook, almost none of that apparatus is here. E. coli has no nucleus to break down, no spindle and no centrosomes. Chromosome copies are moved apart by a combination of the replication machinery itself, entropic demixing of the two daughter chromosomes, and MukBEF; the Z ring handles only the pinching. The one deep connection is FtsZ itself, which is structurally homologous to tubulin — the same ancient protein fold doing a different job."
     },
     "related": [
       "dna-replication",
@@ -138,6 +138,69 @@
       "by": null,
       "date": null,
       "notes": "Written by Claude from general knowledge and not yet checked against the cited sources. Verify the divisome assembly order and the Min/SlmA description before this is shown to learners."
+    },
+    "i18n": {
+      "es": {
+        "title": "Cómo se divide E. coli",
+        "aliases": [
+          "cómo se divide la célula",
+          "división celular",
+          "fisión binaria",
+          "citocinesis",
+          "septo",
+          "anillo Z",
+          "divisoma",
+          "mitosis",
+          "cómo se reproducen las bacterias",
+          "cómo se parte la célula"
+        ],
+        "summary": "E. coli se divide por fisión binaria: crece, copia su único cromosoma circular, separa las dos copias y después construye una pared justo por la mitad. La máquina que la construye es un anillo de FtsZ, una proteína emparentada con la tubulina de los microtúbulos eucariotas. El anillo se ensambla sobre la cara interna de la membrana interna, en el centro de la célula, recluta alrededor de una docena de proteínas más y guía la síntesis de pared nueva hacia adentro hasta estrangular la célula en dos.",
+        "key_points": [
+          "La máquina de división es un anillo de FtsZ, pariente de la tubulina, sobre la cara interna de la membrana interna",
+          "Los filamentos de FtsZ no se contraen: avanzan por treadmilling alrededor del anillo",
+          "El sistema Min y la oclusión por nucleoide colocan juntos el anillo en el centro",
+          "FtsI y FtsW construyen la pared nueva; después las amidasas la cortan para separar las hijas",
+          "No hay huso, ni centrosoma, ni mitosis: el cromosoma se mueve por otros medios"
+        ],
+        "contrast": "Si aprendiste la división celular en un libro de eucariotas, casi nada de ese aparato está aquí. E. coli no tiene núcleo que desensamblar, ni huso, ni centrosomas. Las copias del cromosoma se separan por una combinación de la propia maquinaria de replicación, la demezcla entrópica de los dos cromosomas hijos y MukBEF; el anillo Z solo se encarga del estrangulamiento. La conexión profunda es FtsZ misma, homóloga estructural de la tubulina: el mismo plegamiento antiguo haciendo otro trabajo.",
+        "not_in_ecoli": [
+          "mitosis",
+          "huso mitótico",
+          "centrosoma",
+          "cinetocoro",
+          "desensamblaje de la envoltura nuclear"
+        ]
+      },
+      "pt": {
+        "title": "Como a E. coli se divide",
+        "aliases": [
+          "como a célula se divide",
+          "divisão celular",
+          "fissão binária",
+          "citocinese",
+          "septo",
+          "anel Z",
+          "divissomo",
+          "mitose",
+          "como as bactérias se reproduzem"
+        ],
+        "summary": "A E. coli divide-se por fissão binária: cresce, copia o seu único cromossomo circular, afasta as duas cópias e depois constrói uma parede bem ao meio. A máquina que a constrói é um anel de FtsZ, uma proteína aparentada com a tubulina dos microtúbulos eucarióticos. O anel monta-se na face interna da membrana interna, no meio da célula, recruta cerca de uma dúzia de outras proteínas e guia a síntese de parede nova para dentro até estrangular a célula em duas.",
+        "key_points": [
+          "A máquina de divisão é um anel de FtsZ, parente da tubulina, na face interna da membrana interna",
+          "Os filamentos de FtsZ não se contraem: deslocam-se por treadmilling ao redor do anel",
+          "O sistema Min e a oclusão pelo nucleoide posicionam juntos o anel no meio da célula",
+          "FtsI e FtsW constroem a parede nova; em seguida as amidases cortam-na para separar as filhas",
+          "Não há fuso, nem centrossomo, nem mitose: o cromossomo é movido por outros meios"
+        ],
+        "contrast": "Se você aprendeu divisão celular num livro de eucariotos, quase nada daquele aparato está aqui. A E. coli não tem núcleo para desmontar, nem fuso, nem centrossomos. As cópias do cromossomo são separadas por uma combinação da própria maquinaria de replicação, da desmistura entrópica dos dois cromossomos filhos e do MukBEF; o anel Z cuida apenas do estrangulamento. A ligação profunda é a própria FtsZ, homóloga estrutural da tubulina: o mesmo enovelamento antigo fazendo outro trabalho.",
+        "not_in_ecoli": [
+          "mitose",
+          "fuso mitótico",
+          "centrossomo",
+          "cinetocoro",
+          "desmontagem do envoltório nuclear"
+        ]
+      }
     }
   },
   "dna-replication": {
@@ -156,14 +219,14 @@
     ],
     "level": "intro",
     "summary": "Replication starts at a single site on the circular chromosome called oriC and runs in both directions at once, so two forks travel around the circle in opposite ways and meet roughly opposite the start. Each fork copies about a thousand bases per second, and going all the way round takes about 40 minutes. A fast-growing cell divides faster than that, so it starts the next round before the previous one has finished and ends up with several partly copied chromosomes at the same time.",
-    "detail": "**Starting.** DnaA bound to ATP accumulates at oriC and pries the double helix apart at an AT-rich stretch. DnaC loads the DnaB helicase onto each of the two exposed strands, pointing in opposite directions. Once replication has started, SeqA binds the newly made, still hemimethylated oriC and keeps it from firing again too soon.\n\n**Running.** DnaB unwinds the helix. DnaG primase lays down short RNA primers. DNA polymerase III holoenzyme does the actual synthesis: DnaE is the polymerase subunit, DnaQ proofreads, and the DnaN beta clamp is a ring that encircles the DNA and slides along it, which is what makes the enzyme so fast and so processive. SSB coats the single-stranded DNA behind the helicase to stop it folding back on itself.\n\n**Two strands, two problems.** Polymerases only build in one direction, so one strand is copied continuously and the other in short pieces \u2014 Okazaki fragments, around 1 to 2 kilobases in bacteria. DNA polymerase I, encoded by polA, removes each RNA primer and fills the gap, and DNA ligase seals the nick.\n\n**Topology.** Unwinding a closed circle overwinds the DNA ahead of the fork. DNA gyrase removes that strain by introducing negative supercoils. When the two forks meet, the daughter chromosomes end up interlinked, and topoisomerase IV (ParC and ParE) unlinks them so they can be pulled apart.\n\n**Finishing.** The forks converge in a terminus region where Tus protein bound to ter sites lets a fork in but not out, so replication stops there rather than running on.",
+    "detail": "**Starting.** DnaA bound to ATP accumulates at oriC and pries the double helix apart at an AT-rich stretch. DnaC loads the DnaB helicase onto each of the two exposed strands, pointing in opposite directions. Once replication has started, SeqA binds the newly made, still hemimethylated oriC and keeps it from firing again too soon.\n\n**Running.** DnaB unwinds the helix. DnaG primase lays down short RNA primers. DNA polymerase III holoenzyme does the actual synthesis: DnaE is the polymerase subunit, DnaQ proofreads, and the DnaN beta clamp is a ring that encircles the DNA and slides along it, which is what makes the enzyme so fast and so processive. SSB coats the single-stranded DNA behind the helicase to stop it folding back on itself.\n\n**Two strands, two problems.** Polymerases only build in one direction, so one strand is copied continuously and the other in short pieces — Okazaki fragments, around 1 to 2 kilobases in bacteria. DNA polymerase I, encoded by polA, removes each RNA primer and fills the gap, and DNA ligase seals the nick.\n\n**Topology.** Unwinding a closed circle overwinds the DNA ahead of the fork. DNA gyrase removes that strain by introducing negative supercoils. When the two forks meet, the daughter chromosomes end up interlinked, and topoisomerase IV (ParC and ParE) unlinks them so they can be pulled apart.\n\n**Finishing.** The forks converge in a terminus region where Tus protein bound to ter sites lets a fork in but not out, so replication stops there rather than running on.",
     "key_points": [
       "One origin, two forks, bidirectional around a circular chromosome",
       "About 1,000 bases per second per fork; around 40 minutes for the whole genome",
       "The beta sliding clamp is what makes Pol III fast and processive",
       "Lagging strand is built as Okazaki fragments, then Pol I and ligase tidy the joins",
       "Gyrase handles the supercoiling ahead; topoisomerase IV unlinks the finished copies",
-      "At fast growth, new rounds start before the old ones finish \u2014 multifork replication"
+      "At fast growth, new rounds start before the old ones finish — multifork replication"
     ],
     "ingredients": [
       "dnaA",
@@ -249,7 +312,7 @@
         "nuclear envelope",
         "licensing by MCM"
       ],
-      "explanation": "A eukaryotic chromosome is linear, fires from many origins, is copied only during S phase, and needs telomerase to maintain its ends. E. coli's chromosome is circular with one origin, has no ends to maintain, and does not confine replication to a phase of the cycle at all \u2014 at fast growth it is replicating essentially continuously."
+      "explanation": "A eukaryotic chromosome is linear, fires from many origins, is copied only during S phase, and needs telomerase to maintain its ends. E. coli's chromosome is circular with one origin, has no ends to maintain, and does not confine replication to a phase of the cycle at all — at fast growth it is replicating essentially continuously."
     },
     "related": [
       "nucleoid-organization",
@@ -279,6 +342,70 @@
       "by": null,
       "date": null,
       "notes": "Written by Claude from general knowledge. Check the fork rate, Okazaki fragment length and the Tus/ter description before use."
+    },
+    "i18n": {
+      "es": {
+        "title": "Copiar el cromosoma",
+        "aliases": [
+          "replicación del ADN",
+          "cómo se copia el ADN",
+          "horquilla de replicación",
+          "origen de replicación",
+          "oriC",
+          "fragmentos de Okazaki",
+          "ADN polimerasa",
+          "replicación semiconservativa",
+          "fase S"
+        ],
+        "summary": "La replicación empieza en un único sitio del cromosoma circular llamado oriC y avanza en ambas direcciones a la vez, de modo que dos horquillas recorren el círculo en sentidos opuestos y se encuentran más o menos enfrente del inicio. Cada horquilla copia unas mil bases por segundo, y dar la vuelta completa lleva unos 40 minutos. Una célula de crecimiento rápido se divide más deprisa que eso, así que inicia la ronda siguiente antes de terminar la anterior y acaba con varios cromosomas parcialmente copiados a la vez.",
+        "key_points": [
+          "Un origen, dos horquillas, bidireccional sobre un cromosoma circular",
+          "Unas 1.000 bases por segundo y por horquilla; alrededor de 40 minutos para todo el genoma",
+          "La pinza deslizante beta es lo que hace a la Pol III rápida y procesiva",
+          "La hebra retrasada se construye como fragmentos de Okazaki; luego Pol I y la ligasa rematan las uniones",
+          "La girasa resuelve el superenrollamiento por delante; la topoisomerasa IV desenlaza las copias terminadas",
+          "En crecimiento rápido, las rondas nuevas empiezan antes de terminar las viejas: replicación multihorquilla"
+        ],
+        "contrast": "Un cromosoma eucariota es lineal, dispara desde muchos orígenes, se copia solo durante la fase S y necesita telomerasa para mantener sus extremos. El cromosoma de E. coli es circular, con un solo origen, no tiene extremos que mantener y no confina la replicación a una fase del ciclo: en crecimiento rápido está replicando prácticamente sin parar.",
+        "not_in_ecoli": [
+          "fase S",
+          "múltiples orígenes por cromosoma",
+          "telomerasa",
+          "envoltura nuclear",
+          "licenciamiento por MCM"
+        ]
+      },
+      "pt": {
+        "title": "Copiar o cromossomo",
+        "aliases": [
+          "replicação do DNA",
+          "como o DNA é copiado",
+          "forquilha de replicação",
+          "origem de replicação",
+          "oriC",
+          "fragmentos de Okazaki",
+          "DNA polimerase",
+          "replicação semiconservativa",
+          "fase S"
+        ],
+        "summary": "A replicação começa num único sítio do cromossomo circular chamado oriC e avança nos dois sentidos ao mesmo tempo, de modo que duas forquilhas percorrem o círculo em direções opostas e se encontram mais ou menos do lado oposto ao início. Cada forquilha copia cerca de mil bases por segundo, e dar a volta completa leva cerca de 40 minutos. Uma célula de crescimento rápido divide-se mais depressa do que isso, então inicia a rodada seguinte antes de terminar a anterior e acaba com vários cromossomos parcialmente copiados ao mesmo tempo.",
+        "key_points": [
+          "Uma origem, duas forquilhas, bidirecional num cromossomo circular",
+          "Cerca de 1.000 bases por segundo por forquilha; cerca de 40 minutos para todo o genoma",
+          "A pinça deslizante beta é o que torna a Pol III rápida e processiva",
+          "A fita tardia é construída como fragmentos de Okazaki; depois Pol I e a ligase arrematam as junções",
+          "A girase resolve o superenrolamento à frente; a topoisomerase IV desenlaça as cópias terminadas",
+          "Em crescimento rápido, novas rodadas começam antes de as antigas terminarem: replicação multiforquilha"
+        ],
+        "contrast": "Um cromossomo eucariótico é linear, dispara a partir de muitas origens, é copiado somente durante a fase S e precisa de telomerase para manter suas extremidades. O cromossomo da E. coli é circular, com uma só origem, não tem extremidades a manter e não confina a replicação a uma fase do ciclo: em crescimento rápido está replicando praticamente sem parar.",
+        "not_in_ecoli": [
+          "fase S",
+          "múltiplas origens por cromossomo",
+          "telomerase",
+          "envoltório nuclear",
+          "licenciamento por MCM"
+        ]
+      }
     }
   },
   "nucleoid-organization": {
@@ -301,14 +428,14 @@
     ],
     "level": "intro",
     "summary": "E. coli carries one circular chromosome of about 4.64 million base pairs. Stretched out it would be roughly 1.5 mm long, around a thousand times the length of the cell, so it has to be compacted about a thousand-fold to fit. It is not wound onto histones and there are no nucleosomes. Instead it is supercoiled, bent and bridged by a set of abundant nucleoid-associated proteins, organised into large domains, and squeezed by the crowding of everything else in the cytoplasm. The result is the nucleoid: a dense, irregular mass filling the middle of the cell with no membrane around it.",
-    "detail": "**Supercoiling.** The circular chromosome is held underwound. DNA gyrase introduces negative supercoils using ATP, and topoisomerase I removes them; the balance between the two sets the level of supercoiling, which in turn affects how easily genes can be transcribed. Supercoiling is not uniform \u2014 the chromosome is divided into roughly 400 topological domains of tens of kilobases, so a nick in one domain does not relax the whole genome.\n\n**Nucleoid-associated proteins.** These are the bacterial counterpart to histones in function, though not in structure or mechanism.\n\n- **HU** is the most abundant and binds without sequence specificity, bending DNA sharply wherever it lands.\n- **IHF** binds specific sites and bends the DNA by about 160 degrees, acting as an architectural hinge.\n- **H-NS** binds AT-rich DNA and bridges distant segments together, silencing much of the DNA the cell has picked up horizontally.\n- **Fis** is extremely abundant in fast exponential growth and both bends DNA and regulates transcription.\n- **Dps** takes over in stationary phase, co-crystallising with the DNA into an ordered, protective array.\n\n**Large-scale organisation.** The chromosome is divided into four structured macrodomains (Ori, Ter, Left, Right) and two less structured regions. MatP binds matS sites throughout the Ter macrodomain and holds it together at midcell. MukBEF, a bacterial SMC complex related to eukaryotic condensin, juxtaposes distant parts of the chromosome and helps separate the two copies after replication.\n\n**Crowding.** The cytoplasm is around 20 to 30 percent macromolecule by volume. That crowding alone drives the DNA and the ribosomes to demix \u2014 which is why the nucleoid in this model is visibly depleted of ribosomes, and why ribosomes pile up around its edge and at the poles.",
+    "detail": "**Supercoiling.** The circular chromosome is held underwound. DNA gyrase introduces negative supercoils using ATP, and topoisomerase I removes them; the balance between the two sets the level of supercoiling, which in turn affects how easily genes can be transcribed. Supercoiling is not uniform — the chromosome is divided into roughly 400 topological domains of tens of kilobases, so a nick in one domain does not relax the whole genome.\n\n**Nucleoid-associated proteins.** These are the bacterial counterpart to histones in function, though not in structure or mechanism.\n\n- **HU** is the most abundant and binds without sequence specificity, bending DNA sharply wherever it lands.\n- **IHF** binds specific sites and bends the DNA by about 160 degrees, acting as an architectural hinge.\n- **H-NS** binds AT-rich DNA and bridges distant segments together, silencing much of the DNA the cell has picked up horizontally.\n- **Fis** is extremely abundant in fast exponential growth and both bends DNA and regulates transcription.\n- **Dps** takes over in stationary phase, co-crystallising with the DNA into an ordered, protective array.\n\n**Large-scale organisation.** The chromosome is divided into four structured macrodomains (Ori, Ter, Left, Right) and two less structured regions. MatP binds matS sites throughout the Ter macrodomain and holds it together at midcell. MukBEF, a bacterial SMC complex related to eukaryotic condensin, juxtaposes distant parts of the chromosome and helps separate the two copies after replication.\n\n**Crowding.** The cytoplasm is around 20 to 30 percent macromolecule by volume. That crowding alone drives the DNA and the ribosomes to demix — which is why the nucleoid in this model is visibly depleted of ribosomes, and why ribosomes pile up around its edge and at the poles.",
     "key_points": [
-      "One circular chromosome, about 4.64 Mbp, roughly 1.5 mm of DNA in a cell about 2 \u00b5m long",
+      "One circular chromosome, about 4.64 Mbp, roughly 1.5 mm of DNA in a cell about 2 µm long",
       "No nucleus, no nuclear envelope, no histones and no nucleosomes",
       "Compaction comes from supercoiling, nucleoid-associated proteins, macrodomains and crowding",
       "HU, IHF, H-NS, Fis and Dps are the main architectural proteins, each bending or bridging differently",
       "The nucleoid is ribosome-depleted, which is visible in this model",
-      "Transcription and translation happen in the same space \u2014 a ribosome can start on an mRNA still being made"
+      "Transcription and translation happen in the same space — a ribosome can start on an mRNA still being made"
     ],
     "ingredients": [
       "hu",
@@ -380,6 +507,80 @@
       "by": null,
       "date": null,
       "notes": "Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use."
+    },
+    "i18n": {
+      "es": {
+        "title": "El cromosoma y cómo se empaqueta",
+        "aliases": [
+          "qué es el ADN",
+          "dónde está el ADN",
+          "nucleoide",
+          "cromosoma",
+          "nucleosoma",
+          "histonas",
+          "cromatina",
+          "cómo se empaqueta el ADN",
+          "superenrollamiento",
+          "hay núcleo",
+          "cuántos cromosomas"
+        ],
+        "summary": "E. coli lleva un único cromosoma circular de unos 4,64 millones de pares de bases. Estirado mediría alrededor de 1,5 mm, unas mil veces el largo de la célula, así que debe compactarse cerca de mil veces para caber. No se enrolla sobre histonas y no hay nucleosomas. En su lugar está superenrollado, doblado y puenteado por un conjunto de proteínas asociadas al nucleoide muy abundantes, organizado en grandes dominios y comprimido por el apiñamiento de todo lo demás en el citoplasma. El resultado es el nucleoide: una masa densa e irregular que llena el centro de la célula, sin membrana alrededor.",
+        "key_points": [
+          "Un cromosoma circular, unos 4,64 Mpb: cerca de 1,5 mm de ADN en una célula de unos 2 µm",
+          "Sin núcleo, sin envoltura nuclear, sin histonas y sin nucleosomas",
+          "La compactación viene del superenrollamiento, las proteínas del nucleoide, los macrodominios y el apiñamiento",
+          "HU, IHF, H-NS, Fis y Dps son las principales proteínas arquitectónicas, cada una doblando o puenteando de otro modo",
+          "El nucleoide está empobrecido en ribosomas, y eso se ve en este modelo",
+          "Transcripción y traducción ocurren en el mismo espacio: un ribosoma puede empezar sobre un ARNm que todavía se está fabricando"
+        ],
+        "contrast": "Los nucleosomas son una solución eucariota: 147 pares de bases enrollados alrededor de 1,7 vueltas sobre un octámero de histonas H2A, H2B, H3 y H4, repetidos hasta formar cromatina dentro de un núcleo con membrana. E. coli no tiene nada de eso. Conviene saber que la división no es simplemente bacterias frente a todos los demás: las arqueas sí tienen histonas y enrollan su ADN sobre ellas, una de las razones por las que se piensa que los eucariotas surgieron desde dentro de las arqueas. Además, un cromosoma circular no tiene extremos, así que E. coli no necesita telómeros, y segrega sin centrómeros.",
+        "not_in_ecoli": [
+          "nucleosoma",
+          "octámero de histonas",
+          "cromatina",
+          "núcleo",
+          "poro nuclear",
+          "heterocromatina",
+          "centrómero",
+          "telómero"
+        ]
+      },
+      "pt": {
+        "title": "O cromossomo e como ele é empacotado",
+        "aliases": [
+          "o que é o DNA",
+          "onde está o DNA",
+          "nucleoide",
+          "cromossomo",
+          "nucleossomo",
+          "histonas",
+          "cromatina",
+          "como o DNA é empacotado",
+          "superenrolamento",
+          "existe núcleo",
+          "quantos cromossomos"
+        ],
+        "summary": "A E. coli carrega um único cromossomo circular de cerca de 4,64 milhões de pares de bases. Esticado mediria aproximadamente 1,5 mm, cerca de mil vezes o comprimento da célula, de modo que precisa ser compactado cerca de mil vezes para caber. Ele não é enrolado em histonas e não há nucleossomos. Em vez disso é superenrolado, dobrado e ligado em ponte por um conjunto de proteínas associadas ao nucleoide muito abundantes, organizado em grandes domínios e comprimido pelo aglomeramento de tudo o mais no citoplasma. O resultado é o nucleoide: uma massa densa e irregular que preenche o meio da célula, sem membrana ao redor.",
+        "key_points": [
+          "Um cromossomo circular, cerca de 4,64 Mpb: aproximadamente 1,5 mm de DNA numa célula de cerca de 2 µm",
+          "Sem núcleo, sem envoltório nuclear, sem histonas e sem nucleossomos",
+          "A compactação vem do superenrolamento, das proteínas do nucleoide, dos macrodomínios e do aglomeramento",
+          "HU, IHF, H-NS, Fis e Dps são as principais proteínas arquitetônicas, cada uma dobrando ou ligando de forma diferente",
+          "O nucleoide é empobrecido em ribossomos, e isso é visível neste modelo",
+          "Transcrição e tradução acontecem no mesmo espaço: um ribossomo pode começar num mRNA ainda em síntese"
+        ],
+        "contrast": "Nucleossomos são uma solução eucariótica: 147 pares de bases enrolados cerca de 1,7 volta sobre um octâmero de histonas H2A, H2B, H3 e H4, repetidos até formar cromatina dentro de um núcleo com membrana. A E. coli não tem nada disso. Vale saber que a divisão não é simplesmente bactérias contra todo o resto: as arqueias têm histonas e enrolam seu DNA nelas, uma das razões pelas quais se pensa que os eucariotos surgiram de dentro das arqueias. Além disso, um cromossomo circular não tem extremidades, então a E. coli não precisa de telômeros, e segrega sem centrômeros.",
+        "not_in_ecoli": [
+          "nucleossomo",
+          "octâmero de histonas",
+          "cromatina",
+          "núcleo",
+          "poro nuclear",
+          "heterocromatina",
+          "centrômero",
+          "telômero"
+        ]
+      }
     }
   },
   "transcription-translation": {
@@ -401,13 +602,13 @@
     ],
     "level": "intro",
     "summary": "A gene is read into RNA by RNA polymerase, and that RNA is read into protein by ribosomes. In E. coli these two steps happen in the same space at the same time: there is no nucleus separating them, so ribosomes latch onto an mRNA and begin making protein while RNA polymerase is still transcribing the far end of it. That coupling is one of the biggest practical differences between a bacterium and a eukaryotic cell, and it is why this model shows ribosomes crowded right up against the edge of the nucleoid.",
-    "detail": "**Transcription.** The core RNA polymerase is five subunits, two alpha plus beta, beta-prime and omega. On its own it cannot find a gene; it needs a sigma factor, which recognises the promoter. Sigma-70 handles everyday housekeeping genes, and the cell swaps in alternative sigmas to switch whole programmes on \u2014 sigma-38 for stationary phase and general stress, sigma-32 for heat shock, sigma-54 for nitrogen. After the polymerase opens the DNA and gets going it releases sigma and elongates at roughly 40 to 80 nucleotides per second. NusA and NusG travel with it. Transcription stops either at a hairpin in the RNA that destabilises the complex, or when the Rho helicase catches up along the RNA and pulls the polymerase off.\n\n**Translation.** The 70S ribosome is two subunits: 30S, which holds the 16S ribosomal RNA and about 21 proteins, and 50S, with the 23S and 5S RNAs and about 31 proteins. The 30S finds the start of a message by base-pairing a short sequence in the mRNA, the Shine-Dalgarno sequence, with the end of its own 16S RNA. Initiation factors position a special formyl-methionine tRNA, the 50S joins, and elongation begins.\n\nEach cycle: EF-Tu delivers an aminoacyl-tRNA and checks it against the codon; the peptide bond is then formed by the 23S ribosomal RNA itself, not by any protein \u2014 the ribosome is a ribozyme; EF-G then pushes the ribosome one codon along. This runs at roughly 15 to 20 amino acids per second. At a stop codon, release factors RF1 or RF2 cut the finished protein loose, and RRF with EF-G takes the ribosome apart for reuse.\n\n**Why they are coupled.** Because there is no nuclear membrane, several ribosomes typically load onto one mRNA to form a polysome while that mRNA is still being transcribed. Bacterial mRNAs are also short-lived, with half-lives of only a few minutes, so expression can be changed quickly.",
+    "detail": "**Transcription.** The core RNA polymerase is five subunits, two alpha plus beta, beta-prime and omega. On its own it cannot find a gene; it needs a sigma factor, which recognises the promoter. Sigma-70 handles everyday housekeeping genes, and the cell swaps in alternative sigmas to switch whole programmes on — sigma-38 for stationary phase and general stress, sigma-32 for heat shock, sigma-54 for nitrogen. After the polymerase opens the DNA and gets going it releases sigma and elongates at roughly 40 to 80 nucleotides per second. NusA and NusG travel with it. Transcription stops either at a hairpin in the RNA that destabilises the complex, or when the Rho helicase catches up along the RNA and pulls the polymerase off.\n\n**Translation.** The 70S ribosome is two subunits: 30S, which holds the 16S ribosomal RNA and about 21 proteins, and 50S, with the 23S and 5S RNAs and about 31 proteins. The 30S finds the start of a message by base-pairing a short sequence in the mRNA, the Shine-Dalgarno sequence, with the end of its own 16S RNA. Initiation factors position a special formyl-methionine tRNA, the 50S joins, and elongation begins.\n\nEach cycle: EF-Tu delivers an aminoacyl-tRNA and checks it against the codon; the peptide bond is then formed by the 23S ribosomal RNA itself, not by any protein — the ribosome is a ribozyme; EF-G then pushes the ribosome one codon along. This runs at roughly 15 to 20 amino acids per second. At a stop codon, release factors RF1 or RF2 cut the finished protein loose, and RRF with EF-G takes the ribosome apart for reuse.\n\n**Why they are coupled.** Because there is no nuclear membrane, several ribosomes typically load onto one mRNA to form a polysome while that mRNA is still being transcribed. Bacterial mRNAs are also short-lived, with half-lives of only a few minutes, so expression can be changed quickly.",
     "key_points": [
       "Core RNA polymerase plus a sigma factor finds the promoter; swapping sigmas switches whole programmes",
       "Transcription runs at about 40 to 80 nucleotides per second; translation at about 15 to 20 amino acids per second",
       "The peptide bond is formed by ribosomal RNA, so the ribosome is a ribozyme",
       "EF-Tu delivers tRNAs and EF-G translocates; both are among the most abundant proteins in the cell",
-      "Transcription and translation are coupled \u2014 no nucleus separates them",
+      "Transcription and translation are coupled — no nucleus separates them",
       "Bacterial mRNA lives only minutes, so the cell can change its mind quickly"
     ],
     "ingredients": [
@@ -496,7 +697,7 @@
         "nuclear export",
         "spliceosome"
       ],
-      "explanation": "A eukaryotic mRNA is capped, spliced to remove introns, given a poly-A tail and exported from the nucleus before any ribosome sees it. E. coli does none of this. Its protein-coding genes have no introns, its messages are translated as they are made, and a bacterial mRNA is typically polycistronic \u2014 one message encoding several proteins of the same pathway, read from one promoter as an operon. The lac operon is the classic example."
+      "explanation": "A eukaryotic mRNA is capped, spliced to remove introns, given a poly-A tail and exported from the nucleus before any ribosome sees it. E. coli does none of this. Its protein-coding genes have no introns, its messages are translated as they are made, and a bacterial mRNA is typically polycistronic — one message encoding several proteins of the same pathway, read from one promoter as an operon. The lac operon is the classic example."
     },
     "related": [
       "nucleoid-organization",
@@ -525,6 +726,81 @@
       "by": null,
       "date": null,
       "notes": "Written by Claude from general knowledge. Elongation rates and subunit protein counts are the claims most worth checking. Consider splitting into two cards once there are enough of them."
+    },
+    "i18n": {
+      "es": {
+        "title": "Leer los genes: transcripción y traducción",
+        "aliases": [
+          "transcripción",
+          "traducción",
+          "síntesis de proteínas",
+          "cómo se fabrican las proteínas",
+          "ARN polimerasa",
+          "ribosoma",
+          "ARNm",
+          "dogma central",
+          "expresión génica",
+          "cómo lee el ADN la célula",
+          "splicing",
+          "corte y empalme",
+          "procesamiento del ARNm"
+        ],
+        "summary": "Un gen se lee a ARN por la ARN polimerasa, y ese ARN se lee a proteína por los ribosomas. En E. coli los dos pasos ocurren en el mismo espacio y al mismo tiempo: no hay núcleo que los separe, así que los ribosomas se enganchan a un ARNm y empiezan a fabricar proteína mientras la ARN polimerasa sigue transcribiendo el otro extremo. Ese acoplamiento es una de las mayores diferencias prácticas entre una bacteria y una célula eucariota, y es la razón por la que en este modelo los ribosomas se agolpan justo contra el borde del nucleoide.",
+        "key_points": [
+          "La ARN polimerasa central más un factor sigma encuentra el promotor; cambiar de sigma enciende programas enteros",
+          "La transcripción va a unos 40-80 nucleótidos por segundo; la traducción a unos 15-20 aminoácidos por segundo",
+          "El enlace peptídico lo forma el ARN ribosómico, así que el ribosoma es una ribozima",
+          "EF-Tu entrega los ARNt y EF-G transloca; ambas están entre las proteínas más abundantes de la célula",
+          "Transcripción y traducción están acopladas: ningún núcleo las separa",
+          "El ARNm bacteriano vive solo minutos, así que la célula puede cambiar de idea rápido"
+        ],
+        "contrast": "Un ARNm eucariota recibe caperuza, se corta y empalma para quitar intrones, se le añade una cola de poli-A y se exporta del núcleo antes de que ningún ribosoma lo vea. E. coli no hace nada de esto. Sus genes codificantes no tienen intrones, sus mensajes se traducen mientras se fabrican, y un ARNm bacteriano suele ser policistrónico: un solo mensaje que codifica varias proteínas de la misma ruta, leído desde un promotor como un operón. El operón lac es el ejemplo clásico.",
+        "not_in_ecoli": [
+          "núcleo",
+          "splicing del ARNm",
+          "intrones",
+          "caperuza 5'",
+          "cola de poli-A",
+          "exportación nuclear",
+          "espliceosoma"
+        ]
+      },
+      "pt": {
+        "title": "Ler os genes: transcrição e tradução",
+        "aliases": [
+          "transcrição",
+          "tradução",
+          "síntese de proteínas",
+          "como as proteínas são feitas",
+          "RNA polimerase",
+          "ribossomo",
+          "mRNA",
+          "dogma central",
+          "expressão gênica",
+          "como a célula lê o DNA",
+          "splicing",
+          "processamento do mRNA"
+        ],
+        "summary": "Um gene é lido para RNA pela RNA polimerase, e esse RNA é lido para proteína pelos ribossomos. Na E. coli as duas etapas acontecem no mesmo espaço e ao mesmo tempo: não há núcleo que as separe, então os ribossomos engatam num mRNA e começam a produzir proteína enquanto a RNA polimerase ainda transcreve a outra ponta. Esse acoplamento é uma das maiores diferenças práticas entre uma bactéria e uma célula eucariótica, e é por isso que neste modelo os ribossomos se amontoam logo na borda do nucleoide.",
+        "key_points": [
+          "A RNA polimerase central mais um fator sigma encontra o promotor; trocar de sigma liga programas inteiros",
+          "A transcrição corre a cerca de 40-80 nucleotídeos por segundo; a tradução a cerca de 15-20 aminoácidos por segundo",
+          "A ligação peptídica é formada pelo RNA ribossômico, de modo que o ribossomo é uma ribozima",
+          "EF-Tu entrega os tRNAs e EF-G transloca; ambas estão entre as proteínas mais abundantes da célula",
+          "Transcrição e tradução são acopladas: nenhum núcleo as separa",
+          "O mRNA bacteriano vive apenas minutos, então a célula pode mudar de ideia rapidamente"
+        ],
+        "contrast": "Um mRNA eucariótico recebe capuz, é processado para remover íntrons, ganha uma cauda poli-A e é exportado do núcleo antes que qualquer ribossomo o veja. A E. coli não faz nada disso. Seus genes codificantes não têm íntrons, suas mensagens são traduzidas enquanto são feitas, e um mRNA bacteriano costuma ser policistrônico: uma só mensagem codificando várias proteínas da mesma via, lida a partir de um promotor como um operon. O operon lac é o exemplo clássico.",
+        "not_in_ecoli": [
+          "núcleo",
+          "splicing do mRNA",
+          "íntrons",
+          "capuz 5'",
+          "cauda poli-A",
+          "exportação nuclear",
+          "spliceossomo"
+        ]
+      }
     }
   }
 }

@@ -24,36 +24,182 @@
     "At fast growth, new rounds start before the old ones finish — multifork replication"
   ],
   "ingredients": [
-    "dnaA", "dnaB", "dnaC", "dnaG", "dnaE", "dnaQ", "dnaN", "holA",
-    "ssb", "polA", "ligA", "gyrase", "topA", "parC", "parE", "seqA", "rep", "mukBEF"
+    "dnaA",
+    "dnaB",
+    "dnaC",
+    "dnaG",
+    "dnaE",
+    "dnaQ",
+    "dnaN",
+    "holA",
+    "ssb",
+    "polA",
+    "ligA",
+    "gyrase",
+    "topA",
+    "parC",
+    "parE",
+    "seqA",
+    "rep",
+    "mukBEF"
   ],
   "scene": {
     "focus": "nucleoid",
-    "highlight": ["dnaB", "dnaE", "dnaN", "ssb"],
-    "layers": { "dna": true, "membranes": false },
+    "highlight": [
+      "dnaB",
+      "dnaE",
+      "dnaN",
+      "ssb"
+    ],
+    "layers": {
+      "dna": true,
+      "membranes": false
+    },
     "steps": [
-      { "caption": "DnaA opens the helix at oriC and DnaC loads the helicase.", "highlight": ["dnaA", "dnaC", "dnaB"], "focus": "nucleoid" },
-      { "caption": "DnaB unwinds; SSB holds the single strands open; primase lays RNA primers.", "highlight": ["dnaB", "ssb", "dnaG"] },
-      { "caption": "Pol III, held on by the beta clamp, copies both strands.", "highlight": ["dnaE", "dnaQ", "dnaN", "holA"] },
-      { "caption": "Pol I removes the primers and ligase seals the nicks.", "highlight": ["polA", "ligA"] },
-      { "caption": "Gyrase relieves the strain ahead; topoisomerase IV unlinks the two finished copies.", "highlight": ["gyrase", "parC", "parE"] }
+      {
+        "caption": "DnaA opens the helix at oriC and DnaC loads the helicase.",
+        "highlight": [
+          "dnaA",
+          "dnaC",
+          "dnaB"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "DnaB unwinds; SSB holds the single strands open; primase lays RNA primers.",
+        "highlight": [
+          "dnaB",
+          "ssb",
+          "dnaG"
+        ]
+      },
+      {
+        "caption": "Pol III, held on by the beta clamp, copies both strands.",
+        "highlight": [
+          "dnaE",
+          "dnaQ",
+          "dnaN",
+          "holA"
+        ]
+      },
+      {
+        "caption": "Pol I removes the primers and ligase seals the nicks.",
+        "highlight": [
+          "polA",
+          "ligA"
+        ]
+      },
+      {
+        "caption": "Gyrase relieves the strain ahead; topoisomerase IV unlinks the two finished copies.",
+        "highlight": [
+          "gyrase",
+          "parC",
+          "parE"
+        ]
+      }
     ]
   },
   "contrast": {
-    "not_in_ecoli": ["S phase", "multiple origins per chromosome", "telomerase", "nuclear envelope", "licensing by MCM"],
+    "not_in_ecoli": [
+      "S phase",
+      "multiple origins per chromosome",
+      "telomerase",
+      "nuclear envelope",
+      "licensing by MCM"
+    ],
     "explanation": "A eukaryotic chromosome is linear, fires from many origins, is copied only during S phase, and needs telomerase to maintain its ends. E. coli's chromosome is circular with one origin, has no ends to maintain, and does not confine replication to a phase of the cycle at all — at fast growth it is replicating essentially continuously."
   },
-  "related": ["nucleoid-organization", "binary-fission", "transcription-translation"],
+  "related": [
+    "nucleoid-organization",
+    "binary-fission",
+    "transcription-translation"
+  ],
   "sources": [
-    { "label": "Kornberg & Baker, DNA Replication, 2nd ed., University Science Books", "url": "https://uscibooks.aip.org" },
-    { "label": "Reyes-Lamothe et al. 2010, Stoichiometry and architecture of active DNA replication machinery in Escherichia coli, Science 328:498", "doi": "10.1126/science.1185757" },
-    { "label": "Fossum et al. 2007, Organization of sister origins and replisomes for multifork replication in Escherichia coli, EMBO J 26:4514", "doi": "10.1038/sj.emboj.7601871" },
-    { "label": "EcoCyc: DNA replication", "url": "https://ecocyc.org" }
+    {
+      "label": "Kornberg & Baker, DNA Replication, 2nd ed., University Science Books",
+      "url": "https://uscibooks.aip.org"
+    },
+    {
+      "label": "Reyes-Lamothe et al. 2010, Stoichiometry and architecture of active DNA replication machinery in Escherichia coli, Science 328:498",
+      "doi": "10.1126/science.1185757"
+    },
+    {
+      "label": "Fossum et al. 2007, Organization of sister origins and replisomes for multifork replication in Escherichia coli, EMBO J 26:4514",
+      "doi": "10.1038/sj.emboj.7601871"
+    },
+    {
+      "label": "EcoCyc: DNA replication",
+      "url": "https://ecocyc.org"
+    }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
     "notes": "Written by Claude from general knowledge. Check the fork rate, Okazaki fragment length and the Tus/ter description before use."
+  },
+  "i18n": {
+    "es": {
+      "title": "Copiar el cromosoma",
+      "aliases": [
+        "replicación del ADN",
+        "cómo se copia el ADN",
+        "horquilla de replicación",
+        "origen de replicación",
+        "oriC",
+        "fragmentos de Okazaki",
+        "ADN polimerasa",
+        "replicación semiconservativa",
+        "fase S"
+      ],
+      "summary": "La replicación empieza en un único sitio del cromosoma circular llamado oriC y avanza en ambas direcciones a la vez, de modo que dos horquillas recorren el círculo en sentidos opuestos y se encuentran más o menos enfrente del inicio. Cada horquilla copia unas mil bases por segundo, y dar la vuelta completa lleva unos 40 minutos. Una célula de crecimiento rápido se divide más deprisa que eso, así que inicia la ronda siguiente antes de terminar la anterior y acaba con varios cromosomas parcialmente copiados a la vez.",
+      "key_points": [
+        "Un origen, dos horquillas, bidireccional sobre un cromosoma circular",
+        "Unas 1.000 bases por segundo y por horquilla; alrededor de 40 minutos para todo el genoma",
+        "La pinza deslizante beta es lo que hace a la Pol III rápida y procesiva",
+        "La hebra retrasada se construye como fragmentos de Okazaki; luego Pol I y la ligasa rematan las uniones",
+        "La girasa resuelve el superenrollamiento por delante; la topoisomerasa IV desenlaza las copias terminadas",
+        "En crecimiento rápido, las rondas nuevas empiezan antes de terminar las viejas: replicación multihorquilla"
+      ],
+      "contrast": "Un cromosoma eucariota es lineal, dispara desde muchos orígenes, se copia solo durante la fase S y necesita telomerasa para mantener sus extremos. El cromosoma de E. coli es circular, con un solo origen, no tiene extremos que mantener y no confina la replicación a una fase del ciclo: en crecimiento rápido está replicando prácticamente sin parar.",
+      "not_in_ecoli": [
+        "fase S",
+        "múltiples orígenes por cromosoma",
+        "telomerasa",
+        "envoltura nuclear",
+        "licenciamiento por MCM"
+      ]
+    },
+    "pt": {
+      "title": "Copiar o cromossomo",
+      "aliases": [
+        "replicação do DNA",
+        "como o DNA é copiado",
+        "forquilha de replicação",
+        "origem de replicação",
+        "oriC",
+        "fragmentos de Okazaki",
+        "DNA polimerase",
+        "replicação semiconservativa",
+        "fase S"
+      ],
+      "summary": "A replicação começa num único sítio do cromossomo circular chamado oriC e avança nos dois sentidos ao mesmo tempo, de modo que duas forquilhas percorrem o círculo em direções opostas e se encontram mais ou menos do lado oposto ao início. Cada forquilha copia cerca de mil bases por segundo, e dar a volta completa leva cerca de 40 minutos. Uma célula de crescimento rápido divide-se mais depressa do que isso, então inicia a rodada seguinte antes de terminar a anterior e acaba com vários cromossomos parcialmente copiados ao mesmo tempo.",
+      "key_points": [
+        "Uma origem, duas forquilhas, bidirecional num cromossomo circular",
+        "Cerca de 1.000 bases por segundo por forquilha; cerca de 40 minutos para todo o genoma",
+        "A pinça deslizante beta é o que torna a Pol III rápida e processiva",
+        "A fita tardia é construída como fragmentos de Okazaki; depois Pol I e a ligase arrematam as junções",
+        "A girase resolve o superenrolamento à frente; a topoisomerase IV desenlaça as cópias terminadas",
+        "Em crescimento rápido, novas rodadas começam antes de as antigas terminarem: replicação multiforquilha"
+      ],
+      "contrast": "Um cromossomo eucariótico é linear, dispara a partir de muitas origens, é copiado somente durante a fase S e precisa de telomerase para manter suas extremidades. O cromossomo da E. coli é circular, com uma só origem, não tem extremidades a manter e não confina a replicação a uma fase do ciclo: em crescimento rápido está replicando praticamente sem parar.",
+      "not_in_ecoli": [
+        "fase S",
+        "múltiplas origens por cromossomo",
+        "telomerase",
+        "envoltório nuclear",
+        "licenciamento por MCM"
+      ]
+    }
   }
 }
