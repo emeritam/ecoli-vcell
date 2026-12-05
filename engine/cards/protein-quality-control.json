@@ -148,7 +148,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. Check the 'roughly a tenth of proteins pass through GroEL' figure and the tmRNA tagging description before use."
+    "notes": "Written by Claude from general knowledge. Check the 'roughly a tenth of proteins pass through GroEL' figure and the tmRNA tagging description before use.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

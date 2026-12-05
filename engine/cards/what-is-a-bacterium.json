@@ -146,7 +146,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. The composition percentages, protein count and crowding figure should be checked against Cell Biology by the Numbers and Lehninger ch. 1 — they are the numbers most likely to be quoted back."
+    "notes": "Written by Claude from general knowledge. The composition percentages, protein count and crowding figure should be checked against Cell Biology by the Numbers and Lehninger ch. 1 — they are the numbers most likely to be quoted back.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

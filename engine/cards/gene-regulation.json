@@ -156,7 +156,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. Check the number of two-component systems in E. coli and the ppGpp/DksA mechanism against the cited reviews and Lehninger ch. 28."
+    "notes": "Written by Claude from general knowledge. Check the number of two-component systems in E. coli and the ppGpp/DksA mechanism against the cited reviews and Lehninger ch. 28.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

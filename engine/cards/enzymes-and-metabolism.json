@@ -194,7 +194,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. The 10^10 rate-enhancement figure, the glycolysis ATP/NADH yields and the claim that E. coli makes all twenty amino acids are the three to check first — Lehninger ch. 6 and 14 cover all of them."
+    "notes": "Written by Claude from general knowledge. The 10^10 rate-enhancement figure, the glycolysis ATP/NADH yields and the claim that E. coli makes all twenty amino acids are the three to check first — Lehninger ch. 6 and 14 cover all of them.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

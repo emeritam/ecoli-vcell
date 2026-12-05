@@ -196,6 +196,14 @@
         },
         "notes": {
           "type": "string"
+        },
+        "provenance": {
+          "enum": [
+            "claude-memory",
+            "claude-sourced",
+            "human-written"
+          ],
+          "description": "How the text was produced, which is NOT the same as whether it is correct. claude-memory: an AI wrote it from its own knowledge, citations chosen as where a claim should be verifiable rather than where it came from. claude-sourced: an AI drafted it while reading retrieved sources it can cite — better grounded, still unverified. human-written: a person with domain expertise wrote it. All three start with status 'draft'. Only a human marking status 'reviewed' means the biology has been checked."
         }
       }
     },

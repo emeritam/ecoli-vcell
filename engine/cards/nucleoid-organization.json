@@ -96,7 +96,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use."
+    "notes": "Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

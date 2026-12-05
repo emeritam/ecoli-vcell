@@ -16,20 +16,20 @@
     "how does bleach kill bacteria",
     "disinfectant",
     "can bacteria become immune",
-    "why should I finish my antibiotics",
     "beta-lactamase",
     "selective toxicity"
   ],
   "level": "intro",
-  "summary": "Every useful antibiotic exploits something bacteria have and you do not. There is no peptidoglycan in your body, your ribosomes are 80S rather than 70S, and your DNA gyrase is different enough to miss. That gap is called selective toxicity and it is the whole basis of the field. Resistance arises because a culture contains billions of cells each mutating independently, because resistance genes travel between species on plasmids, and because a Gram-negative cell already has an outer membrane and efflux pumps working against the drug before any mutation happens.",
-  "detail": "**The main targets.** The cell wall: beta-lactams block the transpeptidases (PBPs such as FtsI, MrcA, MrcB) that cross-link peptidoglycan, and vancomycin binds the precursor itself. The ribosome: aminoglycosides, tetracyclines, macrolides and chloramphenicol each jam a different step of translation on the 70S ribosome without touching your 80S one. DNA: fluoroquinolones trap gyrase and topoisomerase IV mid-reaction, turning them into enzymes that cut DNA and fail to reseal it. RNA polymerase: rifampicin plugs the channel the growing RNA exits through. Folate synthesis: sulfonamides and trimethoprim block a pathway you do not have, because you eat folate instead of making it.\n\n**Four ways out.** Destroy the drug — beta-lactamases such as AmpC hydrolyse the beta-lactam ring, and some now defeat nearly every member of the class. Pump it out — AcrAB-TolC spans the whole envelope and exports a remarkably broad range of compounds. Change the target — a point mutation in gyrase or in a ribosomal protein can be enough. Keep it out — losing or narrowing a porin reduces how much ever gets in.\n\n**Why it spreads so fast.** Resistance genes are frequently carried on plasmids, often clustered on integrons, and conjugation moves them between species in hours. This is why resistance does not have to evolve independently in each pathogen: it is shared, and an environment that selects for it is doing the selecting on a shared gene pool.\n\n**Endotoxin.** The lipid A part of LPS in the Gram-negative outer membrane is recognised by the human immune system at very low concentration. Killing a large number of Gram-negative bacteria quickly releases a great deal of it, which is one reason severe Gram-negative infection can progress to septic shock. The molecule is a structural lipid to the bacterium and a danger signal to you.",
+  "summary": "Every useful antibiotic exploits a difference between bacteria and you. Some differences are absolute: there is no peptidoglycan anywhere in your body, and no DNA gyrase — that enzyme is bacterial, and your topoisomerase II is a different protein. Others are only a matter of degree: your cytoplasmic ribosomes are 80S rather than 70S, and trimethoprim's target exists in you too, it just binds the drug far more weakly. That gap — absolute or partial — is called selective toxicity and the whole field rests on it. Where the gap is narrow is exactly where side effects come from. Resistance arises because a culture contains billions of cells each mutating independently, because resistance genes travel between species on plasmids, and because a Gram-negative cell already has an outer membrane and efflux pumps working against the drug before any mutation happens.",
+  "detail": "**The main targets.** *The cell wall*: beta-lactams block the transpeptidases — penicillin-binding proteins such as FtsI (PBP3), MrcA (PBP1a) and MrcB (PBP1b) — that cross-link peptidoglycan, so the wall cannot be repaired as it grows and the cell lyses. Fosfomycin hits an earlier step, MurA, the first committed enzyme of the pathway. Vancomycin binds the precursor itself, though it barely touches *E. coli*: the outer membrane excludes it, which is why it is a Gram-positive drug. *The ribosome*: aminoglycosides, tetracyclines, macrolides and chloramphenicol each jam a different step of translation on the 70S ribosome. *DNA*: fluoroquinolones trap gyrase and topoisomerase IV mid-reaction, turning them into enzymes that cut DNA and fail to reseal it. *RNA polymerase*: rifampicin binds a pocket in the beta subunit deep inside the RNA exit channel, stalling the transcript at two or three nucleotides. *Folate synthesis*: sulfonamides block dihydropteroate synthase, an enzyme you genuinely do not have. Trimethoprim is a different case — it blocks dihydrofolate reductase, which you **do** have; its selectivity comes from binding the bacterial enzyme far more tightly, not from the enzyme being absent.\n\n**How clean is selective toxicity?** Less clean than the textbook version, and the exceptions are where side effects live. Your mitochondrial ribosomes descend from a bacterium and resemble the bacterial one, which is the documented route to aminoglycoside and oxazolidinone toxicity — so \"it doesn't touch your ribosomes\" is true only of the ones in your cytoplasm. Fluoroquinolones have off-target activity on human topoisomerase II. Trimethoprim does inhibit human DHFR, just weakly. Selectivity is usually a ratio, not an absolute.\n\n**Five ways out.** *Destroy the drug* — beta-lactamases hydrolyse the beta-lactam ring. Note that AmpC is a class C cephalosporinase and does **not** hydrolyse carbapenems; the broadest enzymes are the carbapenemases such as KPC and NDM-1. *Pump it out* — AcrAB-TolC spans the whole envelope and exports a remarkably broad range of compounds. *Change the target* — a point mutation in gyrase or in a ribosomal protein can be enough. *Protect the target* — Qnr binds gyrase and Tet(M) binds the ribosome, shielding them from the drug without altering them. *Keep it out* — losing or narrowing a porin reduces how much ever gets in.\n\n**Why it spreads so fast.** Resistance genes are frequently carried on plasmids, often clustered on integrons, and conjugation moves them between species. This is why resistance does not have to evolve independently in each pathogen: it is shared, and an environment that selects for it is selecting on a shared gene pool.\n\n**Endotoxin.** Lipid A, the membrane-anchoring part of LPS in the Gram-negative outer membrane, is detected by the human receptor TLR4 and triggers inflammation. Antibiotic treatment can release it — but not in the way intuition suggests. The **largest** release comes from drugs that make cells filament and lyse slowly, such as the PBP3-specific beta-lactams; agents that kill quickly, like carbapenems and aminoglycosides, release relatively **little**. Whether that difference changes outcomes is still debated, and septic shock is driven mainly by the LPS present during the infection itself rather than by treatment. The molecule is a structural lipid to the bacterium and a danger signal to you.",
   "key_points": [
-    "Every antibiotic exploits a difference between bacterial and human cells — selective toxicity",
+    "Every antibiotic exploits a difference between bacterial and human cells — sometimes absolute, often only a matter of degree",
     "The commonest targets are the wall, the 70S ribosome, gyrase, RNA polymerase and folate synthesis",
-    "Resistance works four ways: destroy the drug, pump it out, change the target, keep it out",
-    "Resistance genes travel between species on plasmids, so it need not evolve twice",
+    "You have no gyrase and no dihydropteroate synthase; you DO have dihydrofolate reductase, so trimethoprim works on affinity, not absence",
+    "Resistance works five ways: destroy the drug, pump it out, change the target, protect the target, keep it out",
+    "Resistance genes travel between species on plasmids, so resistance need not evolve twice",
     "A Gram-negative cell starts with an outer membrane and efflux pumps already in its favour",
-    "Lipid A of LPS is an endotoxin: a structural lipid to the cell, a danger signal to you"
+    "Antibiotic-induced endotoxin release is highest with slow, filamenting killing — not with fast killing"
   ],
   "ingredients": [
     "ftsI",
@@ -62,13 +62,12 @@
     ],
     "steps": [
       {
-        "caption": "Beta-lactams block the enzymes that cross-link the wall, so it cannot be repaired as it grows.",
+        "caption": "Beta-lactams block the transpeptidases that cross-link the wall, so it cannot be repaired as it grows.",
         "highlight": [
           "ftsI",
           "mrcA",
           "mrcB",
-          "mrdA",
-          "murA"
+          "mrdA"
         ],
         "focus": "membrane"
       },
@@ -110,6 +109,14 @@
           "ompF"
         ],
         "focus": "membrane"
+      },
+      {
+        "caption": "Lipid A, made by LpxC and friends, is a structural lipid here and a danger signal to you.",
+        "highlight": [
+          "lpxC",
+          "waaA"
+        ],
+        "focus": "membrane"
       }
     ]
   },
@@ -122,9 +129,9 @@
       "white blood cell",
       "antifungal"
     ],
-    "explanation": "Antibiotics only work on bacteria. A virus has no wall, no ribosome of its own and no metabolism to poison, so taking antibiotics for a cold does nothing except select for resistance in the bacteria you happen to be carrying. Fungi are eukaryotes with 80S ribosomes and no peptidoglycan, which is exactly why antifungals are harder to design and more toxic — there is far less difference to exploit."
+    "explanation": "Antibiotics only work on bacteria. A virus has no wall, no ribosome of its own and no metabolism to poison, so taking antibiotics for a cold does nothing against the virus while still disrupting your microbiome, risking side effects, and selecting for resistance in the bacteria you happen to be carrying. Fungi are eukaryotes: 80S ribosomes, and a wall of chitin and glucans rather than peptidoglycan. There is still something to exploit — ergosterol in place of cholesterol, and that fungal wall — but far less of it, which is why antifungals are harder to design and more toxic."
   },
-  "across_prokaryotes": "Susceptibility follows the envelope, which is why the Gram stain still guides treatment a century later. **Gram-positives have no outer membrane**, so drugs reach the membrane and the wall easily; penicillin was transformative against them first. Gram-negatives are intrinsically more resistant to many drugs before any gene changes. **Mycobacteria** add a waxy mycolic acid layer and need their own drug classes and months of treatment. **Mycoplasma has no wall**, so every wall-targeting antibiotic is useless against it by default. **Archaea are largely untouched by antibacterial antibiotics**: no peptidoglycan, and ribosomes with eukaryote-like initiation factors. Many antibiotics are themselves made by bacteria and fungi competing in soil, which means resistance genes are ancient — they have been found in permafrost tens of thousands of years old, long predating any clinical use.",
+  "across_prokaryotes": "Susceptibility follows the envelope, which is why the Gram stain, devised in the 1880s, still guides treatment today. **Gram-positives have no outer membrane**, so drugs reach the membrane and the wall easily; penicillin was transformative against them first. Gram-negatives are intrinsically more resistant to many drugs before any gene changes. **Mycobacteria** add a waxy mycolic acid layer and need their own drug classes and months of treatment. **Mycoplasma has no wall**, so every wall-targeting antibiotic is useless against it by default. **Archaea are largely untouched by antibacterial antibiotics**: no peptidoglycan, and ribosomes with eukaryote-like initiation factors. Many antibiotics are themselves made by soil bacteria and fungi — what role they play there at natural concentrations is debated — which means resistance genes are ancient — they have been found in 30,000-year-old permafrost, long predating any clinical use.",
   "related": [
     "cell-envelope",
     "transcription-translation",
@@ -145,13 +152,34 @@
     {
       "label": "Raetz & Whitfield 2002, Lipopolysaccharide endotoxins, Annu Rev Biochem 71:635",
       "doi": "10.1146/annurev.biochem.71.110601.135414"
+    },
+    {
+      "label": "Lepper et al. 2002, Clinical implications of antibiotic-induced endotoxin release in septic shock, Intensive Care Med 28:824",
+      "doi": "10.1007/s00134-002-1330-6"
+    },
+    {
+      "label": "Wilson et al. 2020, Target protection as a key antibiotic resistance mechanism, Nat Rev Microbiol 18:637",
+      "doi": "10.1038/s41579-020-0386-z"
+    },
+    {
+      "label": "Ranjitkar et al. 2019, Target (MIC) and PBP binding of beta-lactams in E. coli, mSphere 4:e00074-19",
+      "doi": "10.1128/mSphere.00074-19"
+    },
+    {
+      "label": "Campbell et al. 2001, Structural mechanism for rifampicin inhibition of bacterial RNA polymerase, Cell 104:901",
+      "doi": "10.1016/s0092-8674(01)00286-0"
+    },
+    {
+      "label": "Klobucar et al. 2021, Chemical screens in E. coli and the outer membrane permeability barrier, ACS Chem Biol 16:929",
+      "doi": "10.1021/acschembio.1c00179"
     }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge, and it touches clinical ground — check the drug-class target list and the endotoxin/septic shock description carefully before this is shown to learners."
+    "notes": "CORRECTED 2026-12-05 after a sourced fact-check (PubMed/PMC) that found four substantive errors: humans have no gyrase; trimethoprim's target DHFR DOES exist in humans; antibiotic-induced endotoxin release is highest with slow filamenting lysis, not fast killing; and murA was wrongly listed as a beta-lactam target (it is fosfomycin's). Target protection added as a fifth resistance mechanism. The added sources were retrieved and read by that fact-check, not by the AI that wrote this card. STILL AWAITING HUMAN REVIEW — the clinical content in particular. Unresolved: no sourced figure for the concentration at which lipid A is detected.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {
@@ -170,18 +198,18 @@
         "cómo mata la lejía a las bacterias",
         "desinfectante",
         "pueden volverse inmunes las bacterias",
-        "por qué debo terminar el antibiótico",
         "betalactamasa",
         "toxicidad selectiva"
       ],
-      "summary": "Todo antibiótico útil explota algo que las bacterias tienen y tú no. No hay peptidoglicano en tu cuerpo, tus ribosomas son 80S y no 70S, y tu ADN girasa es lo bastante distinta como para pasar desapercibida. Esa diferencia se llama toxicidad selectiva y es la base entera del campo. La resistencia aparece porque un cultivo tiene miles de millones de células mutando por separado, porque los genes de resistencia viajan entre especies en plásmidos, y porque una Gram negativa ya tiene membrana externa y bombas de eflujo trabajando contra el fármaco antes de cualquier mutación.",
+      "summary": "Todo antibiótico útil explota una diferencia entre las bacterias y tú. Algunas diferencias son absolutas: no hay peptidoglicano en ninguna parte de tu cuerpo, y tampoco ADN girasa — esa enzima es bacteriana, y tu topoisomerasa II es otra proteína. Otras son solo cuestión de grado: tus ribosomas citoplasmáticos son 80S y no 70S, y el blanco del trimetoprim también existe en ti, solo que une el fármaco mucho más débilmente. Esa distancia —absoluta o parcial— se llama toxicidad selectiva y en ella descansa todo el campo. Donde la distancia es estrecha es justo donde aparecen los efectos adversos. La resistencia surge porque un cultivo tiene miles de millones de células mutando por separado, porque los genes de resistencia viajan entre especies en plásmidos, y porque una Gram negativa ya tiene membrana externa y bombas de eflujo trabajando contra el fármaco antes de cualquier mutación.",
       "key_points": [
-        "Todo antibiótico explota una diferencia entre la célula bacteriana y la humana: toxicidad selectiva",
+        "Todo antibiótico explota una diferencia entre la célula bacteriana y la humana: a veces absoluta, a menudo solo de grado",
         "Los blancos más comunes son la pared, el ribosoma 70S, la girasa, la ARN polimerasa y la síntesis de folato",
-        "La resistencia funciona de cuatro maneras: destruir el fármaco, bombearlo fuera, cambiar el blanco, no dejarlo entrar",
+        "No tienes girasa ni dihidropteroato sintasa; sí tienes dihidrofolato reductasa, así que el trimetoprim actúa por afinidad, no por ausencia",
+        "La resistencia funciona de cinco maneras: destruir el fármaco, bombearlo fuera, cambiar el blanco, proteger el blanco, no dejarlo entrar",
         "Los genes de resistencia viajan entre especies en plásmidos, así que no hace falta que evolucionen dos veces",
         "Una Gram negativa parte con la membrana externa y las bombas de eflujo a su favor",
-        "El lípido A del LPS es una endotoxina: lípido estructural para la célula, señal de peligro para ti"
+        "La liberación de endotoxina inducida por antibióticos es mayor con una muerte lenta y filamentosa, no con una muerte rápida"
       ],
       "not_in_ecoli": [
         "antiviral",
@@ -191,8 +219,8 @@
         "glóbulo blanco",
         "antifúngico"
       ],
-      "contrast": "Los antibióticos solo funcionan contra bacterias. Un virus no tiene pared, ni ribosoma propio, ni metabolismo que envenenar, así que tomar antibióticos para un resfriado no hace nada salvo seleccionar resistencia en las bacterias que llevas encima. Los hongos son eucariotas con ribosomas 80S y sin peptidoglicano, y justo por eso los antifúngicos son más difíciles de diseñar y más tóxicos: hay mucha menos diferencia que explotar.",
-      "across_prokaryotes": "La susceptibilidad sigue a la envoltura, y por eso la tinción de Gram sigue guiando el tratamiento un siglo después. **Las Gram positivas no tienen membrana externa**, así que los fármacos llegan fácil a la membrana y la pared; la penicilina fue transformadora primero contra ellas. Las Gram negativas son intrínsecamente más resistentes antes de cualquier cambio génico. **Las micobacterias** añaden una capa cerosa de ácidos micólicos y necesitan sus propias clases de fármacos y meses de tratamiento. **Mycoplasma no tiene pared**, así que todo antibiótico dirigido a la pared le resulta inútil por defecto. **Las arqueas apenas se ven afectadas por los antibacterianos**: sin peptidoglicano y con ribosomas de factores de iniciación eucariotas. Muchos antibióticos los fabrican bacterias y hongos compitiendo en el suelo, así que los genes de resistencia son antiguos: se han encontrado en permafrost de decenas de miles de años, mucho antes de cualquier uso clínico."
+      "contrast": "Los antibióticos solo funcionan contra bacterias. Un virus no tiene pared, ni ribosoma propio, ni metabolismo que envenenar, así que tomar antibióticos para un resfriado no hace nada contra el virus y en cambio altera tu microbiota, expone a efectos adversos y selecciona resistencia en las bacterias que ya llevas encima. Los hongos son eucariotas: ribosomas 80S y una pared de quitina y glucanos en lugar de peptidoglicano. Todavía hay algo que explotar —ergosterol en vez de colesterol, y esa pared fúngica— pero mucho menos, y por eso los antifúngicos son más difíciles de diseñar y más tóxicos.",
+      "across_prokaryotes": "La susceptibilidad sigue a la envoltura, y por eso la tinción de Gram, ideada en la década de 1880, sigue guiando el tratamiento hoy. **Las Gram positivas no tienen membrana externa**, así que los fármacos llegan fácil a la membrana y la pared; la penicilina fue transformadora primero contra ellas. Las Gram negativas son intrínsecamente más resistentes antes de cualquier cambio génico. **Las micobacterias** añaden una capa cerosa de ácidos micólicos y necesitan sus propias clases de fármacos y meses de tratamiento. **Mycoplasma no tiene pared**, así que todo antibiótico dirigido a la pared le resulta inútil por defecto. **Las arqueas apenas se ven afectadas por los antibacterianos**: sin peptidoglicano y con ribosomas de factores de iniciación eucariotas. Muchos antibióticos los fabrican bacterias y hongos del suelo —y qué papel cumplen allí a concentraciones naturales se discute—, así que los genes de resistencia son antiguos: se han encontrado en permafrost de 30.000 años, mucho antes de cualquier uso clínico."
     },
     "pt": {
       "title": "Antibióticos, e por que deixam de funcionar",
@@ -210,18 +238,18 @@
         "como a água sanitária mata bactérias",
         "desinfetante",
         "as bactérias podem ficar imunes",
-        "por que devo terminar o antibiótico",
         "betalactamase",
         "toxicidade seletiva"
       ],
-      "summary": "Todo antibiótico útil explora algo que as bactérias têm e você não. Não há peptidoglicano no seu corpo, seus ribossomos são 80S e não 70S, e sua DNA girase é diferente o bastante para passar despercebida. Essa diferença chama-se toxicidade seletiva e é a base inteira do campo. A resistência surge porque uma cultura tem bilhões de células mutando separadamente, porque os genes de resistência viajam entre espécies em plasmídeos, e porque uma Gram-negativa já tem membrana externa e bombas de efluxo trabalhando contra o fármaco antes de qualquer mutação.",
+      "summary": "Todo antibiótico útil explora uma diferença entre as bactérias e você. Algumas diferenças são absolutas: não há peptidoglicano em nenhuma parte do seu corpo, nem DNA girase — essa enzima é bacteriana, e sua topoisomerase II é outra proteína. Outras são apenas questão de grau: seus ribossomos citoplasmáticos são 80S e não 70S, e o alvo do trimetoprim também existe em você, só que liga o fármaco muito mais fracamente. Essa distância — absoluta ou parcial — chama-se toxicidade seletiva e nela repousa o campo inteiro. Onde a distância é estreita é justamente onde aparecem os efeitos adversos. A resistência surge porque uma cultura tem bilhões de células mutando separadamente, porque os genes de resistência viajam entre espécies em plasmídeos, e porque uma Gram-negativa já tem membrana externa e bombas de efluxo trabalhando contra o fármaco antes de qualquer mutação.",
       "key_points": [
-        "Todo antibiótico explora uma diferença entre a célula bacteriana e a humana: toxicidade seletiva",
+        "Todo antibiótico explora uma diferença entre a célula bacteriana e a humana: às vezes absoluta, muitas vezes só de grau",
         "Os alvos mais comuns são a parede, o ribossomo 70S, a girase, a RNA polimerase e a síntese de folato",
-        "A resistência funciona de quatro maneiras: destruir o fármaco, bombeá-lo para fora, mudar o alvo, não deixá-lo entrar",
+        "Você não tem girase nem di-hidropteroato sintase; tem di-hidrofolato redutase, então o trimetoprim age por afinidade, não por ausência",
+        "A resistência funciona de cinco maneiras: destruir o fármaco, bombeá-lo para fora, mudar o alvo, proteger o alvo, não deixá-lo entrar",
         "Os genes de resistência viajam entre espécies em plasmídeos, então não precisam evoluir duas vezes",
         "Uma Gram-negativa começa com a membrana externa e as bombas de efluxo a seu favor",
-        "O lipídio A do LPS é uma endotoxina: lipídio estrutural para a célula, sinal de perigo para você"
+        "A liberação de endotoxina induzida por antibióticos é maior com morte lenta e filamentosa, não com morte rápida"
       ],
       "not_in_ecoli": [
         "antiviral",
@@ -231,8 +259,8 @@
         "glóbulo branco",
         "antifúngico"
       ],
-      "contrast": "Antibióticos só funcionam contra bactérias. Um vírus não tem parede, nem ribossomo próprio, nem metabolismo a envenenar, então tomar antibiótico para um resfriado não faz nada além de selecionar resistência nas bactérias que você carrega. Fungos são eucariotos com ribossomos 80S e sem peptidoglicano, e é justamente por isso que antifúngicos são mais difíceis de projetar e mais tóxicos: há bem menos diferença a explorar.",
-      "across_prokaryotes": "A suscetibilidade segue o envelope, e por isso a coloração de Gram ainda guia o tratamento um século depois. **As Gram-positivas não têm membrana externa**, então os fármacos chegam fácil à membrana e à parede; a penicilina foi transformadora primeiro contra elas. As Gram-negativas são intrinsecamente mais resistentes antes de qualquer mudança gênica. **As micobactérias** acrescentam uma camada cerosa de ácidos micólicos e precisam de classes próprias de fármacos e meses de tratamento. **O Mycoplasma não tem parede**, então todo antibiótico dirigido à parede é inútil contra ele por padrão. **As arqueias quase não são afetadas pelos antibacterianos**: sem peptidoglicano e com ribossomos de fatores de iniciação eucarióticos. Muitos antibióticos são fabricados por bactérias e fungos competindo no solo, então os genes de resistência são antigos: foram encontrados em permafrost de dezenas de milhares de anos, muito antes de qualquer uso clínico."
+      "contrast": "Antibióticos só funcionam contra bactérias. Um vírus não tem parede, nem ribossomo próprio, nem metabolismo a envenenar, então tomar antibiótico para um resfriado não faz nada contra o vírus e ainda assim perturba sua microbiota, expõe a efeitos adversos e seleciona resistência nas bactérias que você já carrega. Fungos são eucariotos: ribossomos 80S e uma parede de quitina e glucanas em vez de peptidoglicano. Ainda há algo a explorar — ergosterol no lugar do colesterol, e essa parede fúngica — mas bem menos, e por isso os antifúngicos são mais difíceis de projetar e mais tóxicos.",
+      "across_prokaryotes": "A suscetibilidade segue o envelope, e por isso a coloração de Gram, criada na década de 1880, ainda guia o tratamento hoje. **As Gram-positivas não têm membrana externa**, então os fármacos chegam fácil à membrana e à parede; a penicilina foi transformadora primeiro contra elas. As Gram-negativas são intrinsecamente mais resistentes antes de qualquer mudança gênica. **As micobactérias** acrescentam uma camada cerosa de ácidos micólicos e precisam de classes próprias de fármacos e meses de tratamento. **O Mycoplasma não tem parede**, então todo antibiótico dirigido à parede é inútil contra ele por padrão. **As arqueias quase não são afetadas pelos antibacterianos**: sem peptidoglicano e com ribossomos de fatores de iniciação eucarióticos. Muitos antibióticos são fabricados por bactérias e fungos do solo — e qual papel cumprem ali em concentrações naturais é debatido —, então os genes de resistência são antigos: foram encontrados em permafrost de 30.000 anos, muito antes de qualquer uso clínico."
     }
   }
 }

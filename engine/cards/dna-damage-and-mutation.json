@@ -173,7 +173,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. The layered error-rate figures and the per-genome mutation rate are the numbers most worth checking against Lehninger ch. 25."
+    "notes": "Written by Claude from general knowledge. The layered error-rate figures and the per-genome mutation rate are the numbers most worth checking against Lehninger ch. 25.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

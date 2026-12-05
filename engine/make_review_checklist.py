@@ -28,6 +28,13 @@ L.append("---\n")
 for c in cards:
     done = c["review"]["status"] == "reviewed"
     L.append(f"## {'[x]' if done else '[ ]'} `{c['id']}` — {c['title']}\n")
+    prov = c["review"].get("provenance", "claude-memory")
+    label = {"claude-memory": "written by an AI from its own knowledge — citations are "
+                              "*where to verify*, not where it came from",
+             "claude-sourced": "drafted by an AI while reading retrieved sources — better "
+                               "grounded, still unverified",
+             "human-written": "written by a person with domain expertise"}[prov]
+    L.append(f"**Provenance:** `{prov}` — {label}\n")
     L.append(f"**Specifically check:** {c['review']['notes']}\n")
     L.append("**Claims most likely to be wrong** (numbers are what students quote back):\n")
     for k in c["key_points"]:

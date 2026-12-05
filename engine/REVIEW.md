@@ -23,16 +23,19 @@ Then `python3 engine/build_index.py` and, once all are done,
 
 ## [ ] `antibiotics-and-resistance` — Antibiotics, and why they stop working
 
-**Specifically check:** Written by Claude from general knowledge, and it touches clinical ground — check the drug-class target list and the endotoxin/septic shock description carefully before this is shown to learners.
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
+**Specifically check:** CORRECTED 2026-12-05 after a sourced fact-check (PubMed/PMC) that found four substantive errors: humans have no gyrase; trimethoprim's target DHFR DOES exist in humans; antibiotic-induced endotoxin release is highest with slow filamenting lysis, not fast killing; and murA was wrongly listed as a beta-lactam target (it is fosfomycin's). Target protection added as a fifth resistance mechanism. The added sources were retrieved and read by that fact-check, not by the AI that wrote this card. STILL AWAITING HUMAN REVIEW — the clinical content in particular. Unresolved: no sourced figure for the concentration at which lipid A is detected.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
 
-- [ ] Every antibiotic exploits a difference between bacterial and human cells — selective toxicity
+- [ ] Every antibiotic exploits a difference between bacterial and human cells — sometimes absolute, often only a matter of degree
 - [ ] The commonest targets are the wall, the 70S ribosome, gyrase, RNA polymerase and folate synthesis
-- [ ] Resistance works four ways: destroy the drug, pump it out, change the target, keep it out
-- [ ] Resistance genes travel between species on plasmids, so it need not evolve twice
+- [ ] You have no gyrase and no dihydropteroate synthase; you DO have dihydrofolate reductase, so trimethoprim works on affinity, not absence
+- [ ] Resistance works five ways: destroy the drug, pump it out, change the target, protect the target, keep it out
+- [ ] Resistance genes travel between species on plasmids, so resistance need not evolve twice
 - [ ] A Gram-negative cell starts with an outer membrane and efflux pumps already in its favour
-- [ ] Lipid A of LPS is an endotoxin: a structural lipid to the cell, a danger signal to you
+- [ ] Antibiotic-induced endotoxin release is highest with slow, filamenting killing — not with fast killing
 
 - [ ] the *Beyond E. coli* section — species claims about Gram-positives and archaea
 
@@ -44,6 +47,11 @@ Then `python3 engine/build_index.py` and, once all are done,
 - Blair et al. 2015, Molecular mechanisms of antibiotic resistance, Nat Rev Microbiol 13:42  ·  doi:10.1038/nrmicro3380
 - D'Costa et al. 2011, Antibiotic resistance is ancient, Nature 477:457  ·  doi:10.1038/nature10388
 - Raetz & Whitfield 2002, Lipopolysaccharide endotoxins, Annu Rev Biochem 71:635  ·  doi:10.1146/annurev.biochem.71.110601.135414
+- Lepper et al. 2002, Clinical implications of antibiotic-induced endotoxin release in septic shock, Intensive Care Med 28:824  ·  doi:10.1007/s00134-002-1330-6
+- Wilson et al. 2020, Target protection as a key antibiotic resistance mechanism, Nat Rev Microbiol 18:637  ·  doi:10.1038/s41579-020-0386-z
+- Ranjitkar et al. 2019, Target (MIC) and PBP binding of beta-lactams in E. coli, mSphere 4:e00074-19  ·  doi:10.1128/mSphere.00074-19
+- Campbell et al. 2001, Structural mechanism for rifampicin inhibition of bacterial RNA polymerase, Cell 104:901  ·  doi:10.1016/s0092-8674(01)00286-0
+- Klobucar et al. 2021, Chemical screens in E. coli and the outer membrane permeability barrier, ACS Chem Biol 16:929  ·  doi:10.1021/acschembio.1c00179
 
 **Translations** — the Spanish and Portuguese say the same thing; a correction here
 needs the same correction in `i18n.es` and `i18n.pt`.
@@ -51,6 +59,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `binary-fission` — How E. coli divides
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge and not yet checked against the cited sources. Verify the divisome assembly order and the Min/SlmA description before this is shown to learners.
 
@@ -79,6 +89,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `cell-envelope` — The cell envelope: membranes and wall
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. Check the peptidoglycan thickness, the porin size cutoff and the Lpp copy number against the cited reviews and against Lehninger ch. 11 before use.
 
@@ -109,6 +121,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `chemotaxis-and-motility` — Swimming and sensing: how the cell finds food
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. Check the motor speed, the switching time and the claim about diffusion beating swimming at short range (Purcell) before use.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -137,6 +151,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `dna-damage-and-mutation` — Damage, repair and mutation
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. The layered error-rate figures and the per-genome mutation rate are the numbers most worth checking against Lehninger ch. 25.
 
@@ -167,6 +183,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `dna-replication` — Copying the chromosome
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. Check the fork rate, Okazaki fragment length and the Tus/ter description before use.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -195,6 +213,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `energy-and-atp` — Where the energy comes from
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. Check the bo3 vs bd oxygen-affinity and pumping-stoichiometry claims, and the fermentation product list, against Unden & Bongaerts and Lehninger ch. 19.
 
@@ -225,6 +245,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `enzymes-and-metabolism` — Enzymes and the chemistry of growing
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. The 10^10 rate-enhancement figure, the glycolysis ATP/NADH yields and the claim that E. coli makes all twenty amino acids are the three to check first — Lehninger ch. 6 and 14 cover all of them.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -253,6 +275,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `gene-regulation` — Deciding which genes to use
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. Check the number of two-component systems in E. coli and the ppGpp/DksA mechanism against the cited reviews and Lehninger ch. 28.
 
@@ -284,6 +308,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `living-together` — Plasmids, biofilms and life in a community
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. Check the gut bacterial count (Sender 2016 revised the old 10:1 figure), the E. coli share of gut flora, and the probiotic statement, which should stay cautious.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -314,6 +340,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `membrane-transport` — Getting things in and out
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. The 'quarter of the inner membrane proteome' figure and the Tat folded-substrate claim are the two most worth checking.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -342,6 +370,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `nucleoid-organization` — The chromosome and how it is packed
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use.
 
@@ -372,6 +402,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `protein-quality-control` — Folding, chaperones and disposal
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. Check the 'roughly a tenth of proteins pass through GroEL' figure and the tmRNA tagging description before use.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -401,6 +433,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ## [ ] `transcription-translation` — Reading genes: transcription and translation
 
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
+
 **Specifically check:** Written by Claude from general knowledge. Elongation rates and subunit protein counts are the claims most worth checking. Consider splitting into two cards once there are enough of them.
 
 **Claims most likely to be wrong** (numbers are what students quote back):
@@ -429,6 +463,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `what-is-a-bacterium` — What a bacterium is, and what it is made of
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** Written by Claude from general knowledge. The composition percentages, protein count and crowding figure should be checked against Cell Biology by the Numbers and Lehninger ch. 1 — they are the numbers most likely to be quoted back.
 
@@ -460,6 +496,8 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 ---
 
 ## [ ] `where-these-shapes-come-from` — Where these shapes come from
+
+**Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
 
 **Specifically check:** DRAFTED FOR MERY TO REWRITE. The counts (1,506/1,988, 1,181 X-ray, 236 cryo-EM, 71 NMR, median 2.10 A) are computed from this repository's own ingredients.json and structures.csv and are correct as of 2026-12-05 — but they change on every weekly rebuild, so either keep them approximate or generate them. Everything else is Claude's general knowledge and this is the card where Mery's own expertise should replace it outright.
 

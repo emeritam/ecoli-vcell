@@ -165,7 +165,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. Check the gut bacterial count (Sender 2016 revised the old 10:1 figure), the E. coli share of gut flora, and the probiotic statement, which should stay cautious."
+    "notes": "Written by Claude from general knowledge. Check the gut bacterial count (Sender 2016 revised the old 10:1 figure), the E. coli share of gut flora, and the probiotic statement, which should stay cautious.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

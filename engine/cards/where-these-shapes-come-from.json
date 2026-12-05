@@ -132,7 +132,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "DRAFTED FOR MERY TO REWRITE. The counts (1,506/1,988, 1,181 X-ray, 236 cryo-EM, 71 NMR, median 2.10 A) are computed from this repository's own ingredients.json and structures.csv and are correct as of 2026-12-05 — but they change on every weekly rebuild, so either keep them approximate or generate them. Everything else is Claude's general knowledge and this is the card where Mery's own expertise should replace it outright."
+    "notes": "DRAFTED FOR MERY TO REWRITE. The counts (1,506/1,988, 1,181 X-ray, 236 cryo-EM, 71 NMR, median 2.10 A) are computed from this repository's own ingredients.json and structures.csv and are correct as of 2026-12-05 — but they change on every weekly rebuild, so either keep them approximate or generate them. Everything else is Claude's general knowledge and this is the card where Mery's own expertise should replace it outright.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

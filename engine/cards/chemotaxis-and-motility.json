@@ -140,7 +140,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. Check the motor speed, the switching time and the claim about diffusion beating swimming at short range (Purcell) before use."
+    "notes": "Written by Claude from general knowledge. Check the motor speed, the switching time and the claim about diffusion beating swimming at short range (Purcell) before use.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {

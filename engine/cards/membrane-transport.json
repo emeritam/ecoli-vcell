@@ -155,7 +155,8 @@
     "status": "draft",
     "by": null,
     "date": null,
-    "notes": "Written by Claude from general knowledge. The 'quarter of the inner membrane proteome' figure and the Tat folded-substrate claim are the two most worth checking."
+    "notes": "Written by Claude from general knowledge. The 'quarter of the inner membrane proteome' figure and the Tat folded-substrate claim are the two most worth checking.",
+    "provenance": "claude-memory"
   },
   "i18n": {
     "es": {
