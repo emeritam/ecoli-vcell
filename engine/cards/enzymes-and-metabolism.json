@@ -1,0 +1,309 @@
+{
+  "id": "enzymes-and-metabolism",
+  "title": "Enzymes and the chemistry of growing",
+  "aliases": [
+    "Krebs cycle",
+    "TCA cycle",
+    "active site",
+    "anabolism",
+    "biosynthesis",
+    "carbohydrate",
+    "catabolism",
+    "catalysis",
+    "citric acid cycle",
+    "enzyme",
+    "enzyme kinetics",
+    "fatty acid",
+    "free energy",
+    "glycolysis",
+    "how are lipids made",
+    "how do enzymes work",
+    "how does the cell build things",
+    "how does the cell store energy",
+    "how fast are enzymes",
+    "metabolic pathway",
+    "metabolism",
+    "nitrogen fixation",
+    "polysaccharide",
+    "sugar",
+    "what do bacteria eat",
+    "what is a carbohydrate",
+    "what is a cofactor",
+    "what is a lipid",
+    "what is an amino acid",
+    "what is an enzyme",
+    "what is bioenergetics",
+    "what is metabolism",
+    "where do amino acids come from"
+  ],
+  "level": "intro",
+  "summary": "Almost nothing a cell does would happen on its own at any useful rate. Enzymes fix that: they hold two molecules in the right orientation and stabilise the awkward halfway state of the reaction, lowering the barrier rather than changing where the reaction ends up. E. coli runs on roughly a thousand of them, arranged into pathways that break food down for energy and building blocks, and then build everything the cell is made of back up from those pieces. Give it glucose and ammonium salts and it will make all twenty amino acids, all its nucleotides, all its lipids, and a new cell in twenty minutes.",
+  "detail": "**What an enzyme actually does.** It does not make an unfavourable reaction favourable — thermodynamics is untouched. It lowers the activation barrier, often by a factor of 10^10 or more, by binding the transition state more tightly than the substrate. Specificity comes from the shape and chemistry of the active site. Many need a cofactor: a metal ion, or a vitamin-derived molecule like NAD+, FAD or coenzyme A.\n\n**Breaking down.** Glycolysis splits glucose into two pyruvates, netting two ATP and two NADH, and it is one of the few pathways essentially every organism on Earth shares. Pyruvate dehydrogenase then feeds carbon into the TCA cycle, which strips off the remaining electrons as NADH and FADH2 and hands them to the respiratory chain. The pentose phosphate pathway runs alongside, making NADPH for biosynthesis and the ribose for nucleotides.\n\n**Building up.** The same carbon skeletons are pulled out of these pathways as precursors. All twenty amino acids, the purines and pyrimidines, fatty acids via FabD and FabI, and the sugars of the cell wall are all built from a small number of intermediates. This is why the TCA cycle matters even to a cell that is fermenting: it is as much a parts depot as an energy source.\n\n**Why pathways rather than one big reaction.** Breaking a transformation into many small steps lets the cell capture energy in usable amounts, regulate at single points, and share intermediates between pathways. Phosphofructokinase is the classic control point in glycolysis — commit here, and the rest of the pathway follows.",
+  "key_points": [
+    "Enzymes lower the activation barrier; they never change which way a reaction goes",
+    "Specificity comes from the active site; many enzymes need a metal or vitamin-derived cofactor",
+    "Glycolysis is shared by essentially every organism on Earth",
+    "The TCA cycle is as much a supplier of building blocks as a source of energy",
+    "Given glucose and ammonium, E. coli builds all 20 amino acids and every nucleotide itself",
+    "Long pathways exist so energy comes in usable amounts and can be regulated at single steps"
+  ],
+  "ingredients": [
+    "pfkA",
+    "fbaA",
+    "tpiA",
+    "gapA",
+    "pgk",
+    "gpmA",
+    "eno",
+    "pykF",
+    "pgi",
+    "zwf",
+    "gnd",
+    "rpiA",
+    "aceE",
+    "aceF",
+    "gltA",
+    "acnB",
+    "icd",
+    "sucA",
+    "sucB",
+    "fumC",
+    "mdh",
+    "adhE",
+    "accA",
+    "fabD",
+    "fabG",
+    "fabI",
+    "glnA",
+    "gdhA",
+    "aroA",
+    "trpA",
+    "hisG",
+    "purA",
+    "pyrG",
+    "carB",
+    "katG",
+    "sodA"
+  ],
+  "scene": {
+    "focus": "cytoplasm",
+    "highlight": [
+      "gapA",
+      "eno",
+      "pykF",
+      "gltA"
+    ],
+    "steps": [
+      {
+        "caption": "Glycolysis splits glucose into two pyruvates. Nearly every organism on Earth runs this.",
+        "highlight": [
+          "pgi",
+          "pfkA",
+          "fbaA",
+          "tpiA",
+          "gapA",
+          "pgk",
+          "gpmA",
+          "eno",
+          "pykF"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "Pyruvate dehydrogenase hands the carbon to the TCA cycle.",
+        "highlight": [
+          "aceE",
+          "aceF"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "The TCA cycle strips the remaining electrons and supplies biosynthetic precursors.",
+        "highlight": [
+          "gltA",
+          "acnB",
+          "icd",
+          "sucA",
+          "sucB",
+          "fumC",
+          "mdh"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "The pentose phosphate pathway makes NADPH and the ribose for nucleotides.",
+        "highlight": [
+          "zwf",
+          "gnd",
+          "rpiA"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "Those intermediates become amino acids, nucleotides, lipids and wall sugars.",
+        "highlight": [
+          "glnA",
+          "gdhA",
+          "aroA",
+          "trpA",
+          "hisG",
+          "purA",
+          "pyrG",
+          "accA",
+          "fabD",
+          "fabI"
+        ],
+        "focus": "cytoplasm"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "mitochondrial matrix",
+      "lysosome",
+      "peroxisome",
+      "metabolic compartments",
+      "Golgi",
+      "endoplasmic reticulum"
+    ],
+    "explanation": "Your cells separate incompatible chemistry into different compartments: the TCA cycle in the mitochondrial matrix, fatty acid breakdown in peroxisomes, digestion in lysosomes. E. coli runs all of it in one shared cytoplasm, which means every pathway must be regulated rather than walled off, and the whole thing works at around 20-30% macromolecule by volume. A further difference: humans cannot make nine of the twenty amino acids and must eat them. E. coli makes all twenty, which is why it grows on a defined medium of sugar and salts and you do not."
+  },
+  "across_prokaryotes": "Core metabolism is the most conserved thing in biology — glycolysis and the TCA cycle look much the same in bacteria, archaea and you. The edges differ enormously. **Many archaea run modified glycolytic routes** such as the Entner-Doudoroff pathway, sometimes with enzymes unrelated to the bacterial ones. **Methanogens** have a carbon metabolism found nowhere else, with cofactors (F420, coenzyme M) unique to them. Autotrophs fix CO2 and need no organic carbon at all, by several independent pathways. Obligate intracellular bacteria have gone the other way and thrown metabolism away: *Mycoplasma* and *Buchnera* have lost most biosynthesis and depend on a host for what they cannot make. Metabolic breadth, not the core chemistry, is where prokaryotes differ most from each other.",
+  "related": [
+    "energy-and-atp",
+    "gene-regulation",
+    "transcription-translation"
+  ],
+  "sources": [
+    {
+      "label": "Nelson & Cox, Lehninger Principles of Biochemistry, chapters 6 (Enzymes), 14 (Glycolysis), 16 (The Citric Acid Cycle), 21-22 (Biosynthesis)"
+    },
+    {
+      "label": "Neidhardt, Ingraham & Schaechter, Physiology of the Bacterial Cell: A Molecular Approach, Sinauer"
+    },
+    {
+      "label": "EcoCyc: E. coli metabolic pathways",
+      "url": "https://ecocyc.org"
+    },
+    {
+      "label": "Bar-Even et al. 2011, The moderately efficient enzyme, Biochemistry 50:4402",
+      "doi": "10.1021/bi2002289"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. The 10^10 rate-enhancement figure, the glycolysis ATP/NADH yields and the claim that E. coli makes all twenty amino acids are the three to check first — Lehninger ch. 6 and 14 cover all of them."
+  },
+  "i18n": {
+    "es": {
+      "title": "Enzimas y la química de crecer",
+      "aliases": [
+        "anabolismo",
+        "azúcar",
+        "biosíntesis",
+        "carbohidrato",
+        "catabolismo",
+        "catálisis",
+        "ciclo de Krebs",
+        "ciclo del ácido cítrico",
+        "cinética enzimática",
+        "cómo construye cosas la célula",
+        "cómo funcionan las enzimas",
+        "cómo se fabrican los lípidos",
+        "de dónde salen los aminoácidos",
+        "energía libre",
+        "enzima",
+        "fijación de nitrógeno",
+        "glucólisis",
+        "metabolismo",
+        "polisacárido",
+        "qué comen las bacterias",
+        "qué es el metabolismo",
+        "qué es la bioenergética",
+        "qué es un aminoácido",
+        "qué es un carbohidrato",
+        "qué es un cofactor",
+        "qué es un lípido",
+        "qué es una enzima",
+        "ruta metabólica",
+        "sitio activo",
+        "ácido graso"
+      ],
+      "summary": "Casi nada de lo que hace una célula ocurriría por su cuenta a una velocidad útil. Las enzimas lo arreglan: sujetan dos moléculas en la orientación correcta y estabilizan el estado intermedio incómodo de la reacción, bajando la barrera sin cambiar dónde termina la reacción. E. coli funciona con unas mil, organizadas en rutas que degradan el alimento para obtener energía y piezas, y luego reconstruyen con esas piezas todo lo que la célula es. Dale glucosa y sales de amonio y fabricará los veinte aminoácidos, todos sus nucleótidos, todos sus lípidos y una célula nueva en veinte minutos.",
+      "key_points": [
+        "Las enzimas bajan la barrera de activación; nunca cambian hacia dónde va una reacción",
+        "La especificidad viene del sitio activo; muchas necesitan un metal o un cofactor derivado de vitaminas",
+        "La glucólisis la comparte prácticamente todo organismo de la Tierra",
+        "El ciclo de Krebs es tanto un almacén de piezas como una fuente de energía",
+        "Con glucosa y amonio, E. coli fabrica los 20 aminoácidos y todos sus nucleótidos",
+        "Las rutas son largas para que la energía llegue en cantidades utilizables y se pueda regular"
+      ],
+      "not_in_ecoli": [
+        "matriz mitocondrial",
+        "lisosoma",
+        "peroxisoma",
+        "compartimentos metabólicos",
+        "Golgi",
+        "retículo endoplásmico"
+      ],
+      "contrast": "Tus células separan la química incompatible en compartimentos distintos: el ciclo de Krebs en la matriz mitocondrial, la degradación de ácidos grasos en peroxisomas, la digestión en lisosomas. E. coli lo hace todo en un citoplasma compartido, lo que obliga a regular cada ruta en vez de aislarla, y todo ello al 20-30 % de macromoléculas en volumen. Otra diferencia: los humanos no podemos fabricar nueve de los veinte aminoácidos y hay que comerlos. E. coli fabrica los veinte, por eso crece en un medio definido de azúcar y sales y tú no.",
+      "across_prokaryotes": "El metabolismo central es lo más conservado de la biología: la glucólisis y el ciclo de Krebs se parecen mucho en bacterias, arqueas y en ti. Los bordes difieren enormemente. **Muchas arqueas usan rutas glucolíticas modificadas** como la de Entner-Doudoroff, a veces con enzimas sin parentesco con las bacterianas. **Los metanógenos** tienen un metabolismo del carbono que no existe en ningún otro sitio, con cofactores propios (F420, coenzima M). Los autótrofos fijan CO2 y no necesitan carbono orgánico, por varias rutas independientes. Las bacterias intracelulares obligadas han ido en sentido contrario y han tirado el metabolismo por la borda: *Mycoplasma* y *Buchnera* han perdido casi toda la biosíntesis y dependen de un hospedador. La amplitud metabólica, no la química central, es donde más se diferencian los procariotas entre sí."
+    },
+    "pt": {
+      "title": "Enzimas e a química de crescer",
+      "aliases": [
+        "anabolismo",
+        "açúcar",
+        "biossíntese",
+        "carboidrato",
+        "catabolismo",
+        "catálise",
+        "ciclo de Krebs",
+        "ciclo do ácido cítrico",
+        "cinética enzimática",
+        "como a célula constrói coisas",
+        "como as enzimas funcionam",
+        "como os lipídios são feitos",
+        "de onde vêm os aminoácidos",
+        "energia livre",
+        "enzima",
+        "fixação de nitrogênio",
+        "glicólise",
+        "metabolismo",
+        "o que as bactérias comem",
+        "o que é bioenergética",
+        "o que é metabolismo",
+        "o que é um aminoácido",
+        "o que é um carboidrato",
+        "o que é um cofator",
+        "o que é um lipídio",
+        "o que é uma enzima",
+        "polissacarídeo",
+        "sítio ativo",
+        "via metabólica",
+        "ácido graxo"
+      ],
+      "summary": "Quase nada do que uma célula faz aconteceria sozinho a uma velocidade útil. As enzimas resolvem isso: seguram duas moléculas na orientação certa e estabilizam o estado intermediário desajeitado da reação, baixando a barreira sem mudar onde a reação termina. A E. coli funciona com cerca de mil delas, organizadas em vias que degradam o alimento para obter energia e peças, e depois reconstroem com essas peças tudo o que a célula é. Dê glicose e sais de amônio e ela fabricará os vinte aminoácidos, todos os seus nucleotídeos, todos os seus lipídios e uma célula nova em vinte minutos.",
+      "key_points": [
+        "As enzimas baixam a barreira de ativação; nunca mudam para onde a reação vai",
+        "A especificidade vem do sítio ativo; muitas precisam de um metal ou cofator derivado de vitaminas",
+        "A glicólise é compartilhada por praticamente todo organismo da Terra",
+        "O ciclo de Krebs é tanto um depósito de peças quanto uma fonte de energia",
+        "Com glicose e amônio, a E. coli fabrica os 20 aminoácidos e todos os nucleotídeos",
+        "As vias são longas para que a energia chegue em quantidades utilizáveis e possa ser regulada"
+      ],
+      "not_in_ecoli": [
+        "matriz mitocondrial",
+        "lisossomo",
+        "peroxissomo",
+        "compartimentos metabólicos",
+        "Golgi",
+        "retículo endoplasmático"
+      ],
+      "contrast": "Suas células separam a química incompatível em compartimentos diferentes: o ciclo de Krebs na matriz mitocondrial, a degradação de ácidos graxos em peroxissomos, a digestão em lisossomos. A E. coli faz tudo num citoplasma compartilhado, o que obriga a regular cada via em vez de isolá-la, e isso a 20-30 % de macromoléculas em volume. Outra diferença: os humanos não conseguem fabricar nove dos vinte aminoácidos e precisam comê-los. A E. coli fabrica os vinte, e por isso cresce num meio definido de açúcar e sais e você não.",
+      "across_prokaryotes": "O metabolismo central é a coisa mais conservada da biologia: a glicólise e o ciclo de Krebs são muito parecidos em bactérias, arqueias e em você. As bordas diferem enormemente. **Muitas arqueias usam rotas glicolíticas modificadas** como a de Entner-Doudoroff, às vezes com enzimas sem parentesco com as bacterianas. **Os metanogênicos** têm um metabolismo do carbono que não existe em nenhum outro lugar, com cofatores próprios (F420, coenzima M). Os autotróficos fixam CO2 e não precisam de carbono orgânico, por várias vias independentes. As bactérias intracelulares obrigatórias foram no sentido contrário e jogaram fora o metabolismo: *Mycoplasma* e *Buchnera* perderam quase toda a biossíntese e dependem de um hospedeiro. A amplitude metabólica, não a química central, é onde os procariotos mais diferem entre si."
+    }
+  }
+}

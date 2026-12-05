@@ -1,0 +1,235 @@
+{
+  "id": "protein-quality-control",
+  "title": "Folding, chaperones and disposal",
+  "aliases": [
+    "what is a chaperone",
+    "how do proteins fold",
+    "protein folding",
+    "what happens when a protein misfolds",
+    "chaperone",
+    "GroEL",
+    "heat shock",
+    "why does heat kill bacteria",
+    "protein aggregation",
+    "how are proteins destroyed",
+    "protein degradation",
+    "protease",
+    "inclusion bodies",
+    "why does my protein not fold",
+    "denaturation",
+    "unfolded protein"
+  ],
+  "level": "intro",
+  "summary": "A protein leaves the ribosome as a floppy chain and has to find one specific shape out of an astronomical number. In a test tube many manage alone. Inside a cell, at 20-30% macromolecule by volume and with neighbours everywhere, a half-folded chain is far more likely to stick to something else first. So E. coli spends a substantial share of its protein budget on chaperones that keep chains out of trouble, and on proteases that destroy what folds wrongly anyway.",
+  "detail": "**On the way out.** Trigger factor rides on the ribosome itself and greets every nascent chain. DnaK, with DnaJ and GrpE, binds exposed hydrophobic stretches and releases them in ATP-driven cycles, repeatedly giving the chain another chance rather than folding it directly.\n\n**The cage.** GroEL is a barrel of fourteen subunits with GroES as a lid. A struggling protein is taken inside and the lid closes, giving it a few seconds alone in a chamber where nothing can stick to it. Roughly a tenth of E. coli's proteins need this, and a few absolutely cannot fold without it.\n\n**When it goes wrong.** Misfolded proteins expose hydrophobic surfaces and clump. The small heat shock proteins IbpA and IbpB bind aggregates and hold them in a state ClpB can pull apart, thread by thread, so DnaK can try again. This is why a cell can recover from a heat shock that has already denatured much of its proteome.\n\n**Disposal.** What cannot be rescued is destroyed. Lon and ClpXP are ATP-driven proteases: an unfoldase pulls the substrate through a narrow pore into an interior chamber, where it is cut into short peptides. The narrow pore is the safety mechanism — only something already unfolded, or tagged, can get in. FtsH is anchored in the membrane and handles membrane proteins; DegP works in the periplasm, where there is no ATP, and switches between chaperone and protease depending on temperature.\n\n**Why this matters at the bench.** Overexpress a protein in E. coli faster than the chaperones can handle and you get inclusion bodies — dense aggregates of your own protein. Lowering the temperature, slowing induction or co-expressing chaperones are all attempts to give folding time to keep up.",
+  "key_points": [
+    "Crowding is the problem: in a cell a half-folded chain is likely to stick to a neighbour first",
+    "DnaK gives chains repeated chances; GroEL encloses one in a cage where nothing can stick to it",
+    "About a tenth of E. coli proteins pass through GroEL, and some cannot fold without it",
+    "ClpB pulls proteins back out of aggregates so folding can be retried after heat shock",
+    "ATP-driven proteases pull substrates through a narrow pore — the pore is what keeps them safe",
+    "Inclusion bodies at the bench are expression outrunning the chaperones"
+  ],
+  "ingredients": [
+    "groELS",
+    "dnaK",
+    "tig",
+    "clpB",
+    "ibpA",
+    "ibpB",
+    "htpG",
+    "hslUV",
+    "clpXP",
+    "lon",
+    "ftsH",
+    "degP",
+    "rpoH",
+    "rpoE",
+    "secA",
+    "secYEG"
+  ],
+  "scene": {
+    "focus": "cytoplasm",
+    "highlight": [
+      "groELS",
+      "dnaK",
+      "tig"
+    ],
+    "steps": [
+      {
+        "caption": "Trigger factor meets every chain as it leaves the ribosome.",
+        "highlight": [
+          "tig"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "DnaK binds exposed hydrophobic stretches and lets go again, in ATP-driven cycles.",
+        "highlight": [
+          "dnaK"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "GroEL encloses a struggling protein in a cage where nothing can stick to it.",
+        "highlight": [
+          "groELS"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "After heat shock, IbpA and ClpB pull proteins back out of aggregates.",
+        "highlight": [
+          "ibpA",
+          "ibpB",
+          "clpB",
+          "htpG"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "What cannot be rescued is threaded into a protease and cut up.",
+        "highlight": [
+          "lon",
+          "clpXP",
+          "hslUV",
+          "ftsH",
+          "degP"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "Sigma-32 raises the whole chaperone budget when the cell gets hot.",
+        "highlight": [
+          "rpoH",
+          "rpoE"
+        ],
+        "focus": "nucleoid"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "ubiquitin",
+      "proteasome",
+      "endoplasmic reticulum",
+      "ER stress",
+      "unfolded protein response",
+      "glycosylation",
+      "disulfide isomerase in the ER",
+      "autophagy"
+    ],
+    "explanation": "Your cells tag doomed proteins with ubiquitin and feed them to a 26S proteasome. E. coli has no ubiquitin at all. It tags stalled products with a short peptide added by tmRNA, and its proteases recognise exposed hydrophobic patches directly. The shapes are strikingly similar — a barrel with a narrow entrance and the destructive chemistry sealed inside — but the two systems are not homologous in their tagging. Nor is there an ER: E. coli folds secreted proteins in the periplasm, which has no ATP, so chaperones there like DegP must work without it."
+  },
+  "across_prokaryotes": "DnaK and GroEL homologues are nearly universal — Hsp70 and Hsp60 in your mitochondria are the same proteins, inherited from the bacterial ancestor. **Archaea use a different chaperonin**: the thermosome, group II, closer to eukaryotic TRiC/CCT than to GroEL, and many lack DnaK entirely. Thermophiles need proportionally more chaperone capacity simply to live where they live, and hyperthermophilic proteins are intrinsically more rigid. Some archaea do have a proteasome, bringing them closer to you than to E. coli on this point as well. A handful of bacteria have lost GroEL, which was long thought impossible.",
+  "related": [
+    "transcription-translation",
+    "gene-regulation",
+    "enzymes-and-metabolism"
+  ],
+  "sources": [
+    {
+      "label": "Hartl, Bracher & Hayer-Hartl 2011, Molecular chaperones in protein folding and proteostasis, Nature 475:324",
+      "doi": "10.1038/nature10317"
+    },
+    {
+      "label": "Sauer & Baker 2011, AAA+ proteases: ATP-fueled machines of protein destruction, Annu Rev Biochem 80:587",
+      "doi": "10.1146/annurev-biochem-060408-172623"
+    },
+    {
+      "label": "Anfinsen 1973, Principles that govern the folding of protein chains, Science 181:223",
+      "doi": "10.1126/science.181.4096.223"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapters 4 (Three-Dimensional Structure of Proteins) and 27 (Protein Metabolism)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the 'roughly a tenth of proteins pass through GroEL' figure and the tmRNA tagging description before use."
+  },
+  "i18n": {
+    "es": {
+      "title": "Plegamiento, chaperonas y eliminación",
+      "aliases": [
+        "qué es una chaperona",
+        "cómo se pliegan las proteínas",
+        "plegamiento de proteínas",
+        "qué pasa si una proteína se pliega mal",
+        "chaperona",
+        "GroEL",
+        "choque térmico",
+        "por qué el calor mata a las bacterias",
+        "agregación de proteínas",
+        "cómo se destruyen las proteínas",
+        "degradación de proteínas",
+        "proteasa",
+        "cuerpos de inclusión",
+        "por qué no se pliega mi proteína",
+        "desnaturalización"
+      ],
+      "summary": "Una proteína sale del ribosoma como una cadena flexible y debe encontrar una forma concreta entre un número astronómico. En un tubo de ensayo muchas lo consiguen solas. Dentro de una célula, al 20-30 % de macromoléculas en volumen y con vecinos por todas partes, una cadena a medio plegar tiene más probabilidad de pegarse a otra cosa primero. Por eso E. coli dedica una parte importante de su presupuesto proteico a chaperonas que mantienen a las cadenas fuera de problemas, y a proteasas que destruyen lo que se pliega mal de todas formas.",
+      "key_points": [
+        "El problema es el apiñamiento: dentro de la célula una cadena a medio plegar tiende a pegarse a un vecino",
+        "DnaK da oportunidades repetidas; GroEL encierra la proteína en una jaula donde nada puede pegarse",
+        "Cerca de una décima parte de las proteínas de E. coli pasa por GroEL, y algunas no se pliegan sin ella",
+        "ClpB saca proteínas de los agregados para que el plegamiento se reintente tras un choque térmico",
+        "Las proteasas con ATP tiran del sustrato por un poro estrecho: el poro es lo que las hace seguras",
+        "Los cuerpos de inclusión en el laboratorio son la expresión adelantando a las chaperonas"
+      ],
+      "not_in_ecoli": [
+        "ubiquitina",
+        "proteasoma",
+        "retículo endoplásmico",
+        "estrés del RE",
+        "respuesta a proteínas mal plegadas",
+        "glicosilación",
+        "autofagia"
+      ],
+      "contrast": "Tus células marcan las proteínas condenadas con ubiquitina y las meten en un proteasoma 26S. E. coli no tiene ubiquitina en absoluto. Marca los productos atascados con un péptido corto añadido por el ARNtm, y sus proteasas reconocen directamente los parches hidrofóbicos expuestos. Las formas se parecen llamativamente —un barril con entrada estrecha y la química destructiva sellada dentro— pero los dos sistemas no son homólogos en su marcaje. Tampoco hay RE: E. coli pliega las proteínas secretadas en el periplasma, que no tiene ATP, así que chaperonas como DegP deben trabajar sin él.",
+      "across_prokaryotes": "Los homólogos de DnaK y GroEL son casi universales: Hsp70 y Hsp60 en tus mitocondrias son las mismas proteínas, heredadas del ancestro bacteriano. **Las arqueas usan otra chaperonina**: el termosoma, del grupo II, más cercano al TRiC/CCT eucariota que a GroEL, y muchas carecen por completo de DnaK. Los termófilos necesitan proporcionalmente más capacidad de chaperona solo para vivir donde viven, y las proteínas hipertermófilas son intrínsecamente más rígidas. Algunas arqueas sí tienen proteasoma, lo que en este punto también las acerca más a ti que a E. coli. Unas pocas bacterias han perdido GroEL, algo que durante mucho tiempo se creyó imposible."
+    },
+    "pt": {
+      "title": "Enovelamento, chaperonas e descarte",
+      "aliases": [
+        "o que é uma chaperona",
+        "como as proteínas se enovelam",
+        "enovelamento de proteínas",
+        "o que acontece se uma proteína se enovela errado",
+        "chaperona",
+        "GroEL",
+        "choque térmico",
+        "por que o calor mata bactérias",
+        "agregação de proteínas",
+        "como as proteínas são destruídas",
+        "degradação de proteínas",
+        "protease",
+        "corpos de inclusão",
+        "por que minha proteína não enovela",
+        "desnaturação"
+      ],
+      "summary": "Uma proteína sai do ribossomo como uma cadeia flexível e precisa encontrar uma forma específica entre um número astronômico. Num tubo de ensaio muitas conseguem sozinhas. Dentro de uma célula, a 20-30 % de macromoléculas em volume e com vizinhos por toda parte, uma cadeia meio enovelada tem mais chance de grudar em outra coisa primeiro. Por isso a E. coli dedica uma parte importante do seu orçamento proteico a chaperonas que mantêm as cadeias fora de encrenca, e a proteases que destroem o que enovela errado assim mesmo.",
+      "key_points": [
+        "O problema é o aglomeramento: na célula uma cadeia meio enovelada tende a grudar num vizinho",
+        "A DnaK dá chances repetidas; a GroEL encerra a proteína numa gaiola onde nada pode grudar",
+        "Cerca de um décimo das proteínas da E. coli passa pela GroEL, e algumas não enovelam sem ela",
+        "A ClpB puxa proteínas para fora dos agregados para que o enovelamento seja tentado de novo",
+        "Proteases com ATP puxam o substrato por um poro estreito: o poro é o que as torna seguras",
+        "Corpos de inclusão no laboratório são a expressão ultrapassando as chaperonas"
+      ],
+      "not_in_ecoli": [
+        "ubiquitina",
+        "proteassomo",
+        "retículo endoplasmático",
+        "estresse do RE",
+        "resposta a proteínas mal enoveladas",
+        "glicosilação",
+        "autofagia"
+      ],
+      "contrast": "Suas células marcam as proteínas condenadas com ubiquitina e as alimentam a um proteassomo 26S. A E. coli não tem ubiquitina alguma. Ela marca produtos travados com um peptídeo curto acrescentado pelo tmRNA, e suas proteases reconhecem diretamente manchas hidrofóbicas expostas. As formas são notavelmente parecidas — um barril com entrada estreita e a química destrutiva selada dentro — mas os dois sistemas não são homólogos na marcação. Também não há RE: a E. coli enovela proteínas secretadas no periplasma, que não tem ATP, então chaperonas como a DegP precisam trabalhar sem ele.",
+      "across_prokaryotes": "Homólogos de DnaK e GroEL são quase universais: Hsp70 e Hsp60 nas suas mitocôndrias são as mesmas proteínas, herdadas do ancestral bacteriano. **As arqueias usam outra chaperonina**: o termossomo, do grupo II, mais próximo do TRiC/CCT eucariótico do que da GroEL, e muitas não têm DnaK. Termófilos precisam proporcionalmente de mais capacidade de chaperona só para viver onde vivem, e proteínas hipertermófilas são intrinsecamente mais rígidas. Algumas arqueias têm proteassomo, o que neste ponto também as aproxima mais de você do que da E. coli. Umas poucas bactérias perderam a GroEL, algo que por muito tempo se julgou impossível."
+    }
+  }
+}

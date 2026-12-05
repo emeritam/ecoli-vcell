@@ -2,18 +2,29 @@
   "id": "transcription-translation",
   "title": "Reading genes: transcription and translation",
   "aliases": [
+    "RNA polymerase",
+    "Shine-Dalgarno",
+    "anticodon",
+    "central dogma",
+    "codon",
+    "gene expression",
+    "genetic code",
+    "how are proteins made",
+    "how does the cell read DNA",
+    "mRNA",
+    "mRNA processing",
+    "protein synthesis",
+    "reading frame",
+    "ribosome",
+    "splicing",
+    "start codon",
+    "stop codon",
     "transcription",
     "translation",
-    "protein synthesis",
-    "how are proteins made",
-    "RNA polymerase",
-    "ribosome",
-    "mRNA",
-    "central dogma",
-    "gene expression",
-    "how does the cell read DNA",
-    "splicing",
-    "mRNA processing"
+    "what is a codon",
+    "what is a promoter",
+    "what is mRNA",
+    "what is tRNA"
   ],
   "level": "intro",
   "summary": "A gene is read into RNA by RNA polymerase, and that RNA is read into protein by ribosomes. In E. coli these two steps happen in the same space at the same time: there is no nucleus separating them, so ribosomes latch onto an mRNA and begin making protein while RNA polymerase is still transcribing the far end of it. That coupling is one of the biggest practical differences between a bacterium and a eukaryotic cell, and it is why this model shows ribosomes crowded right up against the edge of the nucleoid.",
@@ -27,36 +38,217 @@
     "Bacterial mRNA lives only minutes, so the cell can change its mind quickly"
   ],
   "ingredients": [
-    "rnap", "nusA", "nusG", "rho", "greA", "ribosome", "ef_tu", "fusA", "tsf",
-    "infA", "infB", "infC", "prfA", "prfB", "frr", "pheRS", "crp", "lrp", "fis"
+    "rnap",
+    "nusA",
+    "nusG",
+    "rho",
+    "greA",
+    "ribosome",
+    "ef_tu",
+    "fusA",
+    "tsf",
+    "infA",
+    "infB",
+    "infC",
+    "prfA",
+    "prfB",
+    "frr",
+    "pheRS",
+    "crp",
+    "lrp",
+    "fis"
   ],
   "scene": {
     "focus": "cytoplasm",
-    "highlight": ["rnap", "ribosome", "ef_tu"],
-    "layers": { "dna": true, "ribosomes": true },
+    "highlight": [
+      "rnap",
+      "ribosome",
+      "ef_tu"
+    ],
+    "layers": {
+      "dna": true,
+      "ribosomes": true
+    },
     "steps": [
-      { "caption": "RNA polymerase, guided by a sigma factor, finds a promoter on the chromosome.", "highlight": ["rnap"], "focus": "nucleoid" },
-      { "caption": "It elongates, with NusA and NusG riding along.", "highlight": ["rnap", "nusA", "nusG"], "focus": "nucleoid" },
-      { "caption": "Ribosomes load on the new mRNA before it is finished.", "highlight": ["ribosome", "infB"], "focus": "cytoplasm" },
-      { "caption": "EF-Tu brings in each tRNA; EF-G moves the ribosome one codon on.", "highlight": ["ef_tu", "fusA"], "focus": "cytoplasm" },
-      { "caption": "Release factors free the finished protein and the ribosome is recycled.", "highlight": ["prfA", "prfB", "frr"], "focus": "cytoplasm" }
+      {
+        "caption": "RNA polymerase, guided by a sigma factor, finds a promoter on the chromosome.",
+        "highlight": [
+          "rnap"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "It elongates, with NusA and NusG riding along.",
+        "highlight": [
+          "rnap",
+          "nusA",
+          "nusG"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Ribosomes load on the new mRNA before it is finished.",
+        "highlight": [
+          "ribosome",
+          "infB"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "EF-Tu brings in each tRNA; EF-G moves the ribosome one codon on.",
+        "highlight": [
+          "ef_tu",
+          "fusA"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "Release factors free the finished protein and the ribosome is recycled.",
+        "highlight": [
+          "prfA",
+          "prfB",
+          "frr"
+        ],
+        "focus": "cytoplasm"
+      }
     ]
   },
   "contrast": {
-    "not_in_ecoli": ["nucleus", "mRNA splicing", "introns", "5' cap", "poly-A tail", "nuclear export", "spliceosome"],
+    "not_in_ecoli": [
+      "nucleus",
+      "mRNA splicing",
+      "introns",
+      "5' cap",
+      "poly-A tail",
+      "nuclear export",
+      "spliceosome"
+    ],
     "explanation": "A eukaryotic mRNA is capped, spliced to remove introns, given a poly-A tail and exported from the nucleus before any ribosome sees it. E. coli does none of this. Its protein-coding genes have no introns, its messages are translated as they are made, and a bacterial mRNA is typically polycistronic — one message encoding several proteins of the same pathway, read from one promoter as an operon. The lac operon is the classic example."
   },
-  "related": ["nucleoid-organization", "dna-replication"],
+  "related": [
+    "nucleoid-organization",
+    "dna-replication"
+  ],
   "sources": [
-    { "label": "Browning & Busby 2016, Local and global regulation of transcription initiation in bacteria, Nat Rev Microbiol 14:638", "doi": "10.1038/nrmicro.2016.103" },
-    { "label": "Rodnina 2018, Translation in prokaryotes, Cold Spring Harb Perspect Biol 10:a032664", "doi": "10.1101/cshperspect.a032664" },
-    { "label": "Nissen et al. 2000, The structural basis of ribosome activity in peptide bond synthesis, Science 289:920", "doi": "10.1126/science.289.5481.920" },
-    { "label": "Li et al. 2014, Quantifying absolute protein synthesis rates, Cell 157:624", "doi": "10.1016/j.cell.2014.02.033" }
+    {
+      "label": "Browning & Busby 2016, Local and global regulation of transcription initiation in bacteria, Nat Rev Microbiol 14:638",
+      "doi": "10.1038/nrmicro.2016.103"
+    },
+    {
+      "label": "Rodnina 2018, Translation in prokaryotes, Cold Spring Harb Perspect Biol 10:a032664",
+      "doi": "10.1101/cshperspect.a032664"
+    },
+    {
+      "label": "Nissen et al. 2000, The structural basis of ribosome activity in peptide bond synthesis, Science 289:920",
+      "doi": "10.1126/science.289.5481.920"
+    },
+    {
+      "label": "Li et al. 2014, Quantifying absolute protein synthesis rates, Cell 157:624",
+      "doi": "10.1016/j.cell.2014.02.033"
+    }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
     "notes": "Written by Claude from general knowledge. Elongation rates and subunit protein counts are the claims most worth checking. Consider splitting into two cards once there are enough of them."
-  }
+  },
+  "i18n": {
+    "es": {
+      "title": "Leer los genes: transcripción y traducción",
+      "aliases": [
+        "ARN polimerasa",
+        "ARNm",
+        "anticodón",
+        "codón",
+        "codón de inicio",
+        "codón de parada",
+        "corte y empalme",
+        "código genético",
+        "cómo lee el ADN la célula",
+        "cómo se fabrican las proteínas",
+        "dogma central",
+        "expresión génica",
+        "marco de lectura",
+        "procesamiento del ARNm",
+        "qué es el ARNm",
+        "qué es el ARNt",
+        "qué es un codón",
+        "qué es un promotor",
+        "ribosoma",
+        "splicing",
+        "síntesis de proteínas",
+        "traducción",
+        "transcripción"
+      ],
+      "summary": "Un gen se lee a ARN por la ARN polimerasa, y ese ARN se lee a proteína por los ribosomas. En E. coli los dos pasos ocurren en el mismo espacio y al mismo tiempo: no hay núcleo que los separe, así que los ribosomas se enganchan a un ARNm y empiezan a fabricar proteína mientras la ARN polimerasa sigue transcribiendo el otro extremo. Ese acoplamiento es una de las mayores diferencias prácticas entre una bacteria y una célula eucariota, y es la razón por la que en este modelo los ribosomas se agolpan justo contra el borde del nucleoide.",
+      "key_points": [
+        "La ARN polimerasa central más un factor sigma encuentra el promotor; cambiar de sigma enciende programas enteros",
+        "La transcripción va a unos 40-80 nucleótidos por segundo; la traducción a unos 15-20 aminoácidos por segundo",
+        "El enlace peptídico lo forma el ARN ribosómico, así que el ribosoma es una ribozima",
+        "EF-Tu entrega los ARNt y EF-G transloca; ambas están entre las proteínas más abundantes de la célula",
+        "Transcripción y traducción están acopladas: ningún núcleo las separa",
+        "El ARNm bacteriano vive solo minutos, así que la célula puede cambiar de idea rápido"
+      ],
+      "contrast": "Un ARNm eucariota recibe caperuza, se corta y empalma para quitar intrones, se le añade una cola de poli-A y se exporta del núcleo antes de que ningún ribosoma lo vea. E. coli no hace nada de esto. Sus genes codificantes no tienen intrones, sus mensajes se traducen mientras se fabrican, y un ARNm bacteriano suele ser policistrónico: un solo mensaje que codifica varias proteínas de la misma ruta, leído desde un promotor como un operón. El operón lac es el ejemplo clásico.",
+      "not_in_ecoli": [
+        "núcleo",
+        "splicing del ARNm",
+        "intrones",
+        "caperuza 5'",
+        "cola de poli-A",
+        "exportación nuclear",
+        "espliceosoma"
+      ],
+      "across_prokaryotes": "La traducción es casi universal — el ribosoma es la máquina más conservada de la biología — pero la transcripción se separa con nitidez. Las bacterias usan la polimerasa alfa2-beta-beta'-omega con factores sigma. **Las arqueas usan una ARN polimerasa de una docena de subunidades, muy emparentada con la ARN Pol II eucariota, y usan TBP y TFB en lugar de sigma**: un promotor arqueano tiene caja TATA. Los ribosomas arqueanos tienen tamaño bacteriano pero sus factores de iniciación son de tipo eucariota, y por eso muchos antibióticos que golpean al ribosoma bacteriano no afectan a las arqueas. El acoplamiento transcripción-traducción se mantiene en la mayoría de bacterias y arqueas, con excepciones: en *B. subtilis* la transcripción va más rápida que la traducción, así que ahí no están estrechamente acopladas."
+    },
+    "pt": {
+      "title": "Ler os genes: transcrição e tradução",
+      "aliases": [
+        "RNA polimerase",
+        "anticódon",
+        "como a célula lê o DNA",
+        "como as proteínas são feitas",
+        "código genético",
+        "códon",
+        "códon de início",
+        "códon de parada",
+        "dogma central",
+        "expressão gênica",
+        "mRNA",
+        "matriz de leitura",
+        "o que é o mRNA",
+        "o que é o tRNA",
+        "o que é um códon",
+        "o que é um promotor",
+        "processamento do mRNA",
+        "ribossomo",
+        "splicing",
+        "síntese de proteínas",
+        "tradução",
+        "transcrição"
+      ],
+      "summary": "Um gene é lido para RNA pela RNA polimerase, e esse RNA é lido para proteína pelos ribossomos. Na E. coli as duas etapas acontecem no mesmo espaço e ao mesmo tempo: não há núcleo que as separe, então os ribossomos engatam num mRNA e começam a produzir proteína enquanto a RNA polimerase ainda transcreve a outra ponta. Esse acoplamento é uma das maiores diferenças práticas entre uma bactéria e uma célula eucariótica, e é por isso que neste modelo os ribossomos se amontoam logo na borda do nucleoide.",
+      "key_points": [
+        "A RNA polimerase central mais um fator sigma encontra o promotor; trocar de sigma liga programas inteiros",
+        "A transcrição corre a cerca de 40-80 nucleotídeos por segundo; a tradução a cerca de 15-20 aminoácidos por segundo",
+        "A ligação peptídica é formada pelo RNA ribossômico, de modo que o ribossomo é uma ribozima",
+        "EF-Tu entrega os tRNAs e EF-G transloca; ambas estão entre as proteínas mais abundantes da célula",
+        "Transcrição e tradução são acopladas: nenhum núcleo as separa",
+        "O mRNA bacteriano vive apenas minutos, então a célula pode mudar de ideia rapidamente"
+      ],
+      "contrast": "Um mRNA eucariótico recebe capuz, é processado para remover íntrons, ganha uma cauda poli-A e é exportado do núcleo antes que qualquer ribossomo o veja. A E. coli não faz nada disso. Seus genes codificantes não têm íntrons, suas mensagens são traduzidas enquanto são feitas, e um mRNA bacteriano costuma ser policistrônico: uma só mensagem codificando várias proteínas da mesma via, lida a partir de um promotor como um operon. O operon lac é o exemplo clássico.",
+      "not_in_ecoli": [
+        "núcleo",
+        "splicing do mRNA",
+        "íntrons",
+        "capuz 5'",
+        "cauda poli-A",
+        "exportação nuclear",
+        "spliceossomo"
+      ],
+      "across_prokaryotes": "A tradução é quase universal — o ribossomo é a máquina mais conservada da biologia — mas a transcrição separa-se nitidamente. As bactérias usam a polimerase alfa2-beta-beta'-ômega com fatores sigma. **As arqueias usam uma RNA polimerase de cerca de uma dúzia de subunidades, muito aparentada com a RNA Pol II eucariótica, e usam TBP e TFB em vez de sigma**: um promotor arqueano tem caixa TATA. Os ribossomos arqueanos têm tamanho bacteriano, mas seus fatores de iniciação são de tipo eucariótico, e por isso muitos antibióticos que atingem o ribossomo bacteriano não afetam as arqueias. O acoplamento transcrição-tradução vale na maioria das bactérias e arqueias, com exceções: em *B. subtilis* a transcrição corre mais rápido que a tradução, então ali não estão fortemente acopladas."
+    }
+  },
+  "across_prokaryotes": "Translation is close to universal — the ribosome is the most conserved machine in biology — but transcription splits sharply. Bacteria use the alpha2-beta-beta'-omega polymerase with sigma factors. **Archaea use an RNA polymerase with around a dozen subunits, closely related to eukaryotic RNA Pol II, and they use TBP and TFB rather than sigma**: an archaeal promoter has a TATA box. Archaeal ribosomes are bacterial in size but their initiation factors are eukaryote-like, which is why many antibiotics that hit bacterial ribosomes leave archaea alone. Coupled transcription-translation holds in most bacteria and archaea, with exceptions: *B. subtilis* runs transcription faster than translation, so the two are not tightly coupled there."
 }

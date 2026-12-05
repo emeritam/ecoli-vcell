@@ -1,0 +1,260 @@
+{
+  "id": "dna-damage-and-mutation",
+  "title": "Damage, repair and mutation",
+  "aliases": [
+    "what is a mutation",
+    "how is DNA repaired",
+    "DNA repair",
+    "DNA damage",
+    "what happens if DNA is damaged",
+    "SOS response",
+    "mutation rate",
+    "how do bacteria evolve",
+    "why do mutations happen",
+    "UV damage",
+    "mismatch repair",
+    "proofreading",
+    "CRISPR",
+    "how do bacteria defend against viruses",
+    "bacteriophage",
+    "restriction enzyme",
+    "what is DNA made of",
+    "how accurate is DNA copying"
+  ],
+  "level": "intro",
+  "summary": "DNA is damaged constantly — by radiation, by oxygen, by chemicals, and simply by the water it sits in. E. coli makes roughly one uncorrected mistake per thousand genomes copied, which sounds like precision until you remember that a single millilitre of culture holds a billion cells, so every possible point mutation is being tried somewhere all the time. That is not a flaw. It is the raw material of evolution, and the reason antibiotic resistance appears within days.",
+  "detail": "**Three layers of accuracy.** The polymerase picks the right base around 99.99% of the time. Its proofreading subunit DnaQ backs up and removes mistakes, gaining about a hundredfold. Then mismatch repair — MutS finds the mismatch, MutL coordinates, MutH nicks the new strand, which it can identify because it is not yet methylated — gains another hundred to a thousandfold. Multiply those and you land near one error per 10^9 to 10^10 bases.\n\n**Repairing damage.** Different lesions need different crews. Nucleotide excision repair (UvrABC) cuts out bulky distortions like UV dimers. Base excision repair handles single damaged bases, with glycosylases like MutM and MutY dealing with oxidised guanine. Direct reversal exists too: photolyase undoes UV dimers using visible light, and Ada reverses methylation by sacrificing itself.\n\n**When a fork breaks.** RecA is the central player: it coats single-stranded DNA and finds the matching sequence on the sister copy so the break can be repaired by recombination. The same protein triggers the SOS response, cleaving the LexA repressor and switching on dozens of repair genes. Under heavy damage the cell also switches on error-prone polymerases (UmuCD, DinB) that will copy across damage rather than stall — surviving at the cost of mutations. Stress genuinely does raise the mutation rate.\n\n**Defending against viruses.** Restriction enzymes cut foreign DNA at sequences the cell protects on its own genome by methylation. CRISPR systems store fragments of past infections and use them as a guide to cut matching DNA — the bacterial immune memory that became the gene-editing tool.",
+  "key_points": [
+    "Accuracy is built in three layers: selection, proofreading, then mismatch repair",
+    "Mismatch repair knows which strand is new because it is not yet methylated",
+    "Mutation is not a malfunction — it is the raw material evolution works on",
+    "RecA repairs broken forks by recombination and triggers the SOS response",
+    "Under heavy damage the cell deliberately switches on sloppy polymerases to survive",
+    "Restriction enzymes and CRISPR are the cell's defences against viruses"
+  ],
+  "ingredients": [
+    "dnaQ",
+    "mutS",
+    "mutL",
+    "mutH",
+    "uvrA",
+    "uvrC",
+    "mutM",
+    "mutY",
+    "xthA",
+    "nfo",
+    "ada",
+    "alkA",
+    "ogt",
+    "phrB",
+    "recA",
+    "lexA",
+    "umuC",
+    "umuD",
+    "dinB",
+    "polB",
+    "ruvA",
+    "ruvB",
+    "ruvC",
+    "sbcB",
+    "ligA",
+    "ssb",
+    "polA",
+    "hsdR",
+    "hsdM",
+    "hsdS",
+    "cascade",
+    "mcrB"
+  ],
+  "scene": {
+    "focus": "nucleoid",
+    "highlight": [
+      "recA",
+      "lexA",
+      "mutS"
+    ],
+    "steps": [
+      {
+        "caption": "The polymerase proofreads as it goes; DnaQ removes what it gets wrong.",
+        "highlight": [
+          "dnaQ",
+          "polA"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Mismatch repair catches the rest, using methylation to tell the new strand apart.",
+        "highlight": [
+          "mutS",
+          "mutL",
+          "mutH"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Excision repair cuts out UV damage and oxidised bases.",
+        "highlight": [
+          "uvrA",
+          "uvrC",
+          "mutM",
+          "mutY",
+          "xthA"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "RecA repairs broken forks and triggers SOS by cleaving LexA.",
+        "highlight": [
+          "recA",
+          "lexA",
+          "ruvA",
+          "ruvB",
+          "ruvC"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Under heavy damage, error-prone polymerases trade accuracy for survival.",
+        "highlight": [
+          "umuC",
+          "umuD",
+          "dinB",
+          "polB"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Restriction systems and CRISPR cut foreign DNA from viruses.",
+        "highlight": [
+          "hsdR",
+          "hsdM",
+          "hsdS",
+          "cascade",
+          "mcrB"
+        ],
+        "focus": "cytoplasm"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "p53",
+      "apoptosis",
+      "cell cycle checkpoint",
+      "G1 arrest",
+      "cancer",
+      "tumour suppressor"
+    ],
+    "explanation": "When your cells take serious DNA damage, p53 can halt the cell cycle or order the cell to destroy itself for the good of the body. A bacterium has no body to protect and no such option. It repairs, or it mutates and carries on, or it dies. The SOS response is the nearest equivalent to a damage checkpoint — division is delayed while repair happens — but there is nothing resembling apoptosis, and no concept of cancer in a single-celled organism."
+  },
+  "across_prokaryotes": "Repair chemistry is deeply conserved; RecA has homologues in every domain, called Rad51 in you. **Archaea use eukaryote-like repair proteins** on bacteria-like genomes, the same chimeric pattern as their transcription. *Deinococcus radiodurans* is the famous outlier: it survives radiation doses that shatter its genome into hundreds of fragments and reassembles them within hours, which no normal bacterium can do. Mutation rates differ a thousandfold across species — endosymbionts like *Buchnera* have lost repair genes and decay rapidly, while some pathogens keep mutator phenotypes deliberately to vary their surface faster than a host immune system can track. CRISPR is present in roughly half of sequenced bacteria and the large majority of archaea; E. coli K-12 carries the genes but keeps the system mostly silent.",
+  "related": [
+    "dna-replication",
+    "nucleoid-organization",
+    "gene-regulation"
+  ],
+  "sources": [
+    {
+      "label": "Friedberg et al., DNA Repair and Mutagenesis, 2nd ed., ASM Press"
+    },
+    {
+      "label": "Schlacher & Goodman 2007, Lessons from 50 years of SOS DNA-damage-induced mutagenesis, Nat Rev Mol Cell Biol 8:587",
+      "doi": "10.1038/nrm2198"
+    },
+    {
+      "label": "Barrangou et al. 2007, CRISPR provides acquired resistance against viruses in prokaryotes, Science 315:1709",
+      "doi": "10.1126/science.1138140"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapter 25 (DNA Metabolism)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. The layered error-rate figures and the per-genome mutation rate are the numbers most worth checking against Lehninger ch. 25."
+  },
+  "i18n": {
+    "es": {
+      "title": "Daño, reparación y mutación",
+      "aliases": [
+        "qué es una mutación",
+        "cómo se repara el ADN",
+        "reparación del ADN",
+        "daño en el ADN",
+        "respuesta SOS",
+        "tasa de mutación",
+        "cómo evolucionan las bacterias",
+        "por qué ocurren las mutaciones",
+        "daño por UV",
+        "reparación de desapareamientos",
+        "corrección de pruebas",
+        "CRISPR",
+        "cómo se defienden de los virus",
+        "bacteriófago",
+        "enzima de restricción",
+        "de qué está hecho el ADN"
+      ],
+      "summary": "El ADN se daña constantemente: por radiación, por oxígeno, por sustancias químicas y por el propio agua en que está. E. coli deja aproximadamente un error sin corregir por cada mil genomas copiados, lo que suena preciso hasta que recuerdas que un mililitro de cultivo tiene mil millones de células, así que toda mutación puntual posible se está probando en algún sitio todo el tiempo. Eso no es un defecto. Es la materia prima de la evolución, y la razón de que la resistencia a antibióticos aparezca en días.",
+      "key_points": [
+        "La precisión se construye en tres capas: selección, corrección de pruebas y reparación de desapareamientos",
+        "La reparación de desapareamientos sabe cuál es la hebra nueva porque aún no está metilada",
+        "La mutación no es una avería: es la materia prima con la que trabaja la evolución",
+        "RecA repara horquillas rotas por recombinación y dispara la respuesta SOS",
+        "Bajo daño intenso la célula enciende a propósito polimerasas poco fieles para sobrevivir",
+        "Las enzimas de restricción y CRISPR son las defensas de la célula contra los virus"
+      ],
+      "not_in_ecoli": [
+        "p53",
+        "apoptosis",
+        "punto de control del ciclo celular",
+        "parada en G1",
+        "cáncer",
+        "supresor tumoral"
+      ],
+      "contrast": "Cuando tus células sufren daño grave en el ADN, p53 puede detener el ciclo celular u ordenar a la célula que se destruya por el bien del organismo. Una bacteria no tiene organismo que proteger ni esa opción. Repara, o muta y sigue, o muere. La respuesta SOS es lo más parecido a un punto de control —la división se retrasa mientras se repara— pero no hay nada parecido a la apoptosis, ni concepto de cáncer en un organismo unicelular.",
+      "across_prokaryotes": "La química de la reparación está muy conservada; RecA tiene homólogos en todos los dominios, llamado Rad51 en ti. **Las arqueas usan proteínas de reparación de tipo eucariota** sobre genomas de tipo bacteriano, el mismo patrón quimérico que su transcripción. *Deinococcus radiodurans* es el caso extremo: sobrevive a dosis de radiación que rompen su genoma en cientos de fragmentos y lo reensambla en horas, algo que ninguna bacteria normal puede hacer. Las tasas de mutación varían mil veces entre especies: endosimbiontes como *Buchnera* han perdido genes de reparación y se degradan rápido, mientras que algunos patógenos mantienen fenotipos mutadores a propósito para variar su superficie más rápido de lo que el sistema inmune puede seguir. CRISPR está en cerca de la mitad de las bacterias secuenciadas y en la gran mayoría de las arqueas; E. coli K-12 tiene los genes pero mantiene el sistema casi silenciado."
+    },
+    "pt": {
+      "title": "Dano, reparo e mutação",
+      "aliases": [
+        "o que é uma mutação",
+        "como o DNA é reparado",
+        "reparo do DNA",
+        "dano no DNA",
+        "resposta SOS",
+        "taxa de mutação",
+        "como as bactérias evoluem",
+        "por que ocorrem mutações",
+        "dano por UV",
+        "reparo de malpareamento",
+        "revisão",
+        "CRISPR",
+        "como se defendem dos vírus",
+        "bacteriófago",
+        "enzima de restrição",
+        "do que é feito o DNA"
+      ],
+      "summary": "O DNA é danificado constantemente: por radiação, por oxigênio, por substâncias químicas e pela própria água em que está. A E. coli deixa cerca de um erro não corrigido a cada mil genomas copiados, o que soa preciso até você lembrar que um mililitro de cultura tem um bilhão de células, então toda mutação pontual possível está sendo testada em algum lugar o tempo todo. Isso não é um defeito. É a matéria-prima da evolução, e a razão pela qual a resistência a antibióticos aparece em dias.",
+      "key_points": [
+        "A precisão é construída em três camadas: seleção, revisão e reparo de malpareamento",
+        "O reparo de malpareamento sabe qual é a fita nova porque ela ainda não está metilada",
+        "A mutação não é uma falha: é a matéria-prima com que a evolução trabalha",
+        "A RecA repara forquilhas rompidas por recombinação e dispara a resposta SOS",
+        "Sob dano intenso a célula liga de propósito polimerases pouco fiéis para sobreviver",
+        "Enzimas de restrição e CRISPR são as defesas da célula contra vírus"
+      ],
+      "not_in_ecoli": [
+        "p53",
+        "apoptose",
+        "ponto de checagem do ciclo celular",
+        "parada em G1",
+        "câncer",
+        "supressor tumoral"
+      ],
+      "contrast": "Quando suas células sofrem dano grave no DNA, a p53 pode parar o ciclo celular ou ordenar que a célula se destrua pelo bem do organismo. Uma bactéria não tem organismo a proteger nem essa opção. Ela repara, ou muta e segue, ou morre. A resposta SOS é o mais parecido com um ponto de checagem — a divisão é adiada enquanto o reparo acontece — mas não há nada parecido com apoptose, nem conceito de câncer num organismo unicelular.",
+      "across_prokaryotes": "A química do reparo é profundamente conservada; a RecA tem homólogos em todos os domínios, chamada Rad51 em você. **As arqueias usam proteínas de reparo de tipo eucariótico** sobre genomas de tipo bacteriano, o mesmo padrão quimérico de sua transcrição. O *Deinococcus radiodurans* é o caso extremo: sobrevive a doses de radiação que quebram seu genoma em centenas de fragmentos e o remonta em horas, algo que nenhuma bactéria normal consegue. As taxas de mutação variam mil vezes entre espécies: endossimbiontes como a *Buchnera* perderam genes de reparo e se degradam rápido, enquanto alguns patógenos mantêm fenótipos mutadores de propósito para variar sua superfície mais rápido do que o sistema imune consegue acompanhar. O CRISPR está em cerca de metade das bactérias sequenciadas e na grande maioria das arqueias; a E. coli K-12 tem os genes mas mantém o sistema quase silenciado."
+    }
+  }
+}

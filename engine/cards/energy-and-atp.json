@@ -1,0 +1,210 @@
+{
+  "id": "energy-and-atp",
+  "title": "Where the energy comes from",
+  "aliases": [
+    "energy",
+    "ATP",
+    "respiration",
+    "how does the cell make energy",
+    "ATP synthase",
+    "electron transport chain",
+    "proton motive force",
+    "oxidative phosphorylation",
+    "metabolism",
+    "do bacteria have mitochondria",
+    "fermentation",
+    "anaerobic",
+    "chemiosmosis"
+  ],
+  "level": "intro",
+  "summary": "E. coli has no mitochondria. It does not need them: its inner membrane is the respiratory membrane. Dehydrogenases strip electrons from food and feed them into a pool of quinone in the lipid bilayer; oxidases pass them to the final acceptor and pump protons outward as they go. The resulting gradient across the inner membrane is the cell's rechargeable battery, and ATP synthase spends it to make ATP — the same machine, turning the same way, as the one in your own mitochondria.",
+  "detail": "**The gradient is the battery.** Pumping protons out makes the outside acidic and positive relative to the inside. That combined chemical and electrical difference is the proton-motive force. It does more than make ATP: it drives transport, and it spins the flagellar motor directly.\n\n**A modular chain.** Where your mitochondria have one fixed respiratory chain, E. coli has a toolkit and rebuilds it to suit conditions. Complex I or the simpler NDH-2 can feed electrons in. With plenty of oxygen it uses cytochrome bo3, which pumps efficiently; when oxygen is scarce it switches to cytochrome bd, which binds oxygen far more tightly but pumps less. With no oxygen at all it will respire nitrate, fumarate, DMSO or TMAO instead. Few organisms are as flexible about what they breathe.\n\n**ATP synthase.** A rotary motor. Protons flowing back in through the membrane-embedded c-ring make it spin, the central stalk turns inside the catalytic head, and each 120° step squeezes ADP and phosphate together into ATP. It is reversible: given plenty of ATP and no gradient it will run backwards and pump protons out instead, which is exactly what a fermenting cell does to keep its membrane energised.\n\n**Fermentation.** With no electron acceptor at all, E. coli ferments — glycolysis only, far less ATP per glucose, with acetate, lactate, succinate, ethanol, formate and hydrogen as waste. That mixture is diagnostic enough that clinical microbiology labs identify enteric bacteria by it.",
+  "key_points": [
+    "No mitochondria: the inner membrane is the respiratory membrane",
+    "Electrons flow through a quinone pool; protons are pumped out; the gradient is the battery",
+    "The proton-motive force also drives transport and spins the flagellum directly",
+    "The chain is modular — E. coli rebuilds it for high oxygen, low oxygen, or none at all",
+    "ATP synthase is a rotary motor, and it runs backwards when the cell needs it to",
+    "With no acceptor it ferments, yielding far less ATP and a diagnostic mix of acids"
+  ],
+  "ingredients": [
+    "atp_synthase",
+    "complex_I",
+    "cyo",
+    "cydA",
+    "sdh",
+    "frdA",
+    "glpD",
+    "ndh",
+    "ubiA",
+    "gapA",
+    "eno",
+    "pykF"
+  ],
+  "scene": {
+    "focus": "membrane",
+    "highlight": [
+      "atp_synthase",
+      "complex_I",
+      "cyo"
+    ],
+    "layers": {
+      "membranes": true
+    },
+    "steps": [
+      {
+        "caption": "Dehydrogenases feed electrons from food into the quinone pool in the membrane.",
+        "highlight": [
+          "complex_I",
+          "ndh",
+          "sdh",
+          "glpD"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Oxidases pass them to oxygen and pump protons outward. The gradient is the battery.",
+        "highlight": [
+          "cyo",
+          "cydA"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "With no oxygen, the cell respires fumarate or nitrate instead.",
+        "highlight": [
+          "frdA"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "ATP synthase lets protons back in and spins, making ATP at each step.",
+        "highlight": [
+          "atp_synthase"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "With no acceptor at all, only glycolysis runs, for far less ATP.",
+        "highlight": [
+          "gapA",
+          "eno",
+          "pykF"
+        ],
+        "focus": "cytoplasm"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "mitochondria",
+      "cristae",
+      "chloroplast",
+      "mitochondrial matrix",
+      "inner mitochondrial membrane"
+    ],
+    "explanation": "Your cells put respiration inside an organelle. E. coli does the identical chemistry on its own surface. This is not a coincidence or an analogy: mitochondria are descended from a bacterium that took up residence inside an ancestral host cell, and they kept the bacterial way of doing things. When you compare E. coli's inner membrane with a mitochondrial inner membrane you are looking at the same apparatus separated by a billion years — which is why the ATP synthase in both is recognisably the same rotary motor."
+  },
+  "across_prokaryotes": "Chemiosmosis is universal; what varies is the input, the output, and the ion. **Some archaea pump sodium instead of protons** and run a sodium-motive force, ATP synthase included. **Methanogens** end their chain by making methane, and generate most of the methane on Earth. **Cyanobacteria** do oxygenic photosynthesis on internal thylakoid membranes — the one real counterexample to the claim that bacteria have no internal membranes — and chloroplasts descend from them, just as mitochondria descend from an alphaproteobacterium. Purple and green sulfur bacteria photosynthesise without producing oxygen. Chemolithotrophs take electrons from ammonia, sulfide, iron or hydrogen rather than from food. Archaeal ATP synthases are A-type, structurally closer to the eukaryotic V-type pump than to the bacterial F-type one here. The rotary motor is common ancestry; nearly everything feeding it is negotiable.",
+  "related": [
+    "cell-envelope",
+    "membrane-transport"
+  ],
+  "sources": [
+    {
+      "label": "Unden & Bongaerts 1997, Alternative respiratory pathways of Escherichia coli, Biochim Biophys Acta 1320:217",
+      "doi": "10.1016/S0005-2728(97)00034-0"
+    },
+    {
+      "label": "Boyer 1997, The ATP synthase — a splendid molecular machine, Annu Rev Biochem 66:717",
+      "doi": "10.1146/annurev.biochem.66.1.717"
+    },
+    {
+      "label": "Mitchell 1961, Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism, Nature 191:144",
+      "doi": "10.1038/191144a0"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapters 13 (Bioenergetics), 19 (Oxidative Phosphorylation) and 14 (Glycolysis and Fermentation)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the bo3 vs bd oxygen-affinity and pumping-stoichiometry claims, and the fermentation product list, against Unden & Bongaerts and Lehninger ch. 19."
+  },
+  "i18n": {
+    "es": {
+      "title": "De dónde sale la energía",
+      "aliases": [
+        "energía",
+        "ATP",
+        "respiración",
+        "cómo produce energía la célula",
+        "ATP sintasa",
+        "cadena de transporte de electrones",
+        "fuerza protón motriz",
+        "fosforilación oxidativa",
+        "metabolismo",
+        "tienen mitocondrias las bacterias",
+        "fermentación",
+        "anaerobio",
+        "quimiosmosis"
+      ],
+      "summary": "E. coli no tiene mitocondrias. No las necesita: su membrana interna es la membrana respiratoria. Las deshidrogenasas arrancan electrones del alimento y los meten en una reserva de quinona dentro de la bicapa; las oxidasas los pasan al aceptor final y bombean protones hacia afuera por el camino. El gradiente resultante es la batería recargable de la célula, y la ATP sintasa lo gasta para fabricar ATP: la misma máquina, girando igual, que la de tus propias mitocondrias.",
+      "key_points": [
+        "Sin mitocondrias: la membrana interna es la membrana respiratoria",
+        "Los electrones pasan por una reserva de quinona; se bombean protones; el gradiente es la batería",
+        "La fuerza protón motriz también impulsa el transporte y hace girar el flagelo directamente",
+        "La cadena es modular: E. coli la rearma para mucho oxígeno, poco, o ninguno",
+        "La ATP sintasa es un motor rotatorio, y gira al revés cuando a la célula le conviene",
+        "Sin aceptor fermenta, con mucho menos ATP y una mezcla de ácidos característica"
+      ],
+      "not_in_ecoli": [
+        "mitocondrias",
+        "crestas",
+        "cloroplasto",
+        "matriz mitocondrial",
+        "membrana mitocondrial interna"
+      ],
+      "contrast": "Tus células meten la respiración dentro de un orgánulo. E. coli hace la química idéntica sobre su propia superficie. Esto no es casualidad ni analogía: las mitocondrias descienden de una bacteria que se instaló dentro de una célula ancestral, y conservaron la manera bacteriana de hacer las cosas. Cuando comparas la membrana interna de E. coli con una membrana mitocondrial interna estás mirando el mismo aparato separado por mil millones de años, y por eso la ATP sintasa de ambas es reconociblemente el mismo motor rotatorio.",
+      "across_prokaryotes": "La quimiosmosis es universal; lo que varía es la entrada, la salida y el ion. **Algunas arqueas bombean sodio en lugar de protones** y manejan una fuerza sodio motriz, ATP sintasa incluida. **Los metanógenos** terminan su cadena produciendo metano, y generan la mayor parte del metano de la Tierra. **Las cianobacterias** hacen fotosíntesis oxigénica sobre membranas tilacoidales internas —el único contraejemplo real a la idea de que las bacterias no tienen membranas internas— y los cloroplastos descienden de ellas, igual que las mitocondrias de una alfaproteobacteria. Las bacterias púrpuras y verdes del azufre fotosintetizan sin producir oxígeno. Los quimiolitótrofos toman electrones del amoníaco, el sulfuro, el hierro o el hidrógeno en vez del alimento. Las ATP sintasas arqueanas son de tipo A, estructuralmente más cercanas a la bomba V eucariota que a la F bacteriana de aquí. El motor rotatorio es ascendencia común; casi todo lo que lo alimenta es negociable."
+    },
+    "pt": {
+      "title": "De onde vem a energia",
+      "aliases": [
+        "energia",
+        "ATP",
+        "respiração",
+        "como a célula produz energia",
+        "ATP sintase",
+        "cadeia transportadora de elétrons",
+        "força próton-motriz",
+        "fosforilação oxidativa",
+        "metabolismo",
+        "bactérias têm mitocôndrias",
+        "fermentação",
+        "anaeróbio",
+        "quimiosmose"
+      ],
+      "summary": "A E. coli não tem mitocôndrias. Não precisa: sua membrana interna é a membrana respiratória. As desidrogenases arrancam elétrons do alimento e os colocam num reservatório de quinona dentro da bicamada; as oxidases os passam ao aceptor final e bombeiam prótons para fora pelo caminho. O gradiente resultante é a bateria recarregável da célula, e a ATP sintase o gasta para fabricar ATP: a mesma máquina, girando igual, que a das suas próprias mitocôndrias.",
+      "key_points": [
+        "Sem mitocôndrias: a membrana interna é a membrana respiratória",
+        "Os elétrons passam por um reservatório de quinona; prótons são bombeados; o gradiente é a bateria",
+        "A força próton-motriz também move o transporte e gira o flagelo diretamente",
+        "A cadeia é modular: a E. coli a remonta para muito oxigênio, pouco, ou nenhum",
+        "A ATP sintase é um motor rotatório, e gira ao contrário quando convém à célula",
+        "Sem aceptor ela fermenta, com muito menos ATP e uma mistura de ácidos característica"
+      ],
+      "not_in_ecoli": [
+        "mitocôndrias",
+        "cristas",
+        "cloroplasto",
+        "matriz mitocondrial",
+        "membrana mitocondrial interna"
+      ],
+      "contrast": "Suas células colocam a respiração dentro de uma organela. A E. coli faz a química idêntica sobre a própria superfície. Isso não é coincidência nem analogia: as mitocôndrias descendem de uma bactéria que se instalou dentro de uma célula ancestral, e mantiveram o jeito bacteriano de fazer as coisas. Quando você compara a membrana interna da E. coli com uma membrana mitocondrial interna está olhando o mesmo aparato separado por um bilhão de anos, e por isso a ATP sintase de ambas é reconhecidamente o mesmo motor rotatório.",
+      "across_prokaryotes": "A quimiosmose é universal; o que varia é a entrada, a saída e o íon. **Algumas arqueias bombeiam sódio em vez de prótons** e operam uma força sódio-motriz, ATP sintase incluída. **Os metanogênicos** terminam sua cadeia produzindo metano, e geram a maior parte do metano da Terra. **As cianobactérias** fazem fotossíntese oxigênica sobre membranas tilacoides internas — o único contraexemplo real à ideia de que bactérias não têm membranas internas — e os cloroplastos descendem delas, assim como as mitocôndrias de uma alfaproteobactéria. Bactérias púrpuras e verdes do enxofre fotossintetizam sem produzir oxigênio. Os quimiolitotróficos tomam elétrons da amônia, do sulfeto, do ferro ou do hidrogênio em vez do alimento. As ATP sintases arqueanas são do tipo A, estruturalmente mais próximas da bomba V eucariótica do que da F bacteriana daqui. O motor rotatório é ancestralidade comum; quase tudo o que o alimenta é negociável."
+    }
+  }
+}

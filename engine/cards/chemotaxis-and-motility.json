@@ -1,0 +1,225 @@
+{
+  "id": "chemotaxis-and-motility",
+  "title": "Swimming and sensing: how the cell finds food",
+  "aliases": [
+    "how do bacteria move",
+    "flagellum",
+    "flagella",
+    "flagellar motor",
+    "chemotaxis",
+    "how do bacteria find food",
+    "can bacteria swim",
+    "motility",
+    "pili",
+    "fimbriae",
+    "how do bacteria stick to things",
+    "run and tumble",
+    "do bacteria have a brain",
+    "how do bacteria sense their environment",
+    "swimming"
+  ],
+  "level": "intro",
+  "summary": "E. coli swims using half a dozen flagella, each turned by a rotary motor embedded in the inner membrane and driven directly by the proton gradient — not by ATP. Turn them counter-clockwise and they bundle together and the cell runs in a straight line; let one reverse and the bundle flies apart and the cell tumbles, ending up pointing somewhere new. The cell cannot steer. What it does instead is compare the last second to the one before, and tumble less often when things are improving. Over seconds that biases a random walk into reliable progress up a gradient.",
+  "detail": "**The motor.** Up to a thousand revolutions per second, reversible in under a millisecond, and powered by protons flowing down the gradient through MotA and MotB. FliG, FliM and FliN form the rotor and switch. This is one of only two known rotary motors in biology; the other is ATP synthase, also in this model.\n\n**The memory.** Receptors like Tar sit in a large hexagonal array at the cell pole — one of the few genuinely ordered structures in a bacterium. Binding an attractant changes the activity of the kinase bound to them, and the response regulator CheY, when phosphorylated, binds the motor switch and makes it reverse. Adaptation comes from methylation: CheR and CheB slowly add and remove methyl groups, resetting the receptor to its current surroundings. That slow reset *is* the memory — it is what lets the cell compare now with a second ago.\n\n**Why swim at all.** At this size, inertia is meaningless: stop pushing and the cell stops within an atom's width. Diffusion already mixes things faster than swimming does over short distances, so swimming only pays off over distances of tens of micrometres or more.\n\n**Sticking.** Not all appendages move the cell. Type 1 pili, tipped with the adhesin FimH, grip mannose on surfaces and on host cells — which is how uropathogenic E. coli holds on in a bladder against flowing urine.",
+  "key_points": [
+    "The flagellar motor is driven by the proton gradient directly, not by ATP",
+    "Counter-clockwise rotation bundles the flagella and the cell runs; a reversal makes it tumble",
+    "The cell cannot steer: it biases a random walk by tumbling less when conditions improve",
+    "Receptor methylation is a short-term memory, letting the cell compare now with a second ago",
+    "At this scale inertia is irrelevant — stop pushing and the cell stops instantly",
+    "Pili are for sticking, not swimming; FimH grips mannose on host surfaces"
+  ],
+  "ingredients": [
+    "fliC",
+    "fliG",
+    "fliM",
+    "fliN",
+    "motA",
+    "motB",
+    "flgB",
+    "flgE",
+    "flhD",
+    "flhC",
+    "fliA",
+    "chemoreceptor",
+    "tar",
+    "cheY",
+    "cheZ",
+    "cheB",
+    "fimA",
+    "fimH"
+  ],
+  "scene": {
+    "focus": "pole",
+    "highlight": [
+      "chemoreceptor",
+      "tar",
+      "cheY"
+    ],
+    "steps": [
+      {
+        "caption": "Receptor arrays cluster at the pole and sample the surroundings.",
+        "highlight": [
+          "chemoreceptor",
+          "tar"
+        ],
+        "focus": "pole"
+      },
+      {
+        "caption": "Phosphorylated CheY carries the signal to the motor; CheZ wipes it clean again.",
+        "highlight": [
+          "cheY",
+          "cheZ"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "CheB and methylation slowly reset the receptors. That reset is the cell's memory.",
+        "highlight": [
+          "cheB"
+        ],
+        "focus": "pole"
+      },
+      {
+        "caption": "MotA and MotB turn the rotor using the proton gradient, not ATP.",
+        "highlight": [
+          "motA",
+          "motB",
+          "fliG",
+          "fliM",
+          "fliN"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Pili do the opposite job: FimH grips mannose and holds the cell still.",
+        "highlight": [
+          "fimA",
+          "fimH"
+        ],
+        "focus": "membrane"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "cilia",
+      "eukaryotic flagellum",
+      "axoneme",
+      "dynein",
+      "9+2 arrangement",
+      "myosin",
+      "muscle"
+    ],
+    "explanation": "A sperm tail and a bacterial flagellum are both called flagella and have nothing in common. Yours is a bundle of microtubules in a 9+2 arrangement, wrapped in membrane, bent back and forth by dynein motors burning ATP. A bacterial flagellum is a rigid helical screw of a single protein, outside the cell, spun at its base by an electrical gradient. One waves; the other is a propeller. The shared name is a historical accident."
+  },
+  "across_prokaryotes": "Flagellar motors are widespread but far from uniform. **Many bacteria run theirs on sodium rather than protons** — *Vibrio* does, which is how it swims in seawater. Spirochaetes like *Borrelia* keep their flagella *inside* the periplasm, so the whole cell corkscrews instead of being pushed, letting them drill through viscous material. **Archaeal motility uses the archaellum, which is not a flagellum at all**: it is built from type IV pilus components and is powered by ATP rather than an ion gradient, a case of the same job solved twice from different parts. Gliding motility, twitching on type IV pili, and gas vesicles for buoyancy are all alternatives used by organisms that never swim. Chemotaxis signalling, though, is remarkably conserved: the CheA-CheY system appears throughout bacteria and archaea.",
+  "related": [
+    "energy-and-atp",
+    "cell-envelope"
+  ],
+  "sources": [
+    {
+      "label": "Berg 2003, The rotary motor of bacterial flagella, Annu Rev Biochem 72:19",
+      "doi": "10.1146/annurev.biochem.72.121801.161737"
+    },
+    {
+      "label": "Berg & Brown 1972, Chemotaxis in Escherichia coli analysed by three-dimensional tracking, Nature 239:500",
+      "doi": "10.1038/239500a0"
+    },
+    {
+      "label": "Purcell 1977, Life at low Reynolds number, Am J Phys 45:3",
+      "doi": "10.1119/1.10903"
+    },
+    {
+      "label": "Parkinson, Hazelbauer & Falke 2015, Signaling and sensory adaptation in Escherichia coli chemoreceptors, Trends Microbiol 23:257",
+      "doi": "10.1016/j.tim.2015.03.003"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the motor speed, the switching time and the claim about diffusion beating swimming at short range (Purcell) before use."
+  },
+  "i18n": {
+    "es": {
+      "title": "Nadar y detectar: cómo encuentra comida la célula",
+      "aliases": [
+        "cómo se mueven las bacterias",
+        "flagelo",
+        "flagelos",
+        "motor flagelar",
+        "quimiotaxis",
+        "cómo encuentran comida las bacterias",
+        "nadan las bacterias",
+        "motilidad",
+        "pili",
+        "fimbrias",
+        "cómo se pegan las bacterias",
+        "carrera y volteo",
+        "tienen cerebro las bacterias",
+        "cómo perciben su entorno"
+      ],
+      "summary": "E. coli nada con media docena de flagelos, cada uno girado por un motor rotatorio incrustado en la membrana interna e impulsado directamente por el gradiente de protones, no por ATP. Si giran en sentido antihorario se agrupan en un haz y la célula avanza recto; si uno se invierte el haz se deshace y la célula da un volteo, quedando apuntando a otro lado. La célula no puede dirigirse. Lo que hace es comparar el último segundo con el anterior y voltear menos cuando las cosas mejoran. En unos segundos eso sesga un paseo aleatorio y lo convierte en avance fiable por un gradiente.",
+      "key_points": [
+        "El motor flagelar funciona con el gradiente de protones, no con ATP",
+        "El giro antihorario agrupa los flagelos y la célula avanza; una inversión la hace voltear",
+        "La célula no se dirige: sesga un paseo aleatorio volteando menos cuando mejora la situación",
+        "La metilación de los receptores es una memoria corta que permite comparar el ahora con hace un segundo",
+        "A esta escala la inercia no existe: si deja de empujar, la célula se detiene al instante",
+        "Los pili sirven para pegarse, no para nadar; FimH agarra manosa en superficies del hospedador"
+      ],
+      "not_in_ecoli": [
+        "cilios",
+        "flagelo eucariota",
+        "axonema",
+        "dineína",
+        "disposición 9+2",
+        "miosina",
+        "músculo"
+      ],
+      "contrast": "Una cola de espermatozoide y un flagelo bacteriano se llaman igual y no tienen nada en común. El tuyo es un haz de microtúbulos en disposición 9+2, envuelto en membrana, doblado de un lado a otro por motores de dineína que queman ATP. Un flagelo bacteriano es un tornillo helicoidal rígido de una sola proteína, fuera de la célula, girado en su base por un gradiente eléctrico. Uno ondea; el otro es una hélice. El nombre compartido es un accidente histórico.",
+      "across_prokaryotes": "Los motores flagelares están extendidos pero no son uniformes. **Muchas bacterias usan sodio en lugar de protones**: *Vibrio* lo hace, y así nada en agua de mar. Las espiroquetas como *Borrelia* llevan sus flagelos *dentro* del periplasma, así que la célula entera se enrosca en lugar de ser empujada, y puede taladrar material viscoso. **La motilidad arqueana usa el arquelo, que no es un flagelo en absoluto**: se construye con componentes del pilus tipo IV y funciona con ATP en vez de un gradiente iónico, un caso del mismo trabajo resuelto dos veces con piezas distintas. El deslizamiento, el movimiento espasmódico sobre pili tipo IV y las vesículas de gas son alternativas de organismos que nunca nadan. La señalización de quimiotaxis, en cambio, está notablemente conservada: el sistema CheA-CheY aparece por todas las bacterias y arqueas."
+    },
+    "pt": {
+      "title": "Nadar e detectar: como a célula encontra comida",
+      "aliases": [
+        "como as bactérias se movem",
+        "flagelo",
+        "flagelos",
+        "motor flagelar",
+        "quimiotaxia",
+        "como as bactérias encontram comida",
+        "bactérias nadam",
+        "motilidade",
+        "pili",
+        "fímbrias",
+        "como as bactérias se grudam",
+        "corrida e cambalhota",
+        "bactérias têm cérebro",
+        "como percebem o ambiente"
+      ],
+      "summary": "A E. coli nada com meia dúzia de flagelos, cada um girado por um motor rotatório embutido na membrana interna e movido diretamente pelo gradiente de prótons, não por ATP. Girando no sentido anti-horário eles se juntam num feixe e a célula segue reto; se um inverte, o feixe se desfaz e a célula dá uma cambalhota, acabando apontada para outro lado. A célula não consegue se dirigir. O que faz é comparar o último segundo com o anterior e dar menos cambalhotas quando as coisas melhoram. Em alguns segundos isso enviesa um passeio aleatório e o transforma em avanço confiável por um gradiente.",
+      "key_points": [
+        "O motor flagelar funciona com o gradiente de prótons, não com ATP",
+        "A rotação anti-horária junta os flagelos e a célula avança; uma inversão causa a cambalhota",
+        "A célula não se dirige: enviesa um passeio aleatório dando menos cambalhotas quando melhora",
+        "A metilação dos receptores é uma memória curta que permite comparar o agora com um segundo atrás",
+        "Nesta escala a inércia não existe: se para de empurrar, a célula para instantaneamente",
+        "Os pili servem para grudar, não para nadar; a FimH agarra manose em superfícies do hospedeiro"
+      ],
+      "not_in_ecoli": [
+        "cílios",
+        "flagelo eucariótico",
+        "axonema",
+        "dineína",
+        "arranjo 9+2",
+        "miosina",
+        "músculo"
+      ],
+      "contrast": "Uma cauda de espermatozoide e um flagelo bacteriano têm o mesmo nome e nada em comum. O seu é um feixe de microtúbulos em arranjo 9+2, envolto em membrana, dobrado de um lado para o outro por motores de dineína que queimam ATP. Um flagelo bacteriano é um parafuso helicoidal rígido de uma única proteína, fora da célula, girado na base por um gradiente elétrico. Um ondula; o outro é uma hélice. O nome compartilhado é um acidente histórico.",
+      "across_prokaryotes": "Motores flagelares são difundidos mas não uniformes. **Muitas bactérias usam sódio em vez de prótons**: o *Vibrio* usa, e é assim que nada na água do mar. Espiroquetas como a *Borrelia* mantêm seus flagelos *dentro* do periplasma, então a célula inteira gira como saca-rolhas em vez de ser empurrada, e consegue furar material viscoso. **A motilidade arqueana usa o arquelo, que não é um flagelo**: é construído com componentes do pilus tipo IV e funciona com ATP em vez de gradiente iônico, um caso do mesmo trabalho resolvido duas vezes com peças diferentes. Deslizamento, movimento espasmódico sobre pili tipo IV e vesículas de gás são alternativas de organismos que nunca nadam. A sinalização de quimiotaxia, porém, é notavelmente conservada: o sistema CheA-CheY aparece por todas as bactérias e arqueias."
+    }
+  }
+}

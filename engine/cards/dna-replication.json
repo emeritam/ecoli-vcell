@@ -2,15 +2,20 @@
   "id": "dna-replication",
   "title": "Copying the chromosome",
   "aliases": [
-    "DNA replication",
-    "how is DNA copied",
-    "replication fork",
-    "origin of replication",
-    "oriC",
-    "Okazaki fragments",
     "DNA polymerase",
+    "DNA polymerase III",
+    "DNA replication",
+    "Okazaki fragments",
+    "S phase",
+    "how is DNA copied",
+    "how is DNA replicated",
+    "lagging strand",
+    "leading strand",
+    "oriC",
+    "origin of replication",
+    "replication fork",
     "semiconservative replication",
-    "S phase"
+    "sliding clamp"
   ],
   "level": "intro",
   "summary": "Replication starts at a single site on the circular chromosome called oriC and runs in both directions at once, so two forks travel around the circle in opposite ways and meet roughly opposite the start. Each fork copies about a thousand bases per second, and going all the way round takes about 40 minutes. A fast-growing cell divides faster than that, so it starts the next round before the previous one has finished and ends up with several partly copied chromosomes at the same time.",
@@ -24,36 +29,193 @@
     "At fast growth, new rounds start before the old ones finish — multifork replication"
   ],
   "ingredients": [
-    "dnaA", "dnaB", "dnaC", "dnaG", "dnaE", "dnaQ", "dnaN", "holA",
-    "ssb", "polA", "ligA", "gyrase", "topA", "parC", "parE", "seqA", "rep", "mukBEF"
+    "dnaA",
+    "dnaB",
+    "dnaC",
+    "dnaG",
+    "dnaE",
+    "dnaQ",
+    "dnaN",
+    "holA",
+    "ssb",
+    "polA",
+    "ligA",
+    "gyrase",
+    "topA",
+    "parC",
+    "parE",
+    "seqA",
+    "rep",
+    "mukBEF"
   ],
   "scene": {
     "focus": "nucleoid",
-    "highlight": ["dnaB", "dnaE", "dnaN", "ssb"],
-    "layers": { "dna": true, "membranes": false },
+    "highlight": [
+      "dnaB",
+      "dnaE",
+      "dnaN",
+      "ssb"
+    ],
+    "layers": {
+      "dna": true,
+      "membranes": false
+    },
     "steps": [
-      { "caption": "DnaA opens the helix at oriC and DnaC loads the helicase.", "highlight": ["dnaA", "dnaC", "dnaB"], "focus": "nucleoid" },
-      { "caption": "DnaB unwinds; SSB holds the single strands open; primase lays RNA primers.", "highlight": ["dnaB", "ssb", "dnaG"] },
-      { "caption": "Pol III, held on by the beta clamp, copies both strands.", "highlight": ["dnaE", "dnaQ", "dnaN", "holA"] },
-      { "caption": "Pol I removes the primers and ligase seals the nicks.", "highlight": ["polA", "ligA"] },
-      { "caption": "Gyrase relieves the strain ahead; topoisomerase IV unlinks the two finished copies.", "highlight": ["gyrase", "parC", "parE"] }
+      {
+        "caption": "DnaA opens the helix at oriC and DnaC loads the helicase.",
+        "highlight": [
+          "dnaA",
+          "dnaC",
+          "dnaB"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "DnaB unwinds; SSB holds the single strands open; primase lays RNA primers.",
+        "highlight": [
+          "dnaB",
+          "ssb",
+          "dnaG"
+        ]
+      },
+      {
+        "caption": "Pol III, held on by the beta clamp, copies both strands.",
+        "highlight": [
+          "dnaE",
+          "dnaQ",
+          "dnaN",
+          "holA"
+        ]
+      },
+      {
+        "caption": "Pol I removes the primers and ligase seals the nicks.",
+        "highlight": [
+          "polA",
+          "ligA"
+        ]
+      },
+      {
+        "caption": "Gyrase relieves the strain ahead; topoisomerase IV unlinks the two finished copies.",
+        "highlight": [
+          "gyrase",
+          "parC",
+          "parE"
+        ]
+      }
     ]
   },
   "contrast": {
-    "not_in_ecoli": ["S phase", "multiple origins per chromosome", "telomerase", "nuclear envelope", "licensing by MCM"],
+    "not_in_ecoli": [
+      "S phase",
+      "multiple origins per chromosome",
+      "telomerase",
+      "nuclear envelope",
+      "licensing by MCM"
+    ],
     "explanation": "A eukaryotic chromosome is linear, fires from many origins, is copied only during S phase, and needs telomerase to maintain its ends. E. coli's chromosome is circular with one origin, has no ends to maintain, and does not confine replication to a phase of the cycle at all — at fast growth it is replicating essentially continuously."
   },
-  "related": ["nucleoid-organization", "binary-fission", "transcription-translation"],
+  "related": [
+    "nucleoid-organization",
+    "binary-fission",
+    "transcription-translation"
+  ],
   "sources": [
-    { "label": "Kornberg & Baker, DNA Replication, 2nd ed., University Science Books", "url": "https://uscibooks.aip.org" },
-    { "label": "Reyes-Lamothe et al. 2010, Stoichiometry and architecture of active DNA replication machinery in Escherichia coli, Science 328:498", "doi": "10.1126/science.1185757" },
-    { "label": "Fossum et al. 2007, Organization of sister origins and replisomes for multifork replication in Escherichia coli, EMBO J 26:4514", "doi": "10.1038/sj.emboj.7601871" },
-    { "label": "EcoCyc: DNA replication", "url": "https://ecocyc.org" }
+    {
+      "label": "Kornberg & Baker, DNA Replication, 2nd ed., University Science Books",
+      "url": "https://uscibooks.aip.org"
+    },
+    {
+      "label": "Reyes-Lamothe et al. 2010, Stoichiometry and architecture of active DNA replication machinery in Escherichia coli, Science 328:498",
+      "doi": "10.1126/science.1185757"
+    },
+    {
+      "label": "Fossum et al. 2007, Organization of sister origins and replisomes for multifork replication in Escherichia coli, EMBO J 26:4514",
+      "doi": "10.1038/sj.emboj.7601871"
+    },
+    {
+      "label": "EcoCyc: DNA replication",
+      "url": "https://ecocyc.org"
+    }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
     "notes": "Written by Claude from general knowledge. Check the fork rate, Okazaki fragment length and the Tus/ter description before use."
-  }
+  },
+  "i18n": {
+    "es": {
+      "title": "Copiar el cromosoma",
+      "aliases": [
+        "ADN polimerasa",
+        "cómo se copia el ADN",
+        "cómo se replica el ADN",
+        "fase S",
+        "fragmentos de Okazaki",
+        "hebra conductora",
+        "hebra retrasada",
+        "horquilla de replicación",
+        "oriC",
+        "origen de replicación",
+        "pinza deslizante",
+        "replicación del ADN",
+        "replicación semiconservativa"
+      ],
+      "summary": "La replicación empieza en un único sitio del cromosoma circular llamado oriC y avanza en ambas direcciones a la vez, de modo que dos horquillas recorren el círculo en sentidos opuestos y se encuentran más o menos enfrente del inicio. Cada horquilla copia unas mil bases por segundo, y dar la vuelta completa lleva unos 40 minutos. Una célula de crecimiento rápido se divide más deprisa que eso, así que inicia la ronda siguiente antes de terminar la anterior y acaba con varios cromosomas parcialmente copiados a la vez.",
+      "key_points": [
+        "Un origen, dos horquillas, bidireccional sobre un cromosoma circular",
+        "Unas 1.000 bases por segundo y por horquilla; alrededor de 40 minutos para todo el genoma",
+        "La pinza deslizante beta es lo que hace a la Pol III rápida y procesiva",
+        "La hebra retrasada se construye como fragmentos de Okazaki; luego Pol I y la ligasa rematan las uniones",
+        "La girasa resuelve el superenrollamiento por delante; la topoisomerasa IV desenlaza las copias terminadas",
+        "En crecimiento rápido, las rondas nuevas empiezan antes de terminar las viejas: replicación multihorquilla"
+      ],
+      "contrast": "Un cromosoma eucariota es lineal, dispara desde muchos orígenes, se copia solo durante la fase S y necesita telomerasa para mantener sus extremos. El cromosoma de E. coli es circular, con un solo origen, no tiene extremos que mantener y no confina la replicación a una fase del ciclo: en crecimiento rápido está replicando prácticamente sin parar.",
+      "not_in_ecoli": [
+        "fase S",
+        "múltiples orígenes por cromosoma",
+        "telomerasa",
+        "envoltura nuclear",
+        "licenciamiento por MCM"
+      ],
+      "across_prokaryotes": "La química es universal pero las piezas no. Las bacterias usan la ADN polimerasa III con una pinza deslizante beta; **las arqueas usan polimerasas de las familias B y D con PCNA**, la misma pinza que usan los eucariotas, y la cargan con un cargador tipo RFC. El reconocimiento del origen en arqueas usa proteínas Orc1/Cdc6 en lugar de DnaA, y muchas arqueas disparan desde varios orígenes en un solo cromosoma circular, algo que ninguna bacteria hace. La primasa también difiere: las bacterias usan DnaG, las arqueas una primasa de tipo eucariota. Si estudias la replicación para entender a los eucariotas, la versión arqueana es el mejor puente."
+    },
+    "pt": {
+      "title": "Copiar o cromossomo",
+      "aliases": [
+        "DNA polimerase",
+        "como o DNA é copiado",
+        "como o DNA é replicado",
+        "fase S",
+        "fita contínua",
+        "fita descontínua",
+        "forquilha de replicação",
+        "fragmentos de Okazaki",
+        "oriC",
+        "origem de replicação",
+        "pinça deslizante",
+        "replicação do DNA",
+        "replicação semiconservativa"
+      ],
+      "summary": "A replicação começa num único sítio do cromossomo circular chamado oriC e avança nos dois sentidos ao mesmo tempo, de modo que duas forquilhas percorrem o círculo em direções opostas e se encontram mais ou menos do lado oposto ao início. Cada forquilha copia cerca de mil bases por segundo, e dar a volta completa leva cerca de 40 minutos. Uma célula de crescimento rápido divide-se mais depressa do que isso, então inicia a rodada seguinte antes de terminar a anterior e acaba com vários cromossomos parcialmente copiados ao mesmo tempo.",
+      "key_points": [
+        "Uma origem, duas forquilhas, bidirecional num cromossomo circular",
+        "Cerca de 1.000 bases por segundo por forquilha; cerca de 40 minutos para todo o genoma",
+        "A pinça deslizante beta é o que torna a Pol III rápida e processiva",
+        "A fita tardia é construída como fragmentos de Okazaki; depois Pol I e a ligase arrematam as junções",
+        "A girase resolve o superenrolamento à frente; a topoisomerase IV desenlaça as cópias terminadas",
+        "Em crescimento rápido, novas rodadas começam antes de as antigas terminarem: replicação multiforquilha"
+      ],
+      "contrast": "Um cromossomo eucariótico é linear, dispara a partir de muitas origens, é copiado somente durante a fase S e precisa de telomerase para manter suas extremidades. O cromossomo da E. coli é circular, com uma só origem, não tem extremidades a manter e não confina a replicação a uma fase do ciclo: em crescimento rápido está replicando praticamente sem parar.",
+      "not_in_ecoli": [
+        "fase S",
+        "múltiplas origens por cromossomo",
+        "telomerase",
+        "envoltório nuclear",
+        "licenciamento por MCM"
+      ],
+      "across_prokaryotes": "A química é universal, mas as peças não. As bactérias usam a DNA polimerase III com uma pinça deslizante beta; **as arqueias usam polimerases das famílias B e D com PCNA**, a mesma pinça dos eucariotos, e a carregam com um carregador tipo RFC. O reconhecimento da origem nas arqueias usa proteínas Orc1/Cdc6 em vez de DnaA, e muitas arqueias disparam a partir de várias origens num único cromossomo circular, algo que nenhuma bactéria faz. A primase também difere: as bactérias usam DnaG, as arqueias uma primase de tipo eucariótico. Se você estuda replicação para entender os eucariotos, a versão arqueana é a melhor ponte."
+    }
+  },
+  "across_prokaryotes": "The chemistry is universal but the parts are not. Bacteria use DNA polymerase III with a beta sliding clamp; **archaea use B-family and D-family polymerases with PCNA**, the same clamp eukaryotes use, and they load it with an RFC-like loader. Archaeal origin recognition uses Orc1/Cdc6 proteins rather than DnaA, and many archaea fire from several origins on one circular chromosome — something no bacterium does. Primase differs too: bacteria use DnaG, archaea use a eukaryote-like primase. If you are learning replication to understand eukaryotes, the archaeal version is the better bridge."
 }

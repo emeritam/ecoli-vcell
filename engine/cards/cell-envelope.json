@@ -1,0 +1,250 @@
+{
+  "id": "cell-envelope",
+  "title": "The cell envelope: membranes and wall",
+  "aliases": [
+    "Gram negative",
+    "Gram positive",
+    "Gram stain",
+    "LPS",
+    "antibiotic resistance",
+    "beta-lactam",
+    "cell envelope",
+    "cell wall",
+    "inner membrane",
+    "lipopolysaccharide",
+    "membrane structure",
+    "murein",
+    "outer membrane",
+    "penicillin",
+    "peptidoglycan",
+    "periplasm",
+    "phospholipid bilayer",
+    "porins",
+    "what is a teichoic acid",
+    "what is the plasma membrane",
+    "what surrounds the cell",
+    "why are bacteria hard to kill"
+  ],
+  "level": "intro",
+  "summary": "E. coli is wrapped in three layers, and together they are the single most visually dominant thing in this model. From the inside out: an inner membrane where all the energy and transport machinery sits; a thin layer of peptidoglycan in a watery compartment called the periplasm; and an outer membrane studded with porins and coated on its outside face with lipopolysaccharide. That outer membrane is a second barrier most bacteria do not have, and it is the main reason Gram-negative infections are harder to treat.",
+  "detail": "**Inner membrane.** A normal phospholipid bilayer, and the busiest surface in the cell. Respiration, ATP synthesis, most transport and protein export all happen here. There is no separate energy organelle: the inner membrane *is* the mitochondrion's job, done by the cell surface.\n\n**Periplasm and wall.** Between the membranes sits an aqueous compartment holding folding chaperones, degradative enzymes and binding proteins. Running through it is the peptidoglycan sacculus — one enormous covalently linked molecule of sugar chains cross-linked by short peptides, wrapping the whole cell. In E. coli it is only a couple of layers thick. It is what holds the rod shape and stops the cell bursting under its own turgor, which is several atmospheres.\n\n**Outer membrane.** Asymmetric, and unusual: phospholipid on the inner face, lipopolysaccharide on the outer. LPS packs tightly and makes the surface very hard for hydrophobic molecules to cross, which is why many antibiotics that work on Gram-positives simply never get in. Crossing it at all requires porins — OmpC, OmpF, OmpA — which are water-filled channels with a size limit of roughly 600 Da. Lpp, the most abundant protein in the cell at several hundred thousand copies, covalently staples the outer membrane to the peptidoglycan.\n\n**Why it matters practically.** Beta-lactams such as penicillin block the transpeptidases that cross-link peptidoglycan, so the wall cannot be repaired as it grows, and the cell lyses. Efflux pumps like AcrB, spanning both membranes, push antibiotics back out. Those two facts together explain most of what a clinician means by Gram-negative resistance.",
+  "key_points": [
+    "Three layers: inner membrane, periplasm with a thin peptidoglycan wall, outer membrane",
+    "The inner membrane does the work a mitochondrion does in your cells",
+    "The wall is one giant covalently linked molecule, holding shape against several atmospheres of turgor",
+    "The outer membrane carries LPS on its outer face and is a serious permeability barrier",
+    "Porins are the way in, with a size cutoff around 600 Da",
+    "Beta-lactams attack wall cross-linking; efflux pumps push drugs back out"
+  ],
+  "ingredients": [
+    "lpp",
+    "ompA",
+    "ompC",
+    "ompF",
+    "ompX",
+    "bam",
+    "lptB2FGC",
+    "mla",
+    "tolQRA",
+    "pal",
+    "acrAB",
+    "murA",
+    "murE",
+    "murF",
+    "mraY",
+    "murG",
+    "mrcA",
+    "mrcB",
+    "ftsI",
+    "mrdA",
+    "lpxC",
+    "waaA",
+    "slt",
+    "mltA"
+  ],
+  "scene": {
+    "focus": "membrane",
+    "highlight": [
+      "lpp",
+      "ompA",
+      "ompC",
+      "ompF"
+    ],
+    "layers": {
+      "membranes": true
+    },
+    "steps": [
+      {
+        "caption": "From outside, the cell is an opaque crust: Lpp, OmpA and OmpX at hundreds of thousands of copies.",
+        "highlight": [
+          "lpp",
+          "ompA",
+          "ompX"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Porins are the way in, and they have a size limit of roughly 600 Da.",
+        "highlight": [
+          "ompC",
+          "ompF",
+          "lamB"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Lpp staples the outer membrane to the peptidoglycan; Tol-Pal holds the two together.",
+        "highlight": [
+          "lpp",
+          "pal",
+          "tolQRA"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Mur enzymes build the wall precursors; PBPs cross-link them. Beta-lactams stop this step.",
+        "highlight": [
+          "murA",
+          "murE",
+          "murF",
+          "mrcA",
+          "mrcB",
+          "ftsI"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "AcrAB spans both membranes and pumps antibiotics straight back out.",
+        "highlight": [
+          "acrAB"
+        ],
+        "focus": "membrane"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "cholesterol",
+      "glycocalyx of animal cells",
+      "cellulose cell wall",
+      "chitin"
+    ],
+    "explanation": "Your own cells have a single plasma membrane with cholesterol in it and no wall at all, which is why they need an isotonic environment and burst in pure water. Plant and fungal walls are built from cellulose and chitin, chemically unrelated to peptidoglycan — which is exactly why a drug can attack a bacterial wall and leave you untouched. Peptidoglycan has no counterpart in you, and that is the single best drug target in all of microbiology."
+  },
+  "across_prokaryotes": "This is the card where prokaryotes differ most, and the Gram stain is the reason. **Gram-positive bacteria — *B. subtilis*, *S. aureus*, *Streptococcus* — have no outer membrane and no periplasm in this sense.** Instead they carry a peptidoglycan wall many layers thick, threaded with teichoic acids. That is what retains the crystal violet in the stain. It also means drugs get to the membrane far more easily, which is why penicillin was so effective against Gram-positives first. **Archaea have no peptidoglycan at all.** Their membranes are built from ether-linked isoprenoid chains rather than ester-linked fatty acids, and in many thermophiles the two leaflets are fused into a single monolayer that will not come apart at 90°C. Their walls are S-layers of protein, or pseudomurein, or nothing. **Mycoplasma has dispensed with the wall entirely**, which makes it naturally immune to beta-lactams. **Mycobacteria** add a waxy mycolic acid layer outside the wall that is its own permeability nightmare. So the three-layer picture in this model is specifically Gram-negative — accurate, common, medically important, and not universal.",
+  "related": [
+    "binary-fission",
+    "membrane-transport"
+  ],
+  "sources": [
+    {
+      "label": "Silhavy, Kahne & Walker 2010, The bacterial cell envelope, Cold Spring Harb Perspect Biol 2:a000414",
+      "doi": "10.1101/cshperspect.a000414"
+    },
+    {
+      "label": "Vollmer, Blanot & de Pedro 2008, Peptidoglycan structure and architecture, FEMS Microbiol Rev 32:149",
+      "doi": "10.1111/j.1574-6976.2007.00094.x"
+    },
+    {
+      "label": "Nikaido 2003, Molecular basis of bacterial outer membrane permeability revisited, Microbiol Mol Biol Rev 67:593",
+      "doi": "10.1128/MMBR.67.4.593-656.2003"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapter 11 (Biological Membranes and Transport) and chapter 7 (Carbohydrates), for membrane architecture and peptidoglycan chemistry"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the peptidoglycan thickness, the porin size cutoff and the Lpp copy number against the cited reviews and against Lehninger ch. 11 before use."
+  },
+  "i18n": {
+    "es": {
+      "title": "La envoltura celular: membranas y pared",
+      "aliases": [
+        "Gram negativa",
+        "Gram positiva",
+        "LPS",
+        "betalactámico",
+        "bicapa de fosfolípidos",
+        "envoltura celular",
+        "estructura de la membrana",
+        "lipopolisacárido",
+        "membrana externa",
+        "membrana interna",
+        "mureína",
+        "pared celular",
+        "penicilina",
+        "peptidoglicano",
+        "periplasma",
+        "por qué son difíciles de matar las bacterias",
+        "porinas",
+        "qué es la membrana plasmática",
+        "qué rodea a la célula",
+        "resistencia a antibióticos",
+        "tinción de Gram"
+      ],
+      "summary": "E. coli está envuelta en tres capas, y juntas son lo más llamativo de todo este modelo. De dentro afuera: una membrana interna donde está toda la maquinaria de energía y transporte; una capa fina de peptidoglicano dentro de un compartimento acuoso llamado periplasma; y una membrana externa tachonada de porinas y cubierta por fuera de lipopolisacárido. Esa membrana externa es una segunda barrera que la mayoría de las bacterias no tiene, y es la razón principal de que las infecciones por Gram negativas sean más difíciles de tratar.",
+      "key_points": [
+        "Tres capas: membrana interna, periplasma con una pared fina de peptidoglicano, membrana externa",
+        "La membrana interna hace el trabajo que en tus células hace la mitocondria",
+        "La pared es una única molécula gigante unida covalentemente, que aguanta varias atmósferas de turgencia",
+        "La membrana externa lleva LPS en su cara externa y es una barrera de permeabilidad seria",
+        "Las porinas son la vía de entrada, con un límite de tamaño de unos 600 Da",
+        "Los betalactámicos atacan el entrecruzamiento de la pared; las bombas de eflujo expulsan los fármacos"
+      ],
+      "not_in_ecoli": [
+        "colesterol",
+        "glucocáliz de células animales",
+        "pared de celulosa",
+        "quitina"
+      ],
+      "contrast": "Tus propias células tienen una sola membrana plasmática con colesterol y ninguna pared, por eso necesitan un medio isotónico y revientan en agua pura. Las paredes de plantas y hongos son de celulosa y quitina, químicamente ajenas al peptidoglicano, y justo por eso un fármaco puede atacar la pared bacteriana y dejarte intacto. El peptidoglicano no tiene equivalente en ti, y ese es el mejor blanco farmacológico de toda la microbiología.",
+      "across_prokaryotes": "Esta es la ficha donde más difieren los procariotas, y la tinción de Gram es la razón. **Las bacterias Gram positivas — *B. subtilis*, *S. aureus*, *Streptococcus* — no tienen membrana externa ni periplasma en este sentido.** Llevan en cambio una pared de peptidoglicano de muchas capas, entretejida con ácidos teicoicos. Eso es lo que retiene el cristal violeta. También significa que los fármacos llegan mucho más fácil a la membrana, y por eso la penicilina fue tan eficaz primero contra las Gram positivas. **Las arqueas no tienen peptidoglicano en absoluto.** Sus membranas son de cadenas isoprenoides unidas por enlace éter en lugar de ácidos grasos unidos por éster, y en muchas termófilas las dos hemicapas están fusionadas en una monocapa que no se separa a 90 °C. Sus paredes son capas S de proteína, o seudomureína, o nada. **Mycoplasma ha prescindido por completo de la pared**, lo que la hace naturalmente inmune a los betalactámicos. **Las micobacterias** añaden por fuera una capa cerosa de ácidos micólicos que es su propia pesadilla de permeabilidad. Así que el esquema de tres capas de este modelo es específicamente Gram negativo: exacto, común, médicamente importante, y no universal."
+    },
+    "pt": {
+      "title": "O envelope celular: membranas e parede",
+      "aliases": [
+        "Gram negativa",
+        "Gram positiva",
+        "LPS",
+        "betalactâmico",
+        "bicamada de fosfolipídios",
+        "coloração de Gram",
+        "envelope celular",
+        "estrutura da membrana",
+        "lipopolissacarídeo",
+        "membrana externa",
+        "membrana interna",
+        "mureína",
+        "o que envolve a célula",
+        "o que é a membrana plasmática",
+        "parede celular",
+        "penicilina",
+        "peptidoglicano",
+        "periplasma",
+        "por que as bactérias são difíceis de matar",
+        "porinas",
+        "resistência a antibióticos"
+      ],
+      "summary": "A E. coli é envolvida por três camadas, e juntas são a coisa mais marcante de todo este modelo. De dentro para fora: uma membrana interna onde fica toda a maquinaria de energia e transporte; uma camada fina de peptidoglicano dentro de um compartimento aquoso chamado periplasma; e uma membrana externa cravejada de porinas e recoberta por fora de lipopolissacarídeo. Essa membrana externa é uma segunda barreira que a maioria das bactérias não tem, e é a principal razão pela qual infecções por Gram-negativas são mais difíceis de tratar.",
+      "key_points": [
+        "Três camadas: membrana interna, periplasma com uma parede fina de peptidoglicano, membrana externa",
+        "A membrana interna faz o trabalho que nas suas células é da mitocôndria",
+        "A parede é uma única molécula gigante ligada covalentemente, que aguenta várias atmosferas de turgor",
+        "A membrana externa carrega LPS na face externa e é uma barreira de permeabilidade séria",
+        "As porinas são a via de entrada, com limite de tamanho de cerca de 600 Da",
+        "Os betalactâmicos atacam a ligação cruzada da parede; as bombas de efluxo expulsam os fármacos"
+      ],
+      "not_in_ecoli": [
+        "colesterol",
+        "glicocálice de células animais",
+        "parede de celulose",
+        "quitina"
+      ],
+      "contrast": "Suas próprias células têm uma única membrana plasmática com colesterol e nenhuma parede, por isso precisam de um meio isotônico e estouram em água pura. As paredes de plantas e fungos são de celulose e quitina, quimicamente alheias ao peptidoglicano, e é justamente por isso que um fármaco pode atacar a parede bacteriana e deixar você intacto. O peptidoglicano não tem equivalente em você, e esse é o melhor alvo farmacológico de toda a microbiologia.",
+      "across_prokaryotes": "Esta é a ficha em que os procariotos mais diferem, e a coloração de Gram é a razão. **As bactérias Gram-positivas — *B. subtilis*, *S. aureus*, *Streptococcus* — não têm membrana externa nem periplasma nesse sentido.** Em vez disso carregam uma parede de peptidoglicano de muitas camadas, entremeada com ácidos teicoicos. É isso que retém o cristal violeta. Também significa que os fármacos chegam bem mais fácil à membrana, e por isso a penicilina foi tão eficaz primeiro contra as Gram-positivas. **As arqueias não têm peptidoglicano algum.** Suas membranas são feitas de cadeias isoprenoides ligadas por éter em vez de ácidos graxos ligados por éster, e em muitas termófilas as duas monocamadas estão fundidas numa única que não se separa a 90 °C. Suas paredes são camadas S de proteína, ou pseudomureína, ou nada. **O Mycoplasma dispensou a parede por completo**, o que o torna naturalmente imune aos betalactâmicos. **As micobactérias** acrescentam por fora uma camada cerosa de ácidos micólicos que é seu próprio pesadelo de permeabilidade. Portanto o esquema de três camadas deste modelo é especificamente Gram-negativo: exato, comum, medicamente importante, e não universal."
+    }
+  }
+}

@@ -28,28 +28,151 @@
     "Transcription and translation happen in the same space — a ribosome can start on an mRNA still being made"
   ],
   "ingredients": [
-    "hu", "ihf", "hns", "stpA", "fis", "dps", "matP", "mukBEF", "gyrase", "topA", "seqA", "ssb"
+    "hu",
+    "ihf",
+    "hns",
+    "stpA",
+    "fis",
+    "dps",
+    "matP",
+    "mukBEF",
+    "gyrase",
+    "topA",
+    "seqA",
+    "ssb"
   ],
   "scene": {
     "focus": "nucleoid",
-    "highlight": ["hu", "ihf", "hns", "fis", "dps"],
-    "layers": { "dna": true, "ribosomes": true, "membranes": false }
+    "highlight": [
+      "hu",
+      "ihf",
+      "hns",
+      "fis",
+      "dps"
+    ],
+    "layers": {
+      "dna": true,
+      "ribosomes": true,
+      "membranes": false
+    }
   },
   "contrast": {
-    "not_in_ecoli": ["nucleosome", "histone octamer", "chromatin", "nucleus", "nuclear pore", "heterochromatin", "centromere", "telomere"],
+    "not_in_ecoli": [
+      "nucleosome",
+      "histone octamer",
+      "chromatin",
+      "nucleus",
+      "nuclear pore",
+      "heterochromatin",
+      "centromere",
+      "telomere"
+    ],
     "explanation": "Nucleosomes are a eukaryotic solution: 147 base pairs wrapped about 1.7 times around an octamer of histones H2A, H2B, H3 and H4, repeated into chromatin inside a membrane-bound nucleus. E. coli has none of that. It is worth knowing that the split is not simply bacteria-versus-everyone: archaea do have histones and wrap their DNA on them, which is one of the reasons eukaryotes are thought to have arisen from within the archaea. A circular chromosome also has no ends, so E. coli needs no telomeres, and it segregates without centromeres."
   },
-  "related": ["dna-replication", "transcription-translation", "binary-fission"],
+  "related": [
+    "dna-replication",
+    "transcription-translation",
+    "binary-fission"
+  ],
   "sources": [
-    { "label": "Blattner et al. 1997, The complete genome sequence of Escherichia coli K-12, Science 277:1453", "doi": "10.1126/science.277.5331.1453" },
-    { "label": "Dillon & Dorman 2010, Bacterial nucleoid-associated proteins, nucleoid structure and gene expression, Nat Rev Microbiol 8:185", "doi": "10.1038/nrmicro2261" },
-    { "label": "Lioy et al. 2018, Multiscale structuring of the E. coli chromosome by nucleoid-associated and condensin proteins, Cell 172:771", "doi": "10.1016/j.cell.2017.12.027" },
-    { "label": "Valens et al. 2004, Macrodomain organization of the Escherichia coli chromosome, EMBO J 23:4330", "doi": "10.1038/sj.emboj.7600434" }
+    {
+      "label": "Blattner et al. 1997, The complete genome sequence of Escherichia coli K-12, Science 277:1453",
+      "doi": "10.1126/science.277.5331.1453"
+    },
+    {
+      "label": "Dillon & Dorman 2010, Bacterial nucleoid-associated proteins, nucleoid structure and gene expression, Nat Rev Microbiol 8:185",
+      "doi": "10.1038/nrmicro2261"
+    },
+    {
+      "label": "Lioy et al. 2018, Multiscale structuring of the E. coli chromosome by nucleoid-associated and condensin proteins, Cell 172:771",
+      "doi": "10.1016/j.cell.2017.12.027"
+    },
+    {
+      "label": "Valens et al. 2004, Macrodomain organization of the Escherichia coli chromosome, EMBO J 23:4330",
+      "doi": "10.1038/sj.emboj.7600434"
+    }
   ],
   "review": {
     "status": "draft",
     "by": null,
     "date": null,
     "notes": "Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use."
-  }
+  },
+  "i18n": {
+    "es": {
+      "title": "El cromosoma y cómo se empaqueta",
+      "aliases": [
+        "qué es el ADN",
+        "dónde está el ADN",
+        "nucleoide",
+        "cromosoma",
+        "nucleosoma",
+        "histonas",
+        "cromatina",
+        "cómo se empaqueta el ADN",
+        "superenrollamiento",
+        "hay núcleo",
+        "cuántos cromosomas"
+      ],
+      "summary": "E. coli lleva un único cromosoma circular de unos 4,64 millones de pares de bases. Estirado mediría alrededor de 1,5 mm, unas mil veces el largo de la célula, así que debe compactarse cerca de mil veces para caber. No se enrolla sobre histonas y no hay nucleosomas. En su lugar está superenrollado, doblado y puenteado por un conjunto de proteínas asociadas al nucleoide muy abundantes, organizado en grandes dominios y comprimido por el apiñamiento de todo lo demás en el citoplasma. El resultado es el nucleoide: una masa densa e irregular que llena el centro de la célula, sin membrana alrededor.",
+      "key_points": [
+        "Un cromosoma circular, unos 4,64 Mpb: cerca de 1,5 mm de ADN en una célula de unos 2 µm",
+        "Sin núcleo, sin envoltura nuclear, sin histonas y sin nucleosomas",
+        "La compactación viene del superenrollamiento, las proteínas del nucleoide, los macrodominios y el apiñamiento",
+        "HU, IHF, H-NS, Fis y Dps son las principales proteínas arquitectónicas, cada una doblando o puenteando de otro modo",
+        "El nucleoide está empobrecido en ribosomas, y eso se ve en este modelo",
+        "Transcripción y traducción ocurren en el mismo espacio: un ribosoma puede empezar sobre un ARNm que todavía se está fabricando"
+      ],
+      "contrast": "Los nucleosomas son una solución eucariota: 147 pares de bases enrollados alrededor de 1,7 vueltas sobre un octámero de histonas H2A, H2B, H3 y H4, repetidos hasta formar cromatina dentro de un núcleo con membrana. E. coli no tiene nada de eso. Conviene saber que la división no es simplemente bacterias frente a todos los demás: las arqueas sí tienen histonas y enrollan su ADN sobre ellas, una de las razones por las que se piensa que los eucariotas surgieron desde dentro de las arqueas. Además, un cromosoma circular no tiene extremos, así que E. coli no necesita telómeros, y segrega sin centrómeros.",
+      "not_in_ecoli": [
+        "nucleosoma",
+        "octámero de histonas",
+        "cromatina",
+        "núcleo",
+        "poro nuclear",
+        "heterocromatina",
+        "centrómero",
+        "telómero"
+      ],
+      "across_prokaryotes": "Esta es la ficha donde el término «procariota» se rompe con más fuerza. Las bacterias usan las proteínas asociadas al nucleoide descritas arriba; **las arqueas en su mayoría usan histonas**: histonas de verdad, que forman estructuras muy emparentadas con el nucleosoma eucariota, y esa es buena parte de la razón por la que hoy se sitúa a los eucariotas dentro del árbol de las arqueas y no al lado. Algunas arqueas usan Alba o Cren7 en su lugar. La forma del genoma también varía: *Borrelia* y *Streptomyces* tienen cromosomas lineales con su propio problema de extremos, *Vibrio* lleva dos cromosomas, y muchas bacterias llevan además plásmidos. El tamaño va desde unos 0,15 Mpb en un endosimbionte de insecto hasta más de 14 Mpb en *Sorangium*. Así que «las bacterias no tienen histonas» es cierto; «los procariotas no tienen histonas» no lo es."
+    },
+    "pt": {
+      "title": "O cromossomo e como ele é empacotado",
+      "aliases": [
+        "o que é o DNA",
+        "onde está o DNA",
+        "nucleoide",
+        "cromossomo",
+        "nucleossomo",
+        "histonas",
+        "cromatina",
+        "como o DNA é empacotado",
+        "superenrolamento",
+        "existe núcleo",
+        "quantos cromossomos"
+      ],
+      "summary": "A E. coli carrega um único cromossomo circular de cerca de 4,64 milhões de pares de bases. Esticado mediria aproximadamente 1,5 mm, cerca de mil vezes o comprimento da célula, de modo que precisa ser compactado cerca de mil vezes para caber. Ele não é enrolado em histonas e não há nucleossomos. Em vez disso é superenrolado, dobrado e ligado em ponte por um conjunto de proteínas associadas ao nucleoide muito abundantes, organizado em grandes domínios e comprimido pelo aglomeramento de tudo o mais no citoplasma. O resultado é o nucleoide: uma massa densa e irregular que preenche o meio da célula, sem membrana ao redor.",
+      "key_points": [
+        "Um cromossomo circular, cerca de 4,64 Mpb: aproximadamente 1,5 mm de DNA numa célula de cerca de 2 µm",
+        "Sem núcleo, sem envoltório nuclear, sem histonas e sem nucleossomos",
+        "A compactação vem do superenrolamento, das proteínas do nucleoide, dos macrodomínios e do aglomeramento",
+        "HU, IHF, H-NS, Fis e Dps são as principais proteínas arquitetônicas, cada uma dobrando ou ligando de forma diferente",
+        "O nucleoide é empobrecido em ribossomos, e isso é visível neste modelo",
+        "Transcrição e tradução acontecem no mesmo espaço: um ribossomo pode começar num mRNA ainda em síntese"
+      ],
+      "contrast": "Nucleossomos são uma solução eucariótica: 147 pares de bases enrolados cerca de 1,7 volta sobre um octâmero de histonas H2A, H2B, H3 e H4, repetidos até formar cromatina dentro de um núcleo com membrana. A E. coli não tem nada disso. Vale saber que a divisão não é simplesmente bactérias contra todo o resto: as arqueias têm histonas e enrolam seu DNA nelas, uma das razões pelas quais se pensa que os eucariotos surgiram de dentro das arqueias. Além disso, um cromossomo circular não tem extremidades, então a E. coli não precisa de telômeros, e segrega sem centrômeros.",
+      "not_in_ecoli": [
+        "nucleossomo",
+        "octâmero de histonas",
+        "cromatina",
+        "núcleo",
+        "poro nuclear",
+        "heterocromatina",
+        "centrômero",
+        "telômero"
+      ],
+      "across_prokaryotes": "Esta é a ficha em que o termo «procarioto» se quebra com mais força. As bactérias usam as proteínas associadas ao nucleoide descritas acima; **as arqueias em sua maioria usam histonas**: histonas de verdade, formando estruturas muito aparentadas com o nucleossomo eucariótico, e essa é boa parte da razão pela qual hoje se situam os eucariotos dentro da árvore das arqueias e não ao lado dela. Algumas arqueias usam Alba ou Cren7 no lugar. A forma do genoma também varia: *Borrelia* e *Streptomyces* têm cromossomos lineares com seu próprio problema de extremidades, *Vibrio* carrega dois cromossomos, e muitas bactérias carregam plasmídeos além disso. O tamanho vai de cerca de 0,15 Mpb num endossimbionte de inseto a mais de 14 Mpb em *Sorangium*. Então «as bactérias não têm histonas» é verdade; «os procariotos não têm histonas» não é."
+    }
+  },
+  "across_prokaryotes": "This is the card where 'prokaryote' breaks down hardest. Bacteria use the nucleoid-associated proteins described above; **archaea mostly use histones** — real histones, forming structures closely related to the eukaryotic nucleosome, which is a large part of why eukaryotes are now placed inside the archaeal tree rather than beside it. Some archaea use Alba or Cren7 instead. Genome shape varies too: *Borrelia* and *Streptomyces* have linear chromosomes with their own end-protection problem, *Vibrio* carries two chromosomes, and many bacteria carry plasmids on top. Genome size runs from about 0.15 Mbp in an insect endosymbiont to over 14 Mbp in *Sorangium*. So 'bacteria have no histones' is true; 'prokaryotes have no histones' is not."
 }

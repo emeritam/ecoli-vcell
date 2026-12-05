@@ -1,0 +1,236 @@
+{
+  "id": "membrane-transport",
+  "title": "Getting things in and out",
+  "aliases": [
+    "transport",
+    "membrane transport",
+    "how do nutrients get in",
+    "active transport",
+    "diffusion",
+    "pumps",
+    "channels",
+    "ABC transporter",
+    "how does food enter the cell",
+    "secretion",
+    "protein export",
+    "efflux",
+    "how do bacteria eat",
+    "osmosis"
+  ],
+  "level": "intro",
+  "summary": "Nothing useful crosses a lipid bilayer on its own, so E. coli has roughly a thousand different transport proteins — close to a quarter of its inner membrane proteome — devoted to moving things across. Small molecules drift through outer membrane porins into the periplasm, and then every step inward is deliberate: pumped, carried or channelled, and almost always paid for.",
+  "detail": "**Two currencies.** Transport is paid for either with ATP directly, as ABC transporters like MetNI and BtuCD do, or with the proton-motive force — the electrochemical gradient the respiratory chain builds across the inner membrane. LacY is the textbook case of the second: it carries one lactose in along with one proton, letting the gradient do the work. A third trick, the PTS system, phosphorylates sugars as they enter, so the sugar that arrives inside is chemically different from the one outside and cannot leak back.\n\n**Scarce things need help.** Vitamin B12 and iron are too valuable and too rare to wait for. TonB-dependent receptors like BtuB bind them with high affinity at the outer membrane and are actively energised through TonB and ExbBD, which reach across the periplasm to borrow the inner membrane's gradient — energy transduced between two membranes.\n\n**Proteins go out too.** SecYEG is a channel in the inner membrane through which unfolded proteins are pushed by the SecA motor. The Tat system does the opposite job: it exports proteins that are *already* folded, including ones carrying metal cofactors, which is a considerable engineering feat for a membrane pore.\n\n**And things go out that the cell did not invite in.** AcrAB-TolC spans the whole envelope and pumps out detergents, bile salts and a wide range of antibiotics.\n\n**Emergency valves.** If the cell is suddenly diluted into fresh water, water rushes in and turgor would burst it. MscL and MscS are mechanosensitive channels that physically open under membrane tension and dump solutes within milliseconds. They are the cell's pressure-relief valves.",
+  "key_points": [
+    "Around a quarter of the inner membrane proteome is transport machinery",
+    "Paid for with ATP (ABC transporters) or with the proton gradient (LacY and relatives)",
+    "The PTS phosphorylates sugars as they enter so they cannot leak back out",
+    "TonB and ExbBD transduce energy across the periplasm to power outer membrane uptake",
+    "SecYEG exports unfolded proteins; Tat exports already-folded ones",
+    "MscL and MscS are pressure-relief valves that open on membrane tension"
+  ],
+  "ingredients": [
+    "secYEG",
+    "secA",
+    "tatA",
+    "tatB",
+    "tatC",
+    "acrAB",
+    "btuCD",
+    "metNI",
+    "exbBD",
+    "tonB",
+    "lamB",
+    "malE",
+    "malF",
+    "malG",
+    "ptsI",
+    "ptsH",
+    "lacY",
+    "glpF",
+    "aqpZ",
+    "kdpA",
+    "mscL",
+    "mscS"
+  ],
+  "scene": {
+    "focus": "membrane",
+    "highlight": [
+      "lacY",
+      "metNI",
+      "secYEG",
+      "acrAB"
+    ],
+    "layers": {
+      "membranes": true
+    },
+    "steps": [
+      {
+        "caption": "Porins let small molecules drift into the periplasm. Everything after that is deliberate.",
+        "highlight": [
+          "lamB",
+          "malE"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "ABC transporters spend ATP directly to pull solutes across the inner membrane.",
+        "highlight": [
+          "metNI",
+          "btuCD"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "LacY instead rides the proton gradient, bringing a proton in with each lactose.",
+        "highlight": [
+          "lacY",
+          "ptsI",
+          "ptsH"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "TonB and ExbBD reach across the periplasm to energise outer membrane uptake.",
+        "highlight": [
+          "tonB",
+          "exbBD"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "SecYEG exports unfolded proteins; Tat exports folded ones.",
+        "highlight": [
+          "secYEG",
+          "secA",
+          "tatA",
+          "tatB",
+          "tatC"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Mechanosensitive channels dump solutes in milliseconds if the cell is suddenly diluted.",
+        "highlight": [
+          "mscL",
+          "mscS"
+        ],
+        "focus": "membrane"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "endocytosis",
+      "phagocytosis",
+      "pinocytosis",
+      "vesicle trafficking",
+      "clathrin",
+      "lysosome"
+    ],
+    "explanation": "Your cells can swallow things whole: a patch of membrane buds inward, pinches off and carries cargo into the cytoplasm in a vesicle. Bacteria essentially never do this. With a rigid wall outside the membrane there is nothing to invaginate, so everything must come across as individual molecules through a dedicated protein. That is why bacteria take up DNA, iron and vitamins through specific high-affinity receptors rather than by engulfing them — and why a bacterium cannot eat another cell."
+  },
+  "across_prokaryotes": "The transport logic is universal: ATP or ion gradient, channel or carrier or pump. What changes is the geography. **Gram-positives have no outer membrane**, so no porins and no TonB system to power across a periplasm; substrate-binding proteins are tethered to the membrane as lipoproteins instead of floating free. **Archaea use the same ABC transporter architecture** — it is one of the oldest protein families there is — but many pump sodium rather than protons, and extreme halophiles run molar intracellular potassium through dedicated pumps just to stay osmotically balanced in saturated brine. The Sec system is universal across all three domains; Tat is found in bacteria, archaea and plant chloroplasts. Mechanosensitive channels are universal too, for the obvious reason that every cell can be rained on.",
+  "related": [
+    "cell-envelope",
+    "energy-and-atp"
+  ],
+  "sources": [
+    {
+      "label": "Nikaido 2003, Molecular basis of bacterial outer membrane permeability revisited, Microbiol Mol Biol Rev 67:593",
+      "doi": "10.1128/MMBR.67.4.593-656.2003"
+    },
+    {
+      "label": "Davidson et al. 2008, Structure, function, and evolution of bacterial ATP-binding cassette systems, Microbiol Mol Biol Rev 72:317",
+      "doi": "10.1128/MMBR.00031-07"
+    },
+    {
+      "label": "Booth & Blount 2012, The MscS and MscL families of mechanosensitive channels act as microbial emergency release valves, J Bacteriol 194:4802",
+      "doi": "10.1128/JB.00576-12"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapter 11 (Biological Membranes and Transport)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. The 'quarter of the inner membrane proteome' figure and the Tat folded-substrate claim are the two most worth checking."
+  },
+  "i18n": {
+    "es": {
+      "title": "Cómo entran y salen las cosas",
+      "aliases": [
+        "transporte",
+        "transporte de membrana",
+        "cómo entran los nutrientes",
+        "transporte activo",
+        "difusión",
+        "bombas",
+        "canales",
+        "transportador ABC",
+        "cómo come la célula",
+        "secreción",
+        "exportación de proteínas",
+        "eflujo",
+        "ósmosis"
+      ],
+      "summary": "Nada útil atraviesa por sí solo una bicapa lipídica, así que E. coli tiene cerca de mil proteínas de transporte distintas —casi una cuarta parte del proteoma de su membrana interna— dedicadas a mover cosas de un lado a otro. Las moléculas pequeñas se cuelan por las porinas de la membrana externa hasta el periplasma, y a partir de ahí cada paso hacia adentro es deliberado: bombeado, acarreado o canalizado, y casi siempre pagado.",
+      "key_points": [
+        "Cerca de una cuarta parte del proteoma de la membrana interna es maquinaria de transporte",
+        "Se paga con ATP (transportadores ABC) o con el gradiente de protones (LacY y parientes)",
+        "El sistema PTS fosforila los azúcares al entrar para que no puedan volver a salir",
+        "TonB y ExbBD transducen energía a través del periplasma para alimentar la captación externa",
+        "SecYEG exporta proteínas sin plegar; Tat exporta las que ya están plegadas",
+        "MscL y MscS son válvulas de alivio que se abren por tensión de membrana"
+      ],
+      "not_in_ecoli": [
+        "endocitosis",
+        "fagocitosis",
+        "pinocitosis",
+        "tráfico vesicular",
+        "clatrina",
+        "lisosoma"
+      ],
+      "contrast": "Tus células pueden tragarse cosas enteras: un trozo de membrana se invagina, se estrangula y lleva la carga al citoplasma dentro de una vesícula. Las bacterias prácticamente nunca hacen esto. Con una pared rígida por fuera de la membrana no hay nada que invaginar, así que todo debe cruzar como moléculas sueltas a través de una proteína dedicada. Por eso las bacterias captan ADN, hierro y vitaminas mediante receptores específicos de alta afinidad en vez de engullirlos, y por eso una bacteria no puede comerse a otra célula.",
+      "across_prokaryotes": "La lógica del transporte es universal: ATP o gradiente iónico, canal o acarreador o bomba. Lo que cambia es la geografía. **Las Gram positivas no tienen membrana externa**, así que no hay porinas ni sistema TonB que alimentar a través de un periplasma; las proteínas de unión a sustrato van ancladas a la membrana como lipoproteínas en vez de flotar libres. **Las arqueas usan la misma arquitectura de transportadores ABC** —una de las familias de proteínas más antiguas que existen— pero muchas bombean sodio en lugar de protones, y las halófilas extremas mantienen potasio intracelular molar mediante bombas dedicadas solo para equilibrarse osmóticamente en salmuera saturada. El sistema Sec es universal en los tres dominios; Tat se encuentra en bacterias, arqueas y cloroplastos. Los canales mecanosensibles también son universales, por la razón obvia de que a toda célula le puede llover encima."
+    },
+    "pt": {
+      "title": "Como as coisas entram e saem",
+      "aliases": [
+        "transporte",
+        "transporte de membrana",
+        "como os nutrientes entram",
+        "transporte ativo",
+        "difusão",
+        "bombas",
+        "canais",
+        "transportador ABC",
+        "como a célula se alimenta",
+        "secreção",
+        "exportação de proteínas",
+        "efluxo",
+        "osmose"
+      ],
+      "summary": "Nada de útil atravessa sozinho uma bicamada lipídica, então a E. coli tem cerca de mil proteínas de transporte diferentes — quase um quarto do proteoma da sua membrana interna — dedicadas a mover coisas de um lado para o outro. Moléculas pequenas entram pelas porinas da membrana externa até o periplasma, e a partir daí cada passo para dentro é deliberado: bombeado, carregado ou canalizado, e quase sempre pago.",
+      "key_points": [
+        "Cerca de um quarto do proteoma da membrana interna é maquinaria de transporte",
+        "Pago com ATP (transportadores ABC) ou com o gradiente de prótons (LacY e parentes)",
+        "O sistema PTS fosforila os açúcares ao entrarem para que não possam vazar de volta",
+        "TonB e ExbBD transduzem energia através do periplasma para alimentar a captação externa",
+        "SecYEG exporta proteínas não enoveladas; Tat exporta as que já estão enoveladas",
+        "MscL e MscS são válvulas de alívio que abrem sob tensão da membrana"
+      ],
+      "not_in_ecoli": [
+        "endocitose",
+        "fagocitose",
+        "pinocitose",
+        "tráfego vesicular",
+        "clatrina",
+        "lisossomo"
+      ],
+      "contrast": "Suas células conseguem engolir coisas inteiras: um trecho de membrana invagina, estrangula e leva a carga ao citoplasma dentro de uma vesícula. As bactérias praticamente nunca fazem isso. Com uma parede rígida por fora da membrana não há o que invaginar, então tudo precisa atravessar como moléculas individuais por uma proteína dedicada. É por isso que as bactérias captam DNA, ferro e vitaminas por receptores específicos de alta afinidade em vez de englobá-los, e por isso uma bactéria não pode comer outra célula.",
+      "across_prokaryotes": "A lógica do transporte é universal: ATP ou gradiente iônico, canal ou carreador ou bomba. O que muda é a geografia. **As Gram-positivas não têm membrana externa**, então não há porinas nem sistema TonB para alimentar através de um periplasma; as proteínas de ligação ao substrato ficam ancoradas à membrana como lipoproteínas em vez de flutuarem livres. **As arqueias usam a mesma arquitetura de transportadores ABC** — uma das famílias de proteínas mais antigas que existem — mas muitas bombeiam sódio em vez de prótons, e as halófilas extremas mantêm potássio intracelular molar por bombas dedicadas só para se equilibrarem osmoticamente em salmoura saturada. O sistema Sec é universal nos três domínios; o Tat é encontrado em bactérias, arqueias e cloroplastos. Os canais mecanossensíveis também são universais, pela razão óbvia de que sobre qualquer célula pode cair água."
+    }
+  }
+}
