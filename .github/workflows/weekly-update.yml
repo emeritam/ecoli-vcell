@@ -80,7 +80,12 @@ jobs:
         run: |
           set -euo pipefail
           python step1_fetch_proteome.py
-          python step2_add_abundance.py "../$ABUNDANCE" --value-col "MOPS complete" --skiprows 1
+          # NO --skiprows here. The README's example uses `--skiprows 1`, but that was
+          # written for a differently-prepared copy of the table. In the file actually
+          # committed at versions/, the header (Gene | MOPS complete | ...) is on row 0,
+          # so skipping a row makes gene `aaeA` the column name and step 2 dies with
+          # "Could not guess the gene/ID column".
+          python step2_add_abundance.py "../$ABUNDANCE" --value-col "MOPS complete"
           python step3_pick_structures.py --top "${TOP:-0}"
           python step4_download_structures.py
           python step5_coarse_grain.py
