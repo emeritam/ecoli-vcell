@@ -12,6 +12,7 @@ A Python pipeline turns the proteome, measured copy numbers and 3D structures in
 |---|---|
 | **[Project home](https://emeritam.github.io/ecoli-vcell/)** | Overview, how the model is built and how to use it |
 | **[Virtual cell viewer](https://emeritam.github.io/ecoli-vcell/viewer.html)** | Packs and renders the cell in 3D. Rotate, zoom, click molecules, search genes, toggle layers |
+| **[Ask the cell](https://emeritam.github.io/ecoli-vcell/engine/preview/)** | Ask in plain language how the cell works and see the molecules involved light up. No account needed |
 | **[Ingredient table](https://emeritam.github.io/ecoli-vcell/ingredients.html)** | Searchable list of all 3,494 ingredients with copy numbers, masses and a 3D shape preview |
 
 Everything runs in the browser; nothing is installed or uploaded. The viewer works best on a desktop

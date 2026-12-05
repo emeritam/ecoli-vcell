@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Virtual E. coli K-12</title>
-<meta name="description" content="Explore a whole-cell, molecular-scale model of E. coli K-12 in your browser: thousands of proteins packed at their measured copy numbers.">
+<meta name="description" content="Explore a whole-cell, molecular-scale model of E. coli K-12 in your browser, and ask it questions: thousands of proteins packed at their measured copy numbers.">
 <meta property="og:title" content="Virtual E. coli K-12">
 <meta property="og:description" content="A whole-cell, molecular-scale model of E. coli you can explore in your browser.">
 <meta property="og:image" content="assets/virtual-cell.jpg">
@@ -13,21 +13,21 @@
 <style>
   :root {
     --bg: #f4f6f7; --surface: #ffffff; --text: #18222b; --muted: #56636e; --line: #d9e0e4;
-    --accent: #2b6cb0; --accent-text: #ffffff; --code: #eef2f4;
+    --accent: #2b6cb0; --accent-text: #ffffff; --code: #eef2f4; --ask: #1f7a5e; --ask-text: #ffffff;
     --c-ribo: #c23d8c; --c-cyto: #4a78c9; --c-dna: #e0b020; --c-env: #6f9e3a; --c-nuc: #ef8f2a;
     color-scheme: light;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       --bg: #10161f; --surface: #171f2b; --text: #e7ecf2; --muted: #9eabba; --line: #2a3647;
-      --accent: #86b4ff; --accent-text: #0d1420; --code: #1e2836;
+      --accent: #86b4ff; --accent-text: #0d1420; --code: #1e2836; --ask: #5fd3aa; --ask-text: #06231a;
       --c-ribo: #e56fb3; --c-cyto: #7da2e6; --c-dna: #f0c84a; --c-env: #9cc95f; --c-nuc: #f5a95a;
       color-scheme: dark;
     }
   }
   :root[data-theme="dark"] {
     --bg: #10161f; --surface: #171f2b; --text: #e7ecf2; --muted: #9eabba; --line: #2a3647;
-    --accent: #86b4ff; --accent-text: #0d1420; --code: #1e2836;
+    --accent: #86b4ff; --accent-text: #0d1420; --code: #1e2836; --ask: #5fd3aa; --ask-text: #06231a;
     --c-ribo: #e56fb3; --c-cyto: #7da2e6; --c-dna: #f0c84a; --c-env: #9cc95f; --c-nuc: #f5a95a;
     color-scheme: dark;
   }
@@ -57,6 +57,22 @@
   .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 700;
     text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--surface); }
   .btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  .btn.ask { background: var(--ask); color: var(--ask-text); border-color: var(--ask); }
+
+  .askband { margin: 0 0 72px; }
+  .askband .inner { background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    padding: 32px 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+  .askband h2 { margin-top: 0; }
+  .askband .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--ask); margin: 0 0 10px; }
+  .askband ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .askband li { font-size: 15px; color: var(--muted); line-height: 1.55; }
+  .askband li b { display: block; color: var(--text); font-size: 15px; }
+  .askband .examples { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
+  .askband .examples li { background: var(--code); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 14px; font-size: 14px; color: var(--text); }
+  .askband .caveat { font-size: 13px; color: var(--muted); margin: 18px 0 0; }
+  @media (max-width: 860px) { .askband .inner { grid-template-columns: 1fr; padding: 24px; } }
   .btn:hover { filter: brightness(1.06); }
   .hero figure { margin: 0; }
   .hero-img { display: block; width: 100%; height: auto; aspect-ratio: 1290 / 971; object-fit: cover; border-radius: 16px; border: 1px solid var(--line);
@@ -128,6 +144,7 @@
   <div class="wrap">
     <a class="brand" href="./">Virtual E. coli<b>K-12</b></a>
     <a class="link" href="viewer.html">Viewer</a>
+    <a class="link" href="engine/preview/">Ask</a>
     <a class="link" href="ingredients.html">Ingredients</a>
     <a class="link hide-sm" href="#pipeline">Pipeline</a>
     <a class="link hide-xs" href="https://github.com/emeritam/ecoli-vcell">GitHub</a>
@@ -142,6 +159,7 @@
         packed at the copy numbers measured in living cells. Rotate it, zoom in, and click any molecule to see what it is.</p>
       <div class="ctas">
         <a class="btn primary" href="viewer.html">Open the virtual cell →</a>
+        <a class="btn ask" href="engine/preview/">Ask the cell a question →</a>
         <a class="btn" href="ingredients.html">Browse the ingredients</a>
       </div>
     </div>
@@ -164,6 +182,38 @@
     <div class="stat"><b>1,506 / 1,988</b><span>PDB structures / AlphaFold models</span></div>
     <div class="stat"><b>6</b><span>compartments, envelope to nucleoid</span></div>
   </div>
+
+  <section class="askband" id="ask">
+    <div class="inner">
+      <div>
+        <p class="eyebrow">New</p>
+        <h2>Ask the cell</h2>
+        <p class="intro">Ask a question the way you would say it out loud. You get an answer back, and the
+          molecules it depends on light up inside the cell.</p>
+        <ul class="examples">
+          <li>How does the cell divide?</li>
+          <li>What is a nucleosome?</li>
+          <li>How is the DNA copied?</li>
+          <li>How many ribosomes are there?</li>
+        </ul>
+        <div class="ctas">
+          <a class="btn ask" href="engine/preview/">Ask the cell a question →</a>
+        </div>
+        <p class="caveat">The explanations are early drafts and have not yet been checked by a specialist.
+          Each one says so, and lists its sources.</p>
+      </div>
+      <ul>
+        <li><b>Plain language</b>No need to know the gene names. Questions that assume a plant or animal
+          cell &mdash; mitosis, nucleosomes, mRNA splicing &mdash; are answered by showing what
+          <i>E. coli</i> does instead, which is usually the more interesting answer.</li>
+        <li><b>Shown, not just told</b>Answers highlight the molecules involved, and processes like cell
+          division can be walked through one step at a time.</li>
+        <li><b>Nothing invented</b>Every answer is drawn from a written, cited explanation or from the
+          model's own records. Copy numbers, masses and structures are the measured ones.</li>
+        <li><b>No account, no cost</b>It runs in your browser, like everything else here.</li>
+      </ul>
+    </div>
+  </section>
 
   <section id="use">
     <h2>Using the viewer</h2>
