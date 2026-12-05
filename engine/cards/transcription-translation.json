@@ -178,7 +178,8 @@
         "cola de poli-A",
         "exportación nuclear",
         "espliceosoma"
-      ]
+      ],
+      "across_prokaryotes": "La traducción es casi universal — el ribosoma es la máquina más conservada de la biología — pero la transcripción se separa con nitidez. Las bacterias usan la polimerasa alfa2-beta-beta'-omega con factores sigma. **Las arqueas usan una ARN polimerasa de una docena de subunidades, muy emparentada con la ARN Pol II eucariota, y usan TBP y TFB en lugar de sigma**: un promotor arqueano tiene caja TATA. Los ribosomas arqueanos tienen tamaño bacteriano pero sus factores de iniciación son de tipo eucariota, y por eso muchos antibióticos que golpean al ribosoma bacteriano no afectan a las arqueas. El acoplamiento transcripción-traducción se mantiene en la mayoría de bacterias y arqueas, con excepciones: en *B. subtilis* la transcripción va más rápida que la traducción, así que ahí no están estrechamente acopladas."
     },
     "pt": {
       "title": "Ler os genes: transcrição e tradução",
@@ -214,7 +215,9 @@
         "cauda poli-A",
         "exportação nuclear",
         "spliceossomo"
-      ]
+      ],
+      "across_prokaryotes": "A tradução é quase universal — o ribossomo é a máquina mais conservada da biologia — mas a transcrição separa-se nitidamente. As bactérias usam a polimerase alfa2-beta-beta'-ômega com fatores sigma. **As arqueias usam uma RNA polimerase de cerca de uma dúzia de subunidades, muito aparentada com a RNA Pol II eucariótica, e usam TBP e TFB em vez de sigma**: um promotor arqueano tem caixa TATA. Os ribossomos arqueanos têm tamanho bacteriano, mas seus fatores de iniciação são de tipo eucariótico, e por isso muitos antibióticos que atingem o ribossomo bacteriano não afetam as arqueias. O acoplamento transcrição-tradução vale na maioria das bactérias e arqueias, com exceções: em *B. subtilis* a transcrição corre mais rápido que a tradução, então ali não estão fortemente acopladas."
     }
-  }
+  },
+  "across_prokaryotes": "Translation is close to universal — the ribosome is the most conserved machine in biology — but transcription splits sharply. Bacteria use the alpha2-beta-beta'-omega polymerase with sigma factors. **Archaea use an RNA polymerase with around a dozen subunits, closely related to eukaryotic RNA Pol II, and they use TBP and TFB rather than sigma**: an archaeal promoter has a TATA box. Archaeal ribosomes are bacterial in size but their initiation factors are eukaryote-like, which is why many antibiotics that hit bacterial ribosomes leave archaea alone. Coupled transcription-translation holds in most bacteria and archaea, with exceptions: *B. subtilis* runs transcription faster than translation, so the two are not tightly coupled there."
 }

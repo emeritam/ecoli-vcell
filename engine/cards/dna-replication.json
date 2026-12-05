@@ -168,7 +168,8 @@
         "telomerasa",
         "envoltura nuclear",
         "licenciamiento por MCM"
-      ]
+      ],
+      "across_prokaryotes": "La química es universal pero las piezas no. Las bacterias usan la ADN polimerasa III con una pinza deslizante beta; **las arqueas usan polimerasas de las familias B y D con PCNA**, la misma pinza que usan los eucariotas, y la cargan con un cargador tipo RFC. El reconocimiento del origen en arqueas usa proteínas Orc1/Cdc6 en lugar de DnaA, y muchas arqueas disparan desde varios orígenes en un solo cromosoma circular, algo que ninguna bacteria hace. La primasa también difiere: las bacterias usan DnaG, las arqueas una primasa de tipo eucariota. Si estudias la replicación para entender a los eucariotas, la versión arqueana es el mejor puente."
     },
     "pt": {
       "title": "Copiar o cromossomo",
@@ -199,7 +200,9 @@
         "telomerase",
         "envoltório nuclear",
         "licenciamento por MCM"
-      ]
+      ],
+      "across_prokaryotes": "A química é universal, mas as peças não. As bactérias usam a DNA polimerase III com uma pinça deslizante beta; **as arqueias usam polimerases das famílias B e D com PCNA**, a mesma pinça dos eucariotos, e a carregam com um carregador tipo RFC. O reconhecimento da origem nas arqueias usa proteínas Orc1/Cdc6 em vez de DnaA, e muitas arqueias disparam a partir de várias origens num único cromossomo circular, algo que nenhuma bactéria faz. A primase também difere: as bactérias usam DnaG, as arqueias uma primase de tipo eucariótico. Se você estuda replicação para entender os eucariotos, a versão arqueana é a melhor ponte."
     }
-  }
+  },
+  "across_prokaryotes": "The chemistry is universal but the parts are not. Bacteria use DNA polymerase III with a beta sliding clamp; **archaea use B-family and D-family polymerases with PCNA**, the same clamp eukaryotes use, and they load it with an RFC-like loader. Archaeal origin recognition uses Orc1/Cdc6 proteins rather than DnaA, and many archaea fire from several origins on one circular chromosome — something no bacterium does. Primase differs too: bacteria use DnaG, archaea use a eukaryote-like primase. If you are learning replication to understand eukaryotes, the archaeal version is the better bridge."
 }

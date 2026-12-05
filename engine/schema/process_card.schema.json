@@ -4,7 +4,17 @@
   "title": "Process card",
   "description": "One curated, reviewable explanation of a cellular process, bound to the ingredients that carry it out and to a scene state in the viewer. The answering model selects a card and explains it; it does not invent cell biology.",
   "type": "object",
-  "required": ["id", "title", "aliases", "summary", "key_points", "ingredients", "scene", "sources", "review"],
+  "required": [
+    "id",
+    "title",
+    "aliases",
+    "summary",
+    "key_points",
+    "ingredients",
+    "scene",
+    "sources",
+    "review"
+  ],
   "additionalProperties": false,
   "properties": {
     "id": {
@@ -12,14 +22,26 @@
       "pattern": "^[a-z0-9-]+$",
       "description": "Stable slug. Referenced by other cards and by the retrieval index."
     },
-    "title": { "type": "string", "minLength": 3 },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
     "aliases": {
       "type": "array",
       "description": "Ways a learner might ask for this, including wrong-organism phrasings that should land here (e.g. 'mitosis' lands on binary fission).",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "minItems": 1
     },
-    "level": { "enum": ["intro", "intermediate", "advanced"], "default": "intro" },
+    "level": {
+      "enum": [
+        "intro",
+        "intermediate",
+        "advanced"
+      ],
+      "default": "intro"
+    },
     "summary": {
       "type": "string",
       "description": "Two to four sentences. This is what gets spoken back for a casual question.",
@@ -31,38 +53,72 @@
     },
     "key_points": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "minItems": 2
     },
     "ingredients": {
       "type": "array",
       "description": "Ingredient ids from output/ingredients.json. Validated at build time — a card naming an id that does not exist fails the build, because a card that highlights nothing is worse than no card.",
-      "items": { "type": "string" }
+      "items": {
+        "type": "string"
+      }
     },
     "scene": {
       "type": "object",
       "description": "Deterministic viewer state for this card. The model picks the card; the card drives the scene. That is what keeps the visuals correct however the question was phrased.",
-      "required": ["highlight"],
+      "required": [
+        "highlight"
+      ],
       "additionalProperties": false,
       "properties": {
-        "focus": { "enum": ["whole", "midcell", "nucleoid", "pole", "membrane", "cytoplasm"] },
-        "highlight": { "type": "array", "items": { "type": "string" } },
+        "focus": {
+          "enum": [
+            "whole",
+            "midcell",
+            "nucleoid",
+            "pole",
+            "membrane",
+            "cytoplasm"
+          ]
+        },
+        "highlight": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "layers": {
           "type": "object",
           "description": "Viewer layer toggles, e.g. {\"dna\": true, \"membranes\": false}.",
-          "additionalProperties": { "type": "boolean" }
+          "additionalProperties": {
+            "type": "boolean"
+          }
         },
         "steps": {
           "type": "array",
           "description": "Optional ordered walkthrough. Each step is a caption plus the ingredients lit for it.",
           "items": {
             "type": "object",
-            "required": ["caption", "highlight"],
+            "required": [
+              "caption",
+              "highlight"
+            ],
             "additionalProperties": false,
             "properties": {
-              "caption": { "type": "string" },
-              "highlight": { "type": "array", "items": { "type": "string" } },
-              "focus": { "type": "string" }
+              "caption": {
+                "type": "string"
+              },
+              "highlight": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "focus": {
+                "type": "string"
+              }
             }
           }
         }
@@ -73,36 +129,79 @@
       "description": "For questions that import eukaryotic assumptions. Answering 'E. coli has no nucleosomes, here is what it uses instead' is better teaching than refusing the question.",
       "additionalProperties": false,
       "properties": {
-        "not_in_ecoli": { "type": "array", "items": { "type": "string" } },
-        "explanation": { "type": "string" }
+        "not_in_ecoli": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "explanation": {
+          "type": "string"
+        }
       }
     },
-    "related": { "type": "array", "items": { "type": "string" } },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "sources": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["label"],
+        "required": [
+          "label"
+        ],
         "additionalProperties": false,
         "properties": {
-          "label": { "type": "string" },
-          "url": { "type": "string" },
-          "doi": { "type": "string" }
+          "label": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "doi": {
+            "type": "string"
+          }
         }
       }
     },
     "review": {
       "type": "object",
       "description": "Explicit review state. A card that has not been checked by a person is served with a visible caveat.",
-      "required": ["status"],
+      "required": [
+        "status"
+      ],
       "additionalProperties": false,
       "properties": {
-        "status": { "enum": ["draft", "reviewed"] },
-        "by": { "type": ["string", "null"] },
-        "date": { "type": ["string", "null"] },
-        "notes": { "type": "string" }
+        "status": {
+          "enum": [
+            "draft",
+            "reviewed"
+          ]
+        },
+        "by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
       }
+    },
+    "across_prokaryotes": {
+      "type": "string",
+      "description": "How this process varies across bacteria and archaea beyond E. coli: Gram-positives, archaea, wall-less and compartmentalised species. This is the field that lets an E. coli model teach prokaryotic cell biology honestly, instead of pretending one gammaproteobacterium is a generic cell."
     }
   }
 }

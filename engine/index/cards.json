@@ -169,7 +169,8 @@
           "centrosoma",
           "cinetocoro",
           "desensamblaje de la envoltura nuclear"
-        ]
+        ],
+        "across_prokaryotes": "FtsZ y el anillo Z son casi universales: casi toda bacteria y la mayoría de las arqueas se dividen así, lo que convierte a FtsZ en una de las proteínas más conservadas del mundo procariota. Lo que cambia es todo lo que la rodea. Las bacterias Gram positivas como *B. subtilis* construyen un septo grueso de peptidoglicano y después lo parten, y usan otro sistema de posicionamiento: en *B. subtilis* las proteínas Min se quedan en los polos en vez de oscilar. Algunas arqueas no usan FtsZ en absoluto: el grupo Sulfolobus se divide con CdvABC, maquinaria homóloga al sistema eucariota ESCRT-III. Unas pocas bacterias, entre ellas Chlamydia, han perdido FtsZ por completo. Y *Mycoplasma*, sin pared, no tiene septo que construir."
       },
       "pt": {
         "title": "Como a E. coli se divide",
@@ -199,7 +200,250 @@
           "centrossomo",
           "cinetocoro",
           "desmontagem do envoltório nuclear"
-        ]
+        ],
+        "across_prokaryotes": "FtsZ e o anel Z são quase universais: quase toda bactéria e a maioria das arqueias dividem-se assim, o que faz da FtsZ uma das proteínas mais conservadas do mundo procariótico. O que muda é tudo ao seu redor. Bactérias Gram-positivas como *B. subtilis* constroem um septo espesso de peptidoglicano e depois o partem, e usam outro sistema de posicionamento: em *B. subtilis* as proteínas Min ficam nos polos em vez de oscilar. Algumas arqueias não usam FtsZ de modo algum: o grupo Sulfolobus divide-se com CdvABC, maquinaria homóloga ao sistema eucariótico ESCRT-III. Umas poucas bactérias, entre elas Chlamydia, perderam a FtsZ por completo. E *Mycoplasma*, sem parede, não tem septo a construir."
+      }
+    },
+    "across_prokaryotes": "FtsZ and the Z ring are near-universal: almost every bacterium and most archaea divide this way, which makes FtsZ one of the most conserved proteins in the prokaryotic world. What differs is everything around it. Gram-positive bacteria like *B. subtilis* build a thick peptidoglycan septum and then split it, and they use a different placement system — *B. subtilis* has Min proteins that sit at the poles rather than oscillating. Some archaea do not use FtsZ at all: the Sulfolobus group divides with CdvABC, machinery homologous to the eukaryotic ESCRT-III system that pinches off vesicles. A few bacteria, Chlamydia among them, have lost FtsZ entirely. And cell-wall-less *Mycoplasma* has no septum to build."
+  },
+  "cell-envelope": {
+    "id": "cell-envelope",
+    "title": "The cell envelope: membranes and wall",
+    "aliases": [
+      "cell wall",
+      "cell envelope",
+      "outer membrane",
+      "inner membrane",
+      "periplasm",
+      "peptidoglycan",
+      "murein",
+      "LPS",
+      "lipopolysaccharide",
+      "Gram stain",
+      "Gram positive",
+      "Gram negative",
+      "what surrounds the cell",
+      "membrane structure",
+      "porins",
+      "why are bacteria hard to kill",
+      "antibiotic resistance",
+      "penicillin",
+      "beta-lactam"
+    ],
+    "level": "intro",
+    "summary": "E. coli is wrapped in three layers, and together they are the single most visually dominant thing in this model. From the inside out: an inner membrane where all the energy and transport machinery sits; a thin layer of peptidoglycan in a watery compartment called the periplasm; and an outer membrane studded with porins and coated on its outside face with lipopolysaccharide. That outer membrane is a second barrier most bacteria do not have, and it is the main reason Gram-negative infections are harder to treat.",
+    "detail": "**Inner membrane.** A normal phospholipid bilayer, and the busiest surface in the cell. Respiration, ATP synthesis, most transport and protein export all happen here. There is no separate energy organelle: the inner membrane *is* the mitochondrion's job, done by the cell surface.\n\n**Periplasm and wall.** Between the membranes sits an aqueous compartment holding folding chaperones, degradative enzymes and binding proteins. Running through it is the peptidoglycan sacculus — one enormous covalently linked molecule of sugar chains cross-linked by short peptides, wrapping the whole cell. In E. coli it is only a couple of layers thick. It is what holds the rod shape and stops the cell bursting under its own turgor, which is several atmospheres.\n\n**Outer membrane.** Asymmetric, and unusual: phospholipid on the inner face, lipopolysaccharide on the outer. LPS packs tightly and makes the surface very hard for hydrophobic molecules to cross, which is why many antibiotics that work on Gram-positives simply never get in. Crossing it at all requires porins — OmpC, OmpF, OmpA — which are water-filled channels with a size limit of roughly 600 Da. Lpp, the most abundant protein in the cell at several hundred thousand copies, covalently staples the outer membrane to the peptidoglycan.\n\n**Why it matters practically.** Beta-lactams such as penicillin block the transpeptidases that cross-link peptidoglycan, so the wall cannot be repaired as it grows, and the cell lyses. Efflux pumps like AcrB, spanning both membranes, push antibiotics back out. Those two facts together explain most of what a clinician means by Gram-negative resistance.",
+    "key_points": [
+      "Three layers: inner membrane, periplasm with a thin peptidoglycan wall, outer membrane",
+      "The inner membrane does the work a mitochondrion does in your cells",
+      "The wall is one giant covalently linked molecule, holding shape against several atmospheres of turgor",
+      "The outer membrane carries LPS on its outer face and is a serious permeability barrier",
+      "Porins are the way in, with a size cutoff around 600 Da",
+      "Beta-lactams attack wall cross-linking; efflux pumps push drugs back out"
+    ],
+    "ingredients": [
+      "lpp",
+      "ompA",
+      "ompC",
+      "ompF",
+      "ompX",
+      "bam",
+      "lptB2FGC",
+      "mla",
+      "tolQRA",
+      "pal",
+      "acrAB",
+      "murA",
+      "murE",
+      "murF",
+      "mraY",
+      "murG",
+      "mrcA",
+      "mrcB",
+      "ftsI",
+      "mrdA",
+      "lpxC",
+      "waaA",
+      "slt",
+      "mltA"
+    ],
+    "scene": {
+      "focus": "membrane",
+      "highlight": [
+        "lpp",
+        "ompA",
+        "ompC",
+        "ompF"
+      ],
+      "layers": {
+        "membranes": true
+      },
+      "steps": [
+        {
+          "caption": "From outside, the cell is an opaque crust: Lpp, OmpA and OmpX at hundreds of thousands of copies.",
+          "highlight": [
+            "lpp",
+            "ompA",
+            "ompX"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Porins are the way in, and they have a size limit of roughly 600 Da.",
+          "highlight": [
+            "ompC",
+            "ompF",
+            "lamB"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Lpp staples the outer membrane to the peptidoglycan; Tol-Pal holds the two together.",
+          "highlight": [
+            "lpp",
+            "pal",
+            "tolQRA"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Mur enzymes build the wall precursors; PBPs cross-link them. Beta-lactams stop this step.",
+          "highlight": [
+            "murA",
+            "murE",
+            "murF",
+            "mrcA",
+            "mrcB",
+            "ftsI"
+          ],
+          "focus": "cytoplasm"
+        },
+        {
+          "caption": "AcrAB spans both membranes and pumps antibiotics straight back out.",
+          "highlight": [
+            "acrAB"
+          ],
+          "focus": "membrane"
+        }
+      ]
+    },
+    "contrast": {
+      "not_in_ecoli": [
+        "cholesterol",
+        "glycocalyx of animal cells",
+        "cellulose cell wall",
+        "chitin"
+      ],
+      "explanation": "Your own cells have a single plasma membrane with cholesterol in it and no wall at all, which is why they need an isotonic environment and burst in pure water. Plant and fungal walls are built from cellulose and chitin, chemically unrelated to peptidoglycan — which is exactly why a drug can attack a bacterial wall and leave you untouched. Peptidoglycan has no counterpart in you, and that is the single best drug target in all of microbiology."
+    },
+    "across_prokaryotes": "This is the card where prokaryotes differ most, and the Gram stain is the reason. **Gram-positive bacteria — *B. subtilis*, *S. aureus*, *Streptococcus* — have no outer membrane and no periplasm in this sense.** Instead they carry a peptidoglycan wall many layers thick, threaded with teichoic acids. That is what retains the crystal violet in the stain. It also means drugs get to the membrane far more easily, which is why penicillin was so effective against Gram-positives first. **Archaea have no peptidoglycan at all.** Their membranes are built from ether-linked isoprenoid chains rather than ester-linked fatty acids, and in many thermophiles the two leaflets are fused into a single monolayer that will not come apart at 90°C. Their walls are S-layers of protein, or pseudomurein, or nothing. **Mycoplasma has dispensed with the wall entirely**, which makes it naturally immune to beta-lactams. **Mycobacteria** add a waxy mycolic acid layer outside the wall that is its own permeability nightmare. So the three-layer picture in this model is specifically Gram-negative — accurate, common, medically important, and not universal.",
+    "related": [
+      "binary-fission",
+      "membrane-transport"
+    ],
+    "sources": [
+      {
+        "label": "Silhavy, Kahne & Walker 2010, The bacterial cell envelope, Cold Spring Harb Perspect Biol 2:a000414",
+        "doi": "10.1101/cshperspect.a000414"
+      },
+      {
+        "label": "Vollmer, Blanot & de Pedro 2008, Peptidoglycan structure and architecture, FEMS Microbiol Rev 32:149",
+        "doi": "10.1111/j.1574-6976.2007.00094.x"
+      },
+      {
+        "label": "Nikaido 2003, Molecular basis of bacterial outer membrane permeability revisited, Microbiol Mol Biol Rev 67:593",
+        "doi": "10.1128/MMBR.67.4.593-656.2003"
+      },
+      {
+        "label": "Lehninger Principles of Biochemistry, chapter 11 (Biological Membranes and Transport) and chapter 7 (Carbohydrates), for membrane architecture and peptidoglycan chemistry"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "by": null,
+      "date": null,
+      "notes": "Written by Claude from general knowledge. Check the peptidoglycan thickness, the porin size cutoff and the Lpp copy number against the cited reviews and against Lehninger ch. 11 before use."
+    },
+    "i18n": {
+      "es": {
+        "title": "La envoltura celular: membranas y pared",
+        "aliases": [
+          "pared celular",
+          "envoltura celular",
+          "membrana externa",
+          "membrana interna",
+          "periplasma",
+          "peptidoglicano",
+          "mureína",
+          "LPS",
+          "lipopolisacárido",
+          "tinción de Gram",
+          "Gram positiva",
+          "Gram negativa",
+          "qué rodea a la célula",
+          "porinas",
+          "por qué son difíciles de matar las bacterias",
+          "resistencia a antibióticos",
+          "penicilina",
+          "betalactámico"
+        ],
+        "summary": "E. coli está envuelta en tres capas, y juntas son lo más llamativo de todo este modelo. De dentro afuera: una membrana interna donde está toda la maquinaria de energía y transporte; una capa fina de peptidoglicano dentro de un compartimento acuoso llamado periplasma; y una membrana externa tachonada de porinas y cubierta por fuera de lipopolisacárido. Esa membrana externa es una segunda barrera que la mayoría de las bacterias no tiene, y es la razón principal de que las infecciones por Gram negativas sean más difíciles de tratar.",
+        "key_points": [
+          "Tres capas: membrana interna, periplasma con una pared fina de peptidoglicano, membrana externa",
+          "La membrana interna hace el trabajo que en tus células hace la mitocondria",
+          "La pared es una única molécula gigante unida covalentemente, que aguanta varias atmósferas de turgencia",
+          "La membrana externa lleva LPS en su cara externa y es una barrera de permeabilidad seria",
+          "Las porinas son la vía de entrada, con un límite de tamaño de unos 600 Da",
+          "Los betalactámicos atacan el entrecruzamiento de la pared; las bombas de eflujo expulsan los fármacos"
+        ],
+        "not_in_ecoli": [
+          "colesterol",
+          "glucocáliz de células animales",
+          "pared de celulosa",
+          "quitina"
+        ],
+        "contrast": "Tus propias células tienen una sola membrana plasmática con colesterol y ninguna pared, por eso necesitan un medio isotónico y revientan en agua pura. Las paredes de plantas y hongos son de celulosa y quitina, químicamente ajenas al peptidoglicano, y justo por eso un fármaco puede atacar la pared bacteriana y dejarte intacto. El peptidoglicano no tiene equivalente en ti, y ese es el mejor blanco farmacológico de toda la microbiología.",
+        "across_prokaryotes": "Esta es la ficha donde más difieren los procariotas, y la tinción de Gram es la razón. **Las bacterias Gram positivas — *B. subtilis*, *S. aureus*, *Streptococcus* — no tienen membrana externa ni periplasma en este sentido.** Llevan en cambio una pared de peptidoglicano de muchas capas, entretejida con ácidos teicoicos. Eso es lo que retiene el cristal violeta. También significa que los fármacos llegan mucho más fácil a la membrana, y por eso la penicilina fue tan eficaz primero contra las Gram positivas. **Las arqueas no tienen peptidoglicano en absoluto.** Sus membranas son de cadenas isoprenoides unidas por enlace éter en lugar de ácidos grasos unidos por éster, y en muchas termófilas las dos hemicapas están fusionadas en una monocapa que no se separa a 90 °C. Sus paredes son capas S de proteína, o seudomureína, o nada. **Mycoplasma ha prescindido por completo de la pared**, lo que la hace naturalmente inmune a los betalactámicos. **Las micobacterias** añaden por fuera una capa cerosa de ácidos micólicos que es su propia pesadilla de permeabilidad. Así que el esquema de tres capas de este modelo es específicamente Gram negativo: exacto, común, médicamente importante, y no universal."
+      },
+      "pt": {
+        "title": "O envelope celular: membranas e parede",
+        "aliases": [
+          "parede celular",
+          "envelope celular",
+          "membrana externa",
+          "membrana interna",
+          "periplasma",
+          "peptidoglicano",
+          "mureína",
+          "LPS",
+          "lipopolissacarídeo",
+          "coloração de Gram",
+          "Gram positiva",
+          "Gram negativa",
+          "o que envolve a célula",
+          "porinas",
+          "por que as bactérias são difíceis de matar",
+          "resistência a antibióticos",
+          "penicilina",
+          "betalactâmico"
+        ],
+        "summary": "A E. coli é envolvida por três camadas, e juntas são a coisa mais marcante de todo este modelo. De dentro para fora: uma membrana interna onde fica toda a maquinaria de energia e transporte; uma camada fina de peptidoglicano dentro de um compartimento aquoso chamado periplasma; e uma membrana externa cravejada de porinas e recoberta por fora de lipopolissacarídeo. Essa membrana externa é uma segunda barreira que a maioria das bactérias não tem, e é a principal razão pela qual infecções por Gram-negativas são mais difíceis de tratar.",
+        "key_points": [
+          "Três camadas: membrana interna, periplasma com uma parede fina de peptidoglicano, membrana externa",
+          "A membrana interna faz o trabalho que nas suas células é da mitocôndria",
+          "A parede é uma única molécula gigante ligada covalentemente, que aguenta várias atmosferas de turgor",
+          "A membrana externa carrega LPS na face externa e é uma barreira de permeabilidade séria",
+          "As porinas são a via de entrada, com limite de tamanho de cerca de 600 Da",
+          "Os betalactâmicos atacam a ligação cruzada da parede; as bombas de efluxo expulsam os fármacos"
+        ],
+        "not_in_ecoli": [
+          "colesterol",
+          "glicocálice de células animais",
+          "parede de celulose",
+          "quitina"
+        ],
+        "contrast": "Suas próprias células têm uma única membrana plasmática com colesterol e nenhuma parede, por isso precisam de um meio isotônico e estouram em água pura. As paredes de plantas e fungos são de celulose e quitina, quimicamente alheias ao peptidoglicano, e é justamente por isso que um fármaco pode atacar a parede bacteriana e deixar você intacto. O peptidoglicano não tem equivalente em você, e esse é o melhor alvo farmacológico de toda a microbiologia.",
+        "across_prokaryotes": "Esta é a ficha em que os procariotos mais diferem, e a coloração de Gram é a razão. **As bactérias Gram-positivas — *B. subtilis*, *S. aureus*, *Streptococcus* — não têm membrana externa nem periplasma nesse sentido.** Em vez disso carregam uma parede de peptidoglicano de muitas camadas, entremeada com ácidos teicoicos. É isso que retém o cristal violeta. Também significa que os fármacos chegam bem mais fácil à membrana, e por isso a penicilina foi tão eficaz primeiro contra as Gram-positivas. **As arqueias não têm peptidoglicano algum.** Suas membranas são feitas de cadeias isoprenoides ligadas por éter em vez de ácidos graxos ligados por éster, e em muitas termófilas as duas monocamadas estão fundidas numa única que não se separa a 90 °C. Suas paredes são camadas S de proteína, ou pseudomureína, ou nada. **O Mycoplasma dispensou a parede por completo**, o que o torna naturalmente imune aos betalactâmicos. **As micobactérias** acrescentam por fora uma camada cerosa de ácidos micólicos que é seu próprio pesadelo de permeabilidade. Portanto o esquema de três camadas deste modelo é especificamente Gram-negativo: exato, comum, medicamente importante, e não universal."
       }
     }
   },
@@ -373,7 +617,8 @@
           "telomerasa",
           "envoltura nuclear",
           "licenciamiento por MCM"
-        ]
+        ],
+        "across_prokaryotes": "La química es universal pero las piezas no. Las bacterias usan la ADN polimerasa III con una pinza deslizante beta; **las arqueas usan polimerasas de las familias B y D con PCNA**, la misma pinza que usan los eucariotas, y la cargan con un cargador tipo RFC. El reconocimiento del origen en arqueas usa proteínas Orc1/Cdc6 en lugar de DnaA, y muchas arqueas disparan desde varios orígenes en un solo cromosoma circular, algo que ninguna bacteria hace. La primasa también difiere: las bacterias usan DnaG, las arqueas una primasa de tipo eucariota. Si estudias la replicación para entender a los eucariotas, la versión arqueana es el mejor puente."
       },
       "pt": {
         "title": "Copiar o cromossomo",
@@ -404,7 +649,455 @@
           "telomerase",
           "envoltório nuclear",
           "licenciamento por MCM"
-        ]
+        ],
+        "across_prokaryotes": "A química é universal, mas as peças não. As bactérias usam a DNA polimerase III com uma pinça deslizante beta; **as arqueias usam polimerases das famílias B e D com PCNA**, a mesma pinça dos eucariotos, e a carregam com um carregador tipo RFC. O reconhecimento da origem nas arqueias usa proteínas Orc1/Cdc6 em vez de DnaA, e muitas arqueias disparam a partir de várias origens num único cromossomo circular, algo que nenhuma bactéria faz. A primase também difere: as bactérias usam DnaG, as arqueias uma primase de tipo eucariótico. Se você estuda replicação para entender os eucariotos, a versão arqueana é a melhor ponte."
+      }
+    },
+    "across_prokaryotes": "The chemistry is universal but the parts are not. Bacteria use DNA polymerase III with a beta sliding clamp; **archaea use B-family and D-family polymerases with PCNA**, the same clamp eukaryotes use, and they load it with an RFC-like loader. Archaeal origin recognition uses Orc1/Cdc6 proteins rather than DnaA, and many archaea fire from several origins on one circular chromosome — something no bacterium does. Primase differs too: bacteria use DnaG, archaea use a eukaryote-like primase. If you are learning replication to understand eukaryotes, the archaeal version is the better bridge."
+  },
+  "energy-and-atp": {
+    "id": "energy-and-atp",
+    "title": "Where the energy comes from",
+    "aliases": [
+      "energy",
+      "ATP",
+      "respiration",
+      "how does the cell make energy",
+      "ATP synthase",
+      "electron transport chain",
+      "proton motive force",
+      "oxidative phosphorylation",
+      "metabolism",
+      "do bacteria have mitochondria",
+      "fermentation",
+      "anaerobic",
+      "chemiosmosis"
+    ],
+    "level": "intro",
+    "summary": "E. coli has no mitochondria. It does not need them: its inner membrane is the respiratory membrane. Dehydrogenases strip electrons from food and feed them into a pool of quinone in the lipid bilayer; oxidases pass them to the final acceptor and pump protons outward as they go. The resulting gradient across the inner membrane is the cell's rechargeable battery, and ATP synthase spends it to make ATP — the same machine, turning the same way, as the one in your own mitochondria.",
+    "detail": "**The gradient is the battery.** Pumping protons out makes the outside acidic and positive relative to the inside. That combined chemical and electrical difference is the proton-motive force. It does more than make ATP: it drives transport, and it spins the flagellar motor directly.\n\n**A modular chain.** Where your mitochondria have one fixed respiratory chain, E. coli has a toolkit and rebuilds it to suit conditions. Complex I or the simpler NDH-2 can feed electrons in. With plenty of oxygen it uses cytochrome bo3, which pumps efficiently; when oxygen is scarce it switches to cytochrome bd, which binds oxygen far more tightly but pumps less. With no oxygen at all it will respire nitrate, fumarate, DMSO or TMAO instead. Few organisms are as flexible about what they breathe.\n\n**ATP synthase.** A rotary motor. Protons flowing back in through the membrane-embedded c-ring make it spin, the central stalk turns inside the catalytic head, and each 120° step squeezes ADP and phosphate together into ATP. It is reversible: given plenty of ATP and no gradient it will run backwards and pump protons out instead, which is exactly what a fermenting cell does to keep its membrane energised.\n\n**Fermentation.** With no electron acceptor at all, E. coli ferments — glycolysis only, far less ATP per glucose, with acetate, lactate, succinate, ethanol, formate and hydrogen as waste. That mixture is diagnostic enough that clinical microbiology labs identify enteric bacteria by it.",
+    "key_points": [
+      "No mitochondria: the inner membrane is the respiratory membrane",
+      "Electrons flow through a quinone pool; protons are pumped out; the gradient is the battery",
+      "The proton-motive force also drives transport and spins the flagellum directly",
+      "The chain is modular — E. coli rebuilds it for high oxygen, low oxygen, or none at all",
+      "ATP synthase is a rotary motor, and it runs backwards when the cell needs it to",
+      "With no acceptor it ferments, yielding far less ATP and a diagnostic mix of acids"
+    ],
+    "ingredients": [
+      "atp_synthase",
+      "complex_I",
+      "cyo",
+      "cydA",
+      "sdh",
+      "frdA",
+      "glpD",
+      "ndh",
+      "ubiA",
+      "gapA",
+      "eno",
+      "pykF"
+    ],
+    "scene": {
+      "focus": "membrane",
+      "highlight": [
+        "atp_synthase",
+        "complex_I",
+        "cyo"
+      ],
+      "layers": {
+        "membranes": true
+      },
+      "steps": [
+        {
+          "caption": "Dehydrogenases feed electrons from food into the quinone pool in the membrane.",
+          "highlight": [
+            "complex_I",
+            "ndh",
+            "sdh",
+            "glpD"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Oxidases pass them to oxygen and pump protons outward. The gradient is the battery.",
+          "highlight": [
+            "cyo",
+            "cydA"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "With no oxygen, the cell respires fumarate or nitrate instead.",
+          "highlight": [
+            "frdA"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "ATP synthase lets protons back in and spins, making ATP at each step.",
+          "highlight": [
+            "atp_synthase"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "With no acceptor at all, only glycolysis runs, for far less ATP.",
+          "highlight": [
+            "gapA",
+            "eno",
+            "pykF"
+          ],
+          "focus": "cytoplasm"
+        }
+      ]
+    },
+    "contrast": {
+      "not_in_ecoli": [
+        "mitochondria",
+        "cristae",
+        "chloroplast",
+        "mitochondrial matrix",
+        "inner mitochondrial membrane"
+      ],
+      "explanation": "Your cells put respiration inside an organelle. E. coli does the identical chemistry on its own surface. This is not a coincidence or an analogy: mitochondria are descended from a bacterium that took up residence inside an ancestral host cell, and they kept the bacterial way of doing things. When you compare E. coli's inner membrane with a mitochondrial inner membrane you are looking at the same apparatus separated by a billion years — which is why the ATP synthase in both is recognisably the same rotary motor."
+    },
+    "across_prokaryotes": "Chemiosmosis is universal; what varies is the input, the output, and the ion. **Some archaea pump sodium instead of protons** and run a sodium-motive force, ATP synthase included. **Methanogens** end their chain by making methane, and generate most of the methane on Earth. **Cyanobacteria** do oxygenic photosynthesis on internal thylakoid membranes — the one real counterexample to the claim that bacteria have no internal membranes — and chloroplasts descend from them, just as mitochondria descend from an alphaproteobacterium. Purple and green sulfur bacteria photosynthesise without producing oxygen. Chemolithotrophs take electrons from ammonia, sulfide, iron or hydrogen rather than from food. Archaeal ATP synthases are A-type, structurally closer to the eukaryotic V-type pump than to the bacterial F-type one here. The rotary motor is common ancestry; nearly everything feeding it is negotiable.",
+    "related": [
+      "cell-envelope",
+      "membrane-transport"
+    ],
+    "sources": [
+      {
+        "label": "Unden & Bongaerts 1997, Alternative respiratory pathways of Escherichia coli, Biochim Biophys Acta 1320:217",
+        "doi": "10.1016/S0005-2728(97)00034-0"
+      },
+      {
+        "label": "Boyer 1997, The ATP synthase — a splendid molecular machine, Annu Rev Biochem 66:717",
+        "doi": "10.1146/annurev.biochem.66.1.717"
+      },
+      {
+        "label": "Mitchell 1961, Coupling of phosphorylation to electron and hydrogen transfer by a chemi-osmotic type of mechanism, Nature 191:144",
+        "doi": "10.1038/191144a0"
+      },
+      {
+        "label": "Lehninger Principles of Biochemistry, chapters 13 (Bioenergetics), 19 (Oxidative Phosphorylation) and 14 (Glycolysis and Fermentation)"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "by": null,
+      "date": null,
+      "notes": "Written by Claude from general knowledge. Check the bo3 vs bd oxygen-affinity and pumping-stoichiometry claims, and the fermentation product list, against Unden & Bongaerts and Lehninger ch. 19."
+    },
+    "i18n": {
+      "es": {
+        "title": "De dónde sale la energía",
+        "aliases": [
+          "energía",
+          "ATP",
+          "respiración",
+          "cómo produce energía la célula",
+          "ATP sintasa",
+          "cadena de transporte de electrones",
+          "fuerza protón motriz",
+          "fosforilación oxidativa",
+          "metabolismo",
+          "tienen mitocondrias las bacterias",
+          "fermentación",
+          "anaerobio",
+          "quimiosmosis"
+        ],
+        "summary": "E. coli no tiene mitocondrias. No las necesita: su membrana interna es la membrana respiratoria. Las deshidrogenasas arrancan electrones del alimento y los meten en una reserva de quinona dentro de la bicapa; las oxidasas los pasan al aceptor final y bombean protones hacia afuera por el camino. El gradiente resultante es la batería recargable de la célula, y la ATP sintasa lo gasta para fabricar ATP: la misma máquina, girando igual, que la de tus propias mitocondrias.",
+        "key_points": [
+          "Sin mitocondrias: la membrana interna es la membrana respiratoria",
+          "Los electrones pasan por una reserva de quinona; se bombean protones; el gradiente es la batería",
+          "La fuerza protón motriz también impulsa el transporte y hace girar el flagelo directamente",
+          "La cadena es modular: E. coli la rearma para mucho oxígeno, poco, o ninguno",
+          "La ATP sintasa es un motor rotatorio, y gira al revés cuando a la célula le conviene",
+          "Sin aceptor fermenta, con mucho menos ATP y una mezcla de ácidos característica"
+        ],
+        "not_in_ecoli": [
+          "mitocondrias",
+          "crestas",
+          "cloroplasto",
+          "matriz mitocondrial",
+          "membrana mitocondrial interna"
+        ],
+        "contrast": "Tus células meten la respiración dentro de un orgánulo. E. coli hace la química idéntica sobre su propia superficie. Esto no es casualidad ni analogía: las mitocondrias descienden de una bacteria que se instaló dentro de una célula ancestral, y conservaron la manera bacteriana de hacer las cosas. Cuando comparas la membrana interna de E. coli con una membrana mitocondrial interna estás mirando el mismo aparato separado por mil millones de años, y por eso la ATP sintasa de ambas es reconociblemente el mismo motor rotatorio.",
+        "across_prokaryotes": "La quimiosmosis es universal; lo que varía es la entrada, la salida y el ion. **Algunas arqueas bombean sodio en lugar de protones** y manejan una fuerza sodio motriz, ATP sintasa incluida. **Los metanógenos** terminan su cadena produciendo metano, y generan la mayor parte del metano de la Tierra. **Las cianobacterias** hacen fotosíntesis oxigénica sobre membranas tilacoidales internas —el único contraejemplo real a la idea de que las bacterias no tienen membranas internas— y los cloroplastos descienden de ellas, igual que las mitocondrias de una alfaproteobacteria. Las bacterias púrpuras y verdes del azufre fotosintetizan sin producir oxígeno. Los quimiolitótrofos toman electrones del amoníaco, el sulfuro, el hierro o el hidrógeno en vez del alimento. Las ATP sintasas arqueanas son de tipo A, estructuralmente más cercanas a la bomba V eucariota que a la F bacteriana de aquí. El motor rotatorio es ascendencia común; casi todo lo que lo alimenta es negociable."
+      },
+      "pt": {
+        "title": "De onde vem a energia",
+        "aliases": [
+          "energia",
+          "ATP",
+          "respiração",
+          "como a célula produz energia",
+          "ATP sintase",
+          "cadeia transportadora de elétrons",
+          "força próton-motriz",
+          "fosforilação oxidativa",
+          "metabolismo",
+          "bactérias têm mitocôndrias",
+          "fermentação",
+          "anaeróbio",
+          "quimiosmose"
+        ],
+        "summary": "A E. coli não tem mitocôndrias. Não precisa: sua membrana interna é a membrana respiratória. As desidrogenases arrancam elétrons do alimento e os colocam num reservatório de quinona dentro da bicamada; as oxidases os passam ao aceptor final e bombeiam prótons para fora pelo caminho. O gradiente resultante é a bateria recarregável da célula, e a ATP sintase o gasta para fabricar ATP: a mesma máquina, girando igual, que a das suas próprias mitocôndrias.",
+        "key_points": [
+          "Sem mitocôndrias: a membrana interna é a membrana respiratória",
+          "Os elétrons passam por um reservatório de quinona; prótons são bombeados; o gradiente é a bateria",
+          "A força próton-motriz também move o transporte e gira o flagelo diretamente",
+          "A cadeia é modular: a E. coli a remonta para muito oxigênio, pouco, ou nenhum",
+          "A ATP sintase é um motor rotatório, e gira ao contrário quando convém à célula",
+          "Sem aceptor ela fermenta, com muito menos ATP e uma mistura de ácidos característica"
+        ],
+        "not_in_ecoli": [
+          "mitocôndrias",
+          "cristas",
+          "cloroplasto",
+          "matriz mitocondrial",
+          "membrana mitocondrial interna"
+        ],
+        "contrast": "Suas células colocam a respiração dentro de uma organela. A E. coli faz a química idêntica sobre a própria superfície. Isso não é coincidência nem analogia: as mitocôndrias descendem de uma bactéria que se instalou dentro de uma célula ancestral, e mantiveram o jeito bacteriano de fazer as coisas. Quando você compara a membrana interna da E. coli com uma membrana mitocondrial interna está olhando o mesmo aparato separado por um bilhão de anos, e por isso a ATP sintase de ambas é reconhecidamente o mesmo motor rotatório.",
+        "across_prokaryotes": "A quimiosmose é universal; o que varia é a entrada, a saída e o íon. **Algumas arqueias bombeiam sódio em vez de prótons** e operam uma força sódio-motriz, ATP sintase incluída. **Os metanogênicos** terminam sua cadeia produzindo metano, e geram a maior parte do metano da Terra. **As cianobactérias** fazem fotossíntese oxigênica sobre membranas tilacoides internas — o único contraexemplo real à ideia de que bactérias não têm membranas internas — e os cloroplastos descendem delas, assim como as mitocôndrias de uma alfaproteobactéria. Bactérias púrpuras e verdes do enxofre fotossintetizam sem produzir oxigênio. Os quimiolitotróficos tomam elétrons da amônia, do sulfeto, do ferro ou do hidrogênio em vez do alimento. As ATP sintases arqueanas são do tipo A, estruturalmente mais próximas da bomba V eucariótica do que da F bacteriana daqui. O motor rotatório é ancestralidade comum; quase tudo o que o alimenta é negociável."
+      }
+    }
+  },
+  "membrane-transport": {
+    "id": "membrane-transport",
+    "title": "Getting things in and out",
+    "aliases": [
+      "transport",
+      "membrane transport",
+      "how do nutrients get in",
+      "active transport",
+      "diffusion",
+      "pumps",
+      "channels",
+      "ABC transporter",
+      "how does food enter the cell",
+      "secretion",
+      "protein export",
+      "efflux",
+      "how do bacteria eat",
+      "osmosis"
+    ],
+    "level": "intro",
+    "summary": "Nothing useful crosses a lipid bilayer on its own, so E. coli has roughly a thousand different transport proteins — close to a quarter of its inner membrane proteome — devoted to moving things across. Small molecules drift through outer membrane porins into the periplasm, and then every step inward is deliberate: pumped, carried or channelled, and almost always paid for.",
+    "detail": "**Two currencies.** Transport is paid for either with ATP directly, as ABC transporters like MetNI and BtuCD do, or with the proton-motive force — the electrochemical gradient the respiratory chain builds across the inner membrane. LacY is the textbook case of the second: it carries one lactose in along with one proton, letting the gradient do the work. A third trick, the PTS system, phosphorylates sugars as they enter, so the sugar that arrives inside is chemically different from the one outside and cannot leak back.\n\n**Scarce things need help.** Vitamin B12 and iron are too valuable and too rare to wait for. TonB-dependent receptors like BtuB bind them with high affinity at the outer membrane and are actively energised through TonB and ExbBD, which reach across the periplasm to borrow the inner membrane's gradient — energy transduced between two membranes.\n\n**Proteins go out too.** SecYEG is a channel in the inner membrane through which unfolded proteins are pushed by the SecA motor. The Tat system does the opposite job: it exports proteins that are *already* folded, including ones carrying metal cofactors, which is a considerable engineering feat for a membrane pore.\n\n**And things go out that the cell did not invite in.** AcrAB-TolC spans the whole envelope and pumps out detergents, bile salts and a wide range of antibiotics.\n\n**Emergency valves.** If the cell is suddenly diluted into fresh water, water rushes in and turgor would burst it. MscL and MscS are mechanosensitive channels that physically open under membrane tension and dump solutes within milliseconds. They are the cell's pressure-relief valves.",
+    "key_points": [
+      "Around a quarter of the inner membrane proteome is transport machinery",
+      "Paid for with ATP (ABC transporters) or with the proton gradient (LacY and relatives)",
+      "The PTS phosphorylates sugars as they enter so they cannot leak back out",
+      "TonB and ExbBD transduce energy across the periplasm to power outer membrane uptake",
+      "SecYEG exports unfolded proteins; Tat exports already-folded ones",
+      "MscL and MscS are pressure-relief valves that open on membrane tension"
+    ],
+    "ingredients": [
+      "secYEG",
+      "secA",
+      "tatA",
+      "tatB",
+      "tatC",
+      "acrAB",
+      "btuCD",
+      "metNI",
+      "exbBD",
+      "tonB",
+      "lamB",
+      "malE",
+      "malF",
+      "malG",
+      "ptsI",
+      "ptsH",
+      "lacY",
+      "glpF",
+      "aqpZ",
+      "kdpA",
+      "mscL",
+      "mscS"
+    ],
+    "scene": {
+      "focus": "membrane",
+      "highlight": [
+        "lacY",
+        "metNI",
+        "secYEG",
+        "acrAB"
+      ],
+      "layers": {
+        "membranes": true
+      },
+      "steps": [
+        {
+          "caption": "Porins let small molecules drift into the periplasm. Everything after that is deliberate.",
+          "highlight": [
+            "lamB",
+            "malE"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "ABC transporters spend ATP directly to pull solutes across the inner membrane.",
+          "highlight": [
+            "metNI",
+            "btuCD"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "LacY instead rides the proton gradient, bringing a proton in with each lactose.",
+          "highlight": [
+            "lacY",
+            "ptsI",
+            "ptsH"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "TonB and ExbBD reach across the periplasm to energise outer membrane uptake.",
+          "highlight": [
+            "tonB",
+            "exbBD"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "SecYEG exports unfolded proteins; Tat exports folded ones.",
+          "highlight": [
+            "secYEG",
+            "secA",
+            "tatA",
+            "tatB",
+            "tatC"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Mechanosensitive channels dump solutes in milliseconds if the cell is suddenly diluted.",
+          "highlight": [
+            "mscL",
+            "mscS"
+          ],
+          "focus": "membrane"
+        }
+      ]
+    },
+    "contrast": {
+      "not_in_ecoli": [
+        "endocytosis",
+        "phagocytosis",
+        "pinocytosis",
+        "vesicle trafficking",
+        "clathrin",
+        "lysosome"
+      ],
+      "explanation": "Your cells can swallow things whole: a patch of membrane buds inward, pinches off and carries cargo into the cytoplasm in a vesicle. Bacteria essentially never do this. With a rigid wall outside the membrane there is nothing to invaginate, so everything must come across as individual molecules through a dedicated protein. That is why bacteria take up DNA, iron and vitamins through specific high-affinity receptors rather than by engulfing them — and why a bacterium cannot eat another cell."
+    },
+    "across_prokaryotes": "The transport logic is universal: ATP or ion gradient, channel or carrier or pump. What changes is the geography. **Gram-positives have no outer membrane**, so no porins and no TonB system to power across a periplasm; substrate-binding proteins are tethered to the membrane as lipoproteins instead of floating free. **Archaea use the same ABC transporter architecture** — it is one of the oldest protein families there is — but many pump sodium rather than protons, and extreme halophiles run molar intracellular potassium through dedicated pumps just to stay osmotically balanced in saturated brine. The Sec system is universal across all three domains; Tat is found in bacteria, archaea and plant chloroplasts. Mechanosensitive channels are universal too, for the obvious reason that every cell can be rained on.",
+    "related": [
+      "cell-envelope",
+      "energy-and-atp"
+    ],
+    "sources": [
+      {
+        "label": "Nikaido 2003, Molecular basis of bacterial outer membrane permeability revisited, Microbiol Mol Biol Rev 67:593",
+        "doi": "10.1128/MMBR.67.4.593-656.2003"
+      },
+      {
+        "label": "Davidson et al. 2008, Structure, function, and evolution of bacterial ATP-binding cassette systems, Microbiol Mol Biol Rev 72:317",
+        "doi": "10.1128/MMBR.00031-07"
+      },
+      {
+        "label": "Booth & Blount 2012, The MscS and MscL families of mechanosensitive channels act as microbial emergency release valves, J Bacteriol 194:4802",
+        "doi": "10.1128/JB.00576-12"
+      },
+      {
+        "label": "Lehninger Principles of Biochemistry, chapter 11 (Biological Membranes and Transport)"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "by": null,
+      "date": null,
+      "notes": "Written by Claude from general knowledge. The 'quarter of the inner membrane proteome' figure and the Tat folded-substrate claim are the two most worth checking."
+    },
+    "i18n": {
+      "es": {
+        "title": "Cómo entran y salen las cosas",
+        "aliases": [
+          "transporte",
+          "transporte de membrana",
+          "cómo entran los nutrientes",
+          "transporte activo",
+          "difusión",
+          "bombas",
+          "canales",
+          "transportador ABC",
+          "cómo come la célula",
+          "secreción",
+          "exportación de proteínas",
+          "eflujo",
+          "ósmosis"
+        ],
+        "summary": "Nada útil atraviesa por sí solo una bicapa lipídica, así que E. coli tiene cerca de mil proteínas de transporte distintas —casi una cuarta parte del proteoma de su membrana interna— dedicadas a mover cosas de un lado a otro. Las moléculas pequeñas se cuelan por las porinas de la membrana externa hasta el periplasma, y a partir de ahí cada paso hacia adentro es deliberado: bombeado, acarreado o canalizado, y casi siempre pagado.",
+        "key_points": [
+          "Cerca de una cuarta parte del proteoma de la membrana interna es maquinaria de transporte",
+          "Se paga con ATP (transportadores ABC) o con el gradiente de protones (LacY y parientes)",
+          "El sistema PTS fosforila los azúcares al entrar para que no puedan volver a salir",
+          "TonB y ExbBD transducen energía a través del periplasma para alimentar la captación externa",
+          "SecYEG exporta proteínas sin plegar; Tat exporta las que ya están plegadas",
+          "MscL y MscS son válvulas de alivio que se abren por tensión de membrana"
+        ],
+        "not_in_ecoli": [
+          "endocitosis",
+          "fagocitosis",
+          "pinocitosis",
+          "tráfico vesicular",
+          "clatrina",
+          "lisosoma"
+        ],
+        "contrast": "Tus células pueden tragarse cosas enteras: un trozo de membrana se invagina, se estrangula y lleva la carga al citoplasma dentro de una vesícula. Las bacterias prácticamente nunca hacen esto. Con una pared rígida por fuera de la membrana no hay nada que invaginar, así que todo debe cruzar como moléculas sueltas a través de una proteína dedicada. Por eso las bacterias captan ADN, hierro y vitaminas mediante receptores específicos de alta afinidad en vez de engullirlos, y por eso una bacteria no puede comerse a otra célula.",
+        "across_prokaryotes": "La lógica del transporte es universal: ATP o gradiente iónico, canal o acarreador o bomba. Lo que cambia es la geografía. **Las Gram positivas no tienen membrana externa**, así que no hay porinas ni sistema TonB que alimentar a través de un periplasma; las proteínas de unión a sustrato van ancladas a la membrana como lipoproteínas en vez de flotar libres. **Las arqueas usan la misma arquitectura de transportadores ABC** —una de las familias de proteínas más antiguas que existen— pero muchas bombean sodio en lugar de protones, y las halófilas extremas mantienen potasio intracelular molar mediante bombas dedicadas solo para equilibrarse osmóticamente en salmuera saturada. El sistema Sec es universal en los tres dominios; Tat se encuentra en bacterias, arqueas y cloroplastos. Los canales mecanosensibles también son universales, por la razón obvia de que a toda célula le puede llover encima."
+      },
+      "pt": {
+        "title": "Como as coisas entram e saem",
+        "aliases": [
+          "transporte",
+          "transporte de membrana",
+          "como os nutrientes entram",
+          "transporte ativo",
+          "difusão",
+          "bombas",
+          "canais",
+          "transportador ABC",
+          "como a célula se alimenta",
+          "secreção",
+          "exportação de proteínas",
+          "efluxo",
+          "osmose"
+        ],
+        "summary": "Nada de útil atravessa sozinho uma bicamada lipídica, então a E. coli tem cerca de mil proteínas de transporte diferentes — quase um quarto do proteoma da sua membrana interna — dedicadas a mover coisas de um lado para o outro. Moléculas pequenas entram pelas porinas da membrana externa até o periplasma, e a partir daí cada passo para dentro é deliberado: bombeado, carregado ou canalizado, e quase sempre pago.",
+        "key_points": [
+          "Cerca de um quarto do proteoma da membrana interna é maquinaria de transporte",
+          "Pago com ATP (transportadores ABC) ou com o gradiente de prótons (LacY e parentes)",
+          "O sistema PTS fosforila os açúcares ao entrarem para que não possam vazar de volta",
+          "TonB e ExbBD transduzem energia através do periplasma para alimentar a captação externa",
+          "SecYEG exporta proteínas não enoveladas; Tat exporta as que já estão enoveladas",
+          "MscL e MscS são válvulas de alívio que abrem sob tensão da membrana"
+        ],
+        "not_in_ecoli": [
+          "endocitose",
+          "fagocitose",
+          "pinocitose",
+          "tráfego vesicular",
+          "clatrina",
+          "lisossomo"
+        ],
+        "contrast": "Suas células conseguem engolir coisas inteiras: um trecho de membrana invagina, estrangula e leva a carga ao citoplasma dentro de uma vesícula. As bactérias praticamente nunca fazem isso. Com uma parede rígida por fora da membrana não há o que invaginar, então tudo precisa atravessar como moléculas individuais por uma proteína dedicada. É por isso que as bactérias captam DNA, ferro e vitaminas por receptores específicos de alta afinidade em vez de englobá-los, e por isso uma bactéria não pode comer outra célula.",
+        "across_prokaryotes": "A lógica do transporte é universal: ATP ou gradiente iônico, canal ou carreador ou bomba. O que muda é a geografia. **As Gram-positivas não têm membrana externa**, então não há porinas nem sistema TonB para alimentar através de um periplasma; as proteínas de ligação ao substrato ficam ancoradas à membrana como lipoproteínas em vez de flutuarem livres. **As arqueias usam a mesma arquitetura de transportadores ABC** — uma das famílias de proteínas mais antigas que existem — mas muitas bombeiam sódio em vez de prótons, e as halófilas extremas mantêm potássio intracelular molar por bombas dedicadas só para se equilibrarem osmoticamente em salmoura saturada. O sistema Sec é universal nos três domínios; o Tat é encontrado em bactérias, arqueias e cloroplastos. Os canais mecanossensíveis também são universais, pela razão óbvia de que sobre qualquer célula pode cair água."
       }
     }
   },
@@ -543,7 +1236,8 @@
           "heterocromatina",
           "centrómero",
           "telómero"
-        ]
+        ],
+        "across_prokaryotes": "Esta es la ficha donde el término «procariota» se rompe con más fuerza. Las bacterias usan las proteínas asociadas al nucleoide descritas arriba; **las arqueas en su mayoría usan histonas**: histonas de verdad, que forman estructuras muy emparentadas con el nucleosoma eucariota, y esa es buena parte de la razón por la que hoy se sitúa a los eucariotas dentro del árbol de las arqueas y no al lado. Algunas arqueas usan Alba o Cren7 en su lugar. La forma del genoma también varía: *Borrelia* y *Streptomyces* tienen cromosomas lineales con su propio problema de extremos, *Vibrio* lleva dos cromosomas, y muchas bacterias llevan además plásmidos. El tamaño va desde unos 0,15 Mpb en un endosimbionte de insecto hasta más de 14 Mpb en *Sorangium*. Así que «las bacterias no tienen histonas» es cierto; «los procariotas no tienen histonas» no lo es."
       },
       "pt": {
         "title": "O cromossomo e como ele é empacotado",
@@ -579,9 +1273,11 @@
           "heterocromatina",
           "centrômero",
           "telômero"
-        ]
+        ],
+        "across_prokaryotes": "Esta é a ficha em que o termo «procarioto» se quebra com mais força. As bactérias usam as proteínas associadas ao nucleoide descritas acima; **as arqueias em sua maioria usam histonas**: histonas de verdade, formando estruturas muito aparentadas com o nucleossomo eucariótico, e essa é boa parte da razão pela qual hoje se situam os eucariotos dentro da árvore das arqueias e não ao lado dela. Algumas arqueias usam Alba ou Cren7 no lugar. A forma do genoma também varia: *Borrelia* e *Streptomyces* têm cromossomos lineares com seu próprio problema de extremidades, *Vibrio* carrega dois cromossomos, e muitas bactérias carregam plasmídeos além disso. O tamanho vai de cerca de 0,15 Mpb num endossimbionte de inseto a mais de 14 Mpb em *Sorangium*. Então «as bactérias não têm histonas» é verdade; «os procariotos não têm histonas» não é."
       }
-    }
+    },
+    "across_prokaryotes": "This is the card where 'prokaryote' breaks down hardest. Bacteria use the nucleoid-associated proteins described above; **archaea mostly use histones** — real histones, forming structures closely related to the eukaryotic nucleosome, which is a large part of why eukaryotes are now placed inside the archaeal tree rather than beside it. Some archaea use Alba or Cren7 instead. Genome shape varies too: *Borrelia* and *Streptomyces* have linear chromosomes with their own end-protection problem, *Vibrio* carries two chromosomes, and many bacteria carry plasmids on top. Genome size runs from about 0.15 Mbp in an insect endosymbiont to over 14 Mbp in *Sorangium*. So 'bacteria have no histones' is true; 'prokaryotes have no histones' is not."
   },
   "transcription-translation": {
     "id": "transcription-translation",
@@ -763,7 +1459,8 @@
           "cola de poli-A",
           "exportación nuclear",
           "espliceosoma"
-        ]
+        ],
+        "across_prokaryotes": "La traducción es casi universal — el ribosoma es la máquina más conservada de la biología — pero la transcripción se separa con nitidez. Las bacterias usan la polimerasa alfa2-beta-beta'-omega con factores sigma. **Las arqueas usan una ARN polimerasa de una docena de subunidades, muy emparentada con la ARN Pol II eucariota, y usan TBP y TFB en lugar de sigma**: un promotor arqueano tiene caja TATA. Los ribosomas arqueanos tienen tamaño bacteriano pero sus factores de iniciación son de tipo eucariota, y por eso muchos antibióticos que golpean al ribosoma bacteriano no afectan a las arqueas. El acoplamiento transcripción-traducción se mantiene en la mayoría de bacterias y arqueas, con excepciones: en *B. subtilis* la transcripción va más rápida que la traducción, así que ahí no están estrechamente acopladas."
       },
       "pt": {
         "title": "Ler os genes: transcrição e tradução",
@@ -799,8 +1496,10 @@
           "cauda poli-A",
           "exportação nuclear",
           "spliceossomo"
-        ]
+        ],
+        "across_prokaryotes": "A tradução é quase universal — o ribossomo é a máquina mais conservada da biologia — mas a transcrição separa-se nitidamente. As bactérias usam a polimerase alfa2-beta-beta'-ômega com fatores sigma. **As arqueias usam uma RNA polimerase de cerca de uma dúzia de subunidades, muito aparentada com a RNA Pol II eucariótica, e usam TBP e TFB em vez de sigma**: um promotor arqueano tem caixa TATA. Os ribossomos arqueanos têm tamanho bacteriano, mas seus fatores de iniciação são de tipo eucariótico, e por isso muitos antibióticos que atingem o ribossomo bacteriano não afetam as arqueias. O acoplamento transcrição-tradução vale na maioria das bactérias e arqueias, com exceções: em *B. subtilis* a transcrição corre mais rápido que a tradução, então ali não estão fortemente acopladas."
       }
-    }
+    },
+    "across_prokaryotes": "Translation is close to universal — the ribosome is the most conserved machine in biology — but transcription splits sharply. Bacteria use the alpha2-beta-beta'-omega polymerase with sigma factors. **Archaea use an RNA polymerase with around a dozen subunits, closely related to eukaryotic RNA Pol II, and they use TBP and TFB rather than sigma**: an archaeal promoter has a TATA box. Archaeal ribosomes are bacterial in size but their initiation factors are eukaryote-like, which is why many antibiotics that hit bacterial ribosomes leave archaea alone. Coupled transcription-translation holds in most bacteria and archaea, with exceptions: *B. subtilis* runs transcription faster than translation, so the two are not tightly coupled there."
   }
 }

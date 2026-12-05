@@ -183,7 +183,7 @@ const UI = {
     views: {whole: 'whole', nucleoid: 'nucleoid', midcell: 'midcell', membrane: 'envelope'},
     comps: {cytoplasm: 'cytoplasm', nucleoid: 'nucleoid', 'inner membrane': 'inner membrane',
             periplasm: 'periplasm', 'outer membrane': 'outer membrane', extracellular: 'extracellular'},
-    hasNo: 'E. coli has no', instead: 'What it has instead.',
+    beyond: 'Beyond E. coli.', hasNo: 'E. coli has no', instead: 'What it has instead.',
     nothing: "I don't have anything on that in this model.",
     covered: 'The processes covered are',
     alsoAsk: 'You can also ask about any of the 3,494 molecules by gene name.',
@@ -209,7 +209,7 @@ const UI = {
     views: {whole: 'completa', nucleoid: 'nucleoide', midcell: 'centro', membrane: 'envoltura'},
     comps: {cytoplasm: 'citoplasma', nucleoid: 'nucleoide', 'inner membrane': 'membrana interna',
             periplasm: 'periplasma', 'outer membrane': 'membrana externa', extracellular: 'extracelular'},
-    hasNo: 'E. coli no tiene', instead: 'Lo que tiene en su lugar.',
+    beyond: 'Más allá de E. coli.', hasNo: 'E. coli no tiene', instead: 'Lo que tiene en su lugar.',
     nothing: 'No tengo nada sobre eso en este modelo.',
     covered: 'Los procesos cubiertos son',
     alsoAsk: 'También puedes preguntar por cualquiera de las 3.494 moléculas usando el nombre del gen.',
@@ -235,7 +235,7 @@ const UI = {
     views: {whole: 'inteira', nucleoid: 'nucleoide', midcell: 'meio', membrane: 'envelope'},
     comps: {cytoplasm: 'citoplasma', nucleoid: 'nucleoide', 'inner membrane': 'membrana interna',
             periplasm: 'periplasma', 'outer membrane': 'membrana externa', extracellular: 'extracelular'},
-    hasNo: 'A E. coli não tem', instead: 'O que ela tem no lugar.',
+    beyond: 'Além da E. coli.', hasNo: 'A E. coli não tem', instead: 'O que ela tem no lugar.',
     nothing: 'Não tenho nada sobre isso neste modelo.',
     covered: 'Os processos cobertos são',
     alsoAsk: 'Você também pode perguntar sobre qualquer uma das 3.494 moléculas pelo nome do gene.',
@@ -646,7 +646,10 @@ function md(t) {
     }
     return '<p>' + b.replace(/\n/g, '<br>') + '</p>';
   }).join('');
-  return blocks.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // bold first, then italics, so *B. subtilis* inside **bold** survives
+  return blocks
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
 }
 
 function bubble(cls) {
@@ -718,6 +721,7 @@ const TOOLS = [
       usedCards.add(id);
       return {id: c.id, title: c.title, summary: c.summary, detail: c.detail,
               key_points: c.key_points, contrast: c.contrast, ingredients: c.ingredients,
+              across_prokaryotes: c.across_prokaryotes,
               has_steps: !!(c.scene && c.scene.steps), related: c.related,
               review_status: c.review?.status, sources: (c.sources || []).map(s => s.label)};
     }
@@ -775,7 +779,8 @@ Rules you follow without exception:
 3. If a card's review_status is not "reviewed", end with one short sentence saying the explanation has not yet been checked by a specialist.
 4. Many learners arrive with eukaryotic assumptions - nucleosomes, mitosis, splicing, a nucleus. Do not refuse those. Use the card's contrast section: say what E. coli does not have, then show what it uses instead.
 5. Copy numbers, masses and radii from get_ingredient are real measured or deposited values. Quote them with units. Never invent a number a tool did not give you.
-6. A few short paragraphs. You are speaking to someone looking at a cell, not reading a review article. Use **bold** for emphasis and - for bullets.`;
+6. A few short paragraphs. You are speaking to someone looking at a cell, not reading a review article. Use **bold** for emphasis and - for bullets.
+7. This model is E. coli K-12, one Gram-negative bacterium - it is NOT a generic prokaryote. When a card has an across_prokaryotes section and the question is about bacteria, prokaryotes or archaea in general, use it, and say plainly what is specific to E. coli and what is not. Never let someone leave thinking the Gram-negative envelope or the histone-free nucleoid is universal.`;
 
 let sampler = null, history = [];
 function setMode(withClaude) {
@@ -820,7 +825,8 @@ function composeAnswer(question, hits) {
   const L = {
     summary: (loc && loc.summary) || c.summary,
     key_points: (loc && loc.key_points) || c.key_points,
-    contrast: (loc && loc.contrast) || ((c.contrast || {}).explanation || '')
+    contrast: (loc && loc.contrast) || ((c.contrast || {}).explanation || ''),
+    beyond: (loc && loc.across_prokaryotes) || c.across_prokaryotes || ''
   };
   const parts = [];
 
@@ -842,6 +848,10 @@ function composeAnswer(question, hits) {
   }
 
   parts.push(L.key_points.map(k => '- ' + k).join('\n'));
+
+  // The model is one gammaproteobacterium. This section is what lets it teach
+  // prokaryotic cell biology honestly instead of pretending it is a generic cell.
+  if (L.beyond) parts.push('**' + t().beyond + '** ' + L.beyond);
 
   // If they named a molecule, give its measured numbers rather than leaving it general.
   // Match on a prefix, not a whole word: "how many ribosomes" must still find

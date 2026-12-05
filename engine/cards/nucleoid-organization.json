@@ -133,7 +133,8 @@
         "heterocromatina",
         "centrómero",
         "telómero"
-      ]
+      ],
+      "across_prokaryotes": "Esta es la ficha donde el término «procariota» se rompe con más fuerza. Las bacterias usan las proteínas asociadas al nucleoide descritas arriba; **las arqueas en su mayoría usan histonas**: histonas de verdad, que forman estructuras muy emparentadas con el nucleosoma eucariota, y esa es buena parte de la razón por la que hoy se sitúa a los eucariotas dentro del árbol de las arqueas y no al lado. Algunas arqueas usan Alba o Cren7 en su lugar. La forma del genoma también varía: *Borrelia* y *Streptomyces* tienen cromosomas lineales con su propio problema de extremos, *Vibrio* lleva dos cromosomas, y muchas bacterias llevan además plásmidos. El tamaño va desde unos 0,15 Mpb en un endosimbionte de insecto hasta más de 14 Mpb en *Sorangium*. Así que «las bacterias no tienen histonas» es cierto; «los procariotas no tienen histonas» no lo es."
     },
     "pt": {
       "title": "O cromossomo e como ele é empacotado",
@@ -169,7 +170,9 @@
         "heterocromatina",
         "centrômero",
         "telômero"
-      ]
+      ],
+      "across_prokaryotes": "Esta é a ficha em que o termo «procarioto» se quebra com mais força. As bactérias usam as proteínas associadas ao nucleoide descritas acima; **as arqueias em sua maioria usam histonas**: histonas de verdade, formando estruturas muito aparentadas com o nucleossomo eucariótico, e essa é boa parte da razão pela qual hoje se situam os eucariotos dentro da árvore das arqueias e não ao lado dela. Algumas arqueias usam Alba ou Cren7 no lugar. A forma do genoma também varia: *Borrelia* e *Streptomyces* têm cromossomos lineares com seu próprio problema de extremidades, *Vibrio* carrega dois cromossomos, e muitas bactérias carregam plasmídeos além disso. O tamanho vai de cerca de 0,15 Mpb num endossimbionte de inseto a mais de 14 Mpb em *Sorangium*. Então «as bactérias não têm histonas» é verdade; «os procariotos não têm histonas» não é."
     }
-  }
+  },
+  "across_prokaryotes": "This is the card where 'prokaryote' breaks down hardest. Bacteria use the nucleoid-associated proteins described above; **archaea mostly use histones** — real histones, forming structures closely related to the eukaryotic nucleosome, which is a large part of why eukaryotes are now placed inside the archaeal tree rather than beside it. Some archaea use Alba or Cren7 instead. Genome shape varies too: *Borrelia* and *Streptomyces* have linear chromosomes with their own end-protection problem, *Vibrio* carries two chromosomes, and many bacteria carry plasmids on top. Genome size runs from about 0.15 Mbp in an insect endosymbiont to over 14 Mbp in *Sorangium*. So 'bacteria have no histones' is true; 'prokaryotes have no histones' is not."
 }

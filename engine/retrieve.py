@@ -108,6 +108,10 @@ SELFTESTS_ES = [
     ("fragmentos de Okazaki", "dna-replication"),
     ("cómo se fabrican las proteínas", "transcription-translation"),
     ("qué hace el ribosoma", "transcription-translation"),
+    ("de qué está hecha la pared celular", "cell-envelope"),
+    ("por qué funciona la penicilina", "cell-envelope"),
+    ("cómo entran los nutrientes", "membrane-transport"),
+    ("tienen mitocondrias las bacterias", "energy-and-atp"),
 ]
 
 SELFTESTS_PT = [
@@ -121,6 +125,10 @@ SELFTESTS_PT = [
     ("fragmentos de Okazaki", "dna-replication"),
     ("como as proteínas são feitas", "transcription-translation"),
     ("o que faz o ribossomo", "transcription-translation"),
+    ("do que é feita a parede celular", "cell-envelope"),
+    ("por que a penicilina funciona", "cell-envelope"),
+    ("como os nutrientes entram", "membrane-transport"),
+    ("bactérias têm mitocôndrias", "energy-and-atp"),
 ]
 
 SELFTESTS = [
@@ -139,6 +147,14 @@ SELFTESTS = [
     ("what does the ribosome do", "transcription-translation"),
     ("mRNA splicing", "transcription-translation"),
     ("RNA polymerase", "transcription-translation"),
+    ("what is the cell wall made of", "cell-envelope"),
+    ("Gram positive", "cell-envelope"),
+    ("why does penicillin work", "cell-envelope"),
+    ("how do nutrients get in", "membrane-transport"),
+    ("ABC transporter", "membrane-transport"),
+    ("do bacteria have mitochondria", "energy-and-atp"),
+    ("how does the cell make ATP", "energy-and-atp"),
+    ("proton motive force", "energy-and-atp"),
 ]
 
 

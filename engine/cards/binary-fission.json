@@ -168,7 +168,8 @@
         "centrosoma",
         "cinetocoro",
         "desensamblaje de la envoltura nuclear"
-      ]
+      ],
+      "across_prokaryotes": "FtsZ y el anillo Z son casi universales: casi toda bacteria y la mayoría de las arqueas se dividen así, lo que convierte a FtsZ en una de las proteínas más conservadas del mundo procariota. Lo que cambia es todo lo que la rodea. Las bacterias Gram positivas como *B. subtilis* construyen un septo grueso de peptidoglicano y después lo parten, y usan otro sistema de posicionamiento: en *B. subtilis* las proteínas Min se quedan en los polos en vez de oscilar. Algunas arqueas no usan FtsZ en absoluto: el grupo Sulfolobus se divide con CdvABC, maquinaria homóloga al sistema eucariota ESCRT-III. Unas pocas bacterias, entre ellas Chlamydia, han perdido FtsZ por completo. Y *Mycoplasma*, sin pared, no tiene septo que construir."
     },
     "pt": {
       "title": "Como a E. coli se divide",
@@ -198,7 +199,9 @@
         "centrossomo",
         "cinetocoro",
         "desmontagem do envoltório nuclear"
-      ]
+      ],
+      "across_prokaryotes": "FtsZ e o anel Z são quase universais: quase toda bactéria e a maioria das arqueias dividem-se assim, o que faz da FtsZ uma das proteínas mais conservadas do mundo procariótico. O que muda é tudo ao seu redor. Bactérias Gram-positivas como *B. subtilis* constroem um septo espesso de peptidoglicano e depois o partem, e usam outro sistema de posicionamento: em *B. subtilis* as proteínas Min ficam nos polos em vez de oscilar. Algumas arqueias não usam FtsZ de modo algum: o grupo Sulfolobus divide-se com CdvABC, maquinaria homóloga ao sistema eucariótico ESCRT-III. Umas poucas bactérias, entre elas Chlamydia, perderam a FtsZ por completo. E *Mycoplasma*, sem parede, não tem septo a construir."
     }
-  }
+  },
+  "across_prokaryotes": "FtsZ and the Z ring are near-universal: almost every bacterium and most archaea divide this way, which makes FtsZ one of the most conserved proteins in the prokaryotic world. What differs is everything around it. Gram-positive bacteria like *B. subtilis* build a thick peptidoglycan septum and then split it, and they use a different placement system — *B. subtilis* has Min proteins that sit at the poles rather than oscillating. Some archaea do not use FtsZ at all: the Sulfolobus group divides with CdvABC, machinery homologous to the eukaryotic ESCRT-III system that pinches off vesicles. A few bacteria, Chlamydia among them, have lost FtsZ entirely. And cell-wall-less *Mycoplasma* has no septum to build."
 }
