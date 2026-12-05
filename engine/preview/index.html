@@ -103,6 +103,7 @@
     <div id="phead">
       <h2>Ask the cell</h2>
       <p>Answers come only from four process cards and the 3,494 ingredients in the model.</p>
+      <p id="mode" style="margin-top:5px;color:var(--fg3)">checking what this page can do…</p>
     </div>
     <div id="log"></div>
     <div class="chips" id="chips"></div>
@@ -451,6 +452,7 @@ function focusRegion(region) {
 }
 
 window.vcell = {
+  search: (q, kind, n) => search(q, kind || 'any', n || 6),
   highlight: (ids, label) => { applyHighlight(ids); if (label) caption(label); },
   clearHighlight: () => { applyHighlight([]); caption(null); },
   focus: focusRegion,
@@ -471,7 +473,24 @@ window.vcell = {
 };
 
 // ---------------------------------------------------------------- retrieval
-const STOP = new Set('a an and are as at be by for from has have in is it its of on or that the to with this these those was were will can could which what how why when where who whom whose do does'.split(' '));
+// Query-side stop words. Longer than the index's, on purpose: question words like
+// "many" and "long" are not search terms, and E. coli has genes literally spelled
+// manY and lonG that would otherwise win every "how many" question.
+const STOP = new Set(('a an and are as at be by for from has have in is it its of on or that the to with '
+  + 'this these those was were will can could which what how why when where who whom whose do does '
+  + 'many much big long there about into make makes made work works happen happens inside tell me '
+  + 'explain show give between like some any more most other same each').split(/\s+/));
+
+// The index stores singulars ("ribosome"), learners type plurals ("ribosomes").
+function variants(t) {
+  const out = [t];
+  if (t.endsWith('ies') && t.length > 4) out.push(t.slice(0, -3) + 'y');
+  else if (t.endsWith('es') && t.length > 3) out.push(t.slice(0, -2));
+  if (t.endsWith('s') && t.length > 3) out.push(t.slice(0, -1));
+  else out.push(t + 's');
+  return out;
+}
+
 const tok = s => (s || '').toLowerCase().match(/[a-z0-9]+/g)?.filter(t => !STOP.has(t) && t.length > 1) || [];
 
 function search(query, kind = 'any', limit = 6) {
@@ -479,10 +498,18 @@ function search(query, kind = 'any', limit = 6) {
   if (!terms.length) return [];
   const N = CHUNKS.length, scores = new Map();
   for (const t of terms) {
-    const post = INVERTED[t];
-    if (!post) continue;
-    const idf = Math.log(1 + N / post.length);
-    for (const i of post) scores.set(i, (scores.get(i) || 0) + idf);
+    // Score every variant that exists, not just the first. "ribosomes" is a real term
+    // in the card text while "ribosome" is the one the molecule records use, so
+    // stopping at the first match would hide every molecule behind the cards.
+    const seen = new Set();
+    for (const [n, v] of variants(t).entries()) {
+      if (seen.has(v)) continue;
+      seen.add(v);
+      const post = INVERTED[v];
+      if (!post) continue;
+      const idf = Math.log(1 + N / post.length) * (n === 0 ? 1 : 0.7);
+      for (const i of post) scores.set(i, (scores.get(i) || 0) + idf);
+    }
   }
   const out = [];
   for (const [i, s0] of scores) {
@@ -648,21 +675,104 @@ Rules you follow without exception:
 6. A few short paragraphs. You are speaking to someone looking at a cell, not reading a review article. Use **bold** for emphasis and - for bullets.`;
 
 let sampler = null, history = [];
+function setMode(withClaude) {
+  const el = document.getElementById('mode');
+  if (!el) return;
+  el.textContent = withClaude
+    ? 'Claude is answering — written for your question, from the cards and records.'
+    : 'Offline mode — answers assembled from the cards. No account needed.';
+  el.style.color = withClaude ? 'var(--accent)' : 'var(--fg3)';
+}
 try {
-  window.claude?.use?.('sample')?.then?.(s => { sampler = s; })?.catch?.(() => {});
-} catch (e) { /* capability not served here; the page falls back */ }
+  const pending = window.claude?.use?.('sample');
+  if (pending && pending.then) {
+    pending.then(s => { sampler = s; setMode(!!s); }).catch(() => setMode(false));
+    setTimeout(() => { if (!sampler) setMode(false); }, 11000);
+  } else setMode(false);
+} catch (e) { setMode(false); }
 
-function fallbackAnswer(hits) {
-  const card = hits.find(h => h.kind === 'card');
-  if (!card) {
-    const ing = hits.filter(h => h.kind === 'ingredient').slice(0, 4);
-    if (!ing.length) return {text: "I couldn't find anything in the model about that.", cards: [], ings: []};
-    return {text: ing.map(i => '- ' + i.text).join('\n'), cards: [], ings: ing.map(i => i.id)};
+// Offline mode. No model call: the answer is assembled from the matched card and the
+// ingredient records, shaped by what was actually asked. Not a conversation, but it
+// gets a learner to the right material with the right molecules lit up, and it costs
+// nothing and needs no account - which is what makes the Pages build useful.
+function composeAnswer(question, hits) {
+  const q = ' ' + question.toLowerCase() + ' ';
+  const cardHit = hits.find(h => h.kind === 'card');
+  // Cards carry a scoring boost, so in a mixed list they crowd out every molecule.
+  // Search the ingredients separately or "how many ribosomes" never sees the ribosome.
+  const ingHits = search(question, 'ingredient', 4);
+
+  if (!cardHit) {
+    if (!ingHits.length) {
+      return {text: "I don't have anything on that in this model.\n\nThe processes covered are: "
+        + Object.values(CARDS).map(c => c.title).join('; ')
+        + ". You can also ask about any of the 3,494 molecules by gene name.",
+        cards: [], ings: [], detail: null};
+    }
+    return {text: ingHits.map(i => '**' + i.title + '**\n' + i.text).join('\n\n'),
+            cards: [], ings: ingHits.map(i => i.id), detail: null};
   }
-  const c = CARDS[card.id];
-  let t = c.summary + '\n\n' + c.key_points.map(k => '- ' + k).join('\n');
-  if (c.contrast && c.contrast.explanation) t += '\n\n**Compared with eukaryotes.** ' + c.contrast.explanation;
-  return {text: t, cards: [c.id], ings: []};
+
+  const c = CARDS[cardHit.id];
+  const parts = [];
+
+  // Did they ask using a eukaryotic word this card explicitly contrasts? If so that
+  // is the real question, and answering it head-on beats reciting the summary.
+  const notIn = (c.contrast && c.contrast.not_in_ecoli) || [];
+  const term = notIn.find(t => q.includes(' ' + t.toLowerCase()) || q.includes(t.toLowerCase() + ' '));
+  if (term && c.contrast.explanation) {
+    parts.push('**E. coli has no ' + term + '.** ' + c.contrast.explanation);
+    parts.push('**What it has instead.** ' + c.summary);
+  } else {
+    parts.push(c.summary);
+  }
+
+  parts.push(c.key_points.map(k => '- ' + k).join('\n'));
+
+  // If they named a molecule, give its measured numbers rather than leaving it general.
+  // Match on a prefix, not a whole word: "how many ribosomes" must still find
+  // the 'ribosome' record, and "porins" must find 'ompC'.
+  const qTokens = new Set();
+  for (const t of (q.match(/[a-z0-9_]+/g) || [])) {
+    qTokens.add(t);
+    if (t.endsWith('s') && t.length > 3) qTokens.add(t.slice(0, -1));
+  }
+  const named = ingHits.filter(i => {
+    const id = i.id.toLowerCase();
+    const first = (i.title || '').toLowerCase().split(/[ (,]/)[0];
+    return qTokens.has(id) || (first.length > 3 && qTokens.has(first));
+  }).slice(0, 2);
+
+  if (named.length) {
+    const block = named.map(i => '**' + i.title + '** — ' + i.text).join('\n\n');
+    // A "how many" or "how big" question wants the number first, not a process summary.
+    if (/how many|how much|how big|copies|abundan|number of/.test(q)) parts.unshift(block);
+    else parts.push(block);
+  }
+
+  return {text: parts.join('\n\n'), cards: [c.id], ings: named.map(i => i.id),
+          detail: c.detail || null};
+}
+
+function renderDetail(el, detail) {
+  if (!detail) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'acts';
+  const b = document.createElement('button');
+  let open = false;
+  b.textContent = '+ more detail';
+  const body = document.createElement('div');
+  body.style.display = 'none';
+  body.style.marginTop = '9px';
+  body.innerHTML = md(detail);
+  b.onclick = () => {
+    open = !open;
+    body.style.display = open ? 'block' : 'none';
+    b.textContent = open ? '- less' : '+ more detail';
+  };
+  wrap.appendChild(b);
+  el.appendChild(wrap);
+  el.appendChild(body);
 }
 
 async function ask(question) {
@@ -682,13 +792,9 @@ async function ask(question) {
 
   try {
     if (!sampler) {
-      const fb = fallbackAnswer(hits);
+      const fb = composeAnswer(question, hits);
       el.innerHTML = md(fb.text);
-      const warn = document.createElement('div');
-      warn.className = 'note';
-      warn.style.marginTop = '9px';
-      warn.textContent = 'Claude is not available to this page right now, so this is the card read out directly rather than an answer written for your question. The retrieval, the card routing and the 3D scene control are all live.';
-      el.appendChild(warn);
+      renderDetail(el, fb.detail);
       provenance(el, fb.cards, fb.ings);
       return;
     }
@@ -710,15 +816,16 @@ async function ask(question) {
     history.push({role: 'assistant', content: acc});
     provenance(el, [...usedCards], [...usedIngredients]);
   } catch (e) {
-    const fb = fallbackAnswer(hits);
+    const fb = composeAnswer(question, hits);
     el.innerHTML = md(fb.text);
-    const warn = document.createElement('div');
-    warn.className = 'note';
-    warn.style.marginTop = '9px';
-    warn.textContent = (e && e.code === 'rate_limited')
-      ? 'Rate limited, so this is the card read out directly. Try again in a moment.'
-      : 'Could not reach Claude from this page, so this is the card read out directly. Retrieval and scene control are still live.';
-    el.appendChild(warn);
+    renderDetail(el, fb.detail);
+    if (e && e.code === 'rate_limited') {
+      const warn = document.createElement('div');
+      warn.className = 'note';
+      warn.style.marginTop = '9px';
+      warn.textContent = 'Rate limited by Claude, so this answer was assembled from the card instead. Try again in a moment for a written one.';
+      el.appendChild(warn);
+    }
     provenance(el, fb.cards, fb.ings);
   } finally {
     sendEl.disabled = false;

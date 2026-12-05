@@ -115,7 +115,7 @@ def ingredient_chunk(ing: dict) -> dict:
                  else "AlphaFold predicted model")
 
     name = (ing.get("name") or "").split("(")[0].strip()
-    parts = [name, f"gene {ing['id']}"]
+    parts = [name, ("assembly " if ing.get("kind") == "assembly" else "gene ") + ing["id"]]
     if len(genes) > 1:
         parts.append("subunits " + ", ".join(genes[:12]))
     parts.append(f"located in the {compartment}")
