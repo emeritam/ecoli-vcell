@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Virtual E. coli — Q&amp;A engine preview</title>
+<style>
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  :root{--bg:#0d0f12;--panel:#15181d;--line:#272b33;--fg:#e6e8ec;--fg2:#9aa0ab;--fg3:#6d7480;--accent:#5DCAA5;--warn:#EF9F27}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);overflow:hidden;
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  #app{display:flex;height:100%}
+  #scene{flex:1;position:relative;min-width:0}
+  canvas{display:block}
+  button{font-family:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="scene">
+    <div id="boot" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:#0d0f12;z-index:5;color:#9aa0ab;font-size:13px">
+      <div id="bootmsg">loading the cell…</div>
+      <div style="width:180px;height:2px;background:#272b33;border-radius:2px;overflow:hidden">
+        <div id="bootbar" style="width:10%;height:100%;background:#5DCAA5;transition:width .3s"></div>
+      </div>
+    </div>
+
+    <style>
+      .hud{position:absolute;background:rgba(21,24,29,.92);border:1px solid var(--line);border-radius:10px}
+      #legend{top:12px;left:12px;padding:10px 12px;max-width:230px}
+      #legend h1{font-size:12.5px;margin:0 0 7px;font-weight:600}
+      .lrow{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--fg2);padding:1.5px 0}
+      .sw{width:9px;height:9px;border-radius:50%;flex:none}
+      #stats{bottom:12px;left:12px;padding:7px 11px;font-size:11px;color:var(--fg3);font-variant-numeric:tabular-nums}
+      #caption{top:12px;left:50%;transform:translateX(-50%);padding:8px 14px;font-size:12.5px;
+        color:var(--fg);max-width:60%;text-align:center;opacity:0;transition:opacity .25s;pointer-events:none}
+      #caption.on{opacity:1}
+      #ctrls{bottom:12px;right:12px;padding:8px 10px;display:flex;gap:6px;align-items:center}
+      #ctrls button{background:#1e222a;color:var(--fg);border:1px solid var(--line);border-radius:6px;
+        padding:5px 9px;font-size:11px}
+      #ctrls button:hover{background:#262b34}
+    </style>
+
+    <div class="hud" id="legend">
+      <h1>Compartments</h1>
+      <div id="legendrows"></div>
+    </div>
+    <div class="hud" id="caption"></div>
+    <div class="hud" id="stats"></div>
+    <div class="hud" id="ctrls">
+      <button data-f="whole">whole</button>
+      <button data-f="nucleoid">nucleoid</button>
+      <button data-f="midcell">midcell</button>
+      <button data-f="membrane">envelope</button>
+      <button id="clearhl">clear</button>
+      <label style="display:flex;align-items:center;gap:6px;font-size:11px;color:var(--fg3);margin-left:4px">
+        cut
+        <input type="range" id="cut" min="4" max="100" value="52"
+               style="width:86px;accent-color:var(--accent)">
+      </label>
+    </div>
+  </div>
+
+  <style>
+    #panel{width:380px;flex:none;background:var(--panel);border-left:1px solid var(--line);
+      display:flex;flex-direction:column}
+    #phead{padding:13px 15px 11px;border-bottom:1px solid var(--line)}
+    #phead h2{font-size:13.5px;margin:0 0 3px;font-weight:600}
+    #phead p{font-size:11px;color:var(--fg3);margin:0;line-height:1.5}
+    #log{flex:1;overflow-y:auto;padding:14px 15px;display:flex;flex-direction:column;gap:13px}
+    .msg{font-size:13px;line-height:1.62}
+    .msg.me{color:var(--fg);background:#1e222a;border:1px solid var(--line);border-radius:9px;padding:8px 11px;align-self:flex-end;max-width:88%}
+    .msg.ai{color:var(--fg2)}
+    .msg.ai strong{color:var(--fg);font-weight:600}
+    .msg.ai p{margin:0 0 9px}
+    .msg.ai p:last-child{margin:0}
+    .msg.ai ul{margin:0 0 9px;padding-left:17px}
+    .msg.ai li{margin:0 0 4px}
+    .src{font-size:10.5px;color:var(--fg3);margin-top:7px;border-top:1px solid var(--line);padding-top:6px}
+    .src b{color:var(--fg2);font-weight:500}
+    .draft{color:var(--warn)}
+    .acts{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+    .acts button{background:transparent;color:var(--accent);border:1px solid #2f4d42;border-radius:5px;
+      padding:3px 8px;font-size:10.5px}
+    .acts button:hover{background:#1e2a26}
+    #ask{border-top:1px solid var(--line);padding:11px 12px;display:flex;gap:7px}
+    #q{flex:1;background:#0f1216;border:1px solid var(--line);border-radius:7px;color:var(--fg);
+      padding:8px 10px;font-size:12.5px;font-family:inherit;resize:none;height:58px;line-height:1.45}
+    #q:focus{outline:none;border-color:#39404b}
+    #send{background:var(--accent);color:#0d2820;border:none;border-radius:7px;padding:0 14px;
+      font-size:12.5px;font-weight:600;align-self:stretch}
+    #send:disabled{opacity:.4;cursor:default}
+    .chips{display:flex;flex-wrap:wrap;gap:5px;padding:0 15px 11px}
+    .chips button{background:#1e222a;color:var(--fg2);border:1px solid var(--line);border-radius:12px;
+      padding:4px 10px;font-size:11px}
+    .chips button:hover{background:#262b34;color:var(--fg)}
+    .note{font-size:11px;color:var(--fg3);line-height:1.55;background:#1a1512;border:1px solid #3a2f1d;
+      border-radius:7px;padding:8px 10px}
+  </style>
+
+  <div id="panel">
+    <div id="phead">
+      <h2>Ask the cell</h2>
+      <p>Answers come only from four process cards and the 3,494 ingredients in the model.</p>
+    </div>
+    <div id="log"></div>
+    <div class="chips" id="chips"></div>
+    <div id="ask">
+      <textarea id="q" placeholder="How does the cell divide?" rows="2"></textarea>
+      <button id="send">Ask</button>
+    </div>
+  </div>
+</div>
+
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+const boot = document.getElementById('boot');
+const bootmsg = document.getElementById('bootmsg');
+const bootbar = document.getElementById('bootbar');
+const step = (msg, pct) => { bootmsg.textContent = msg; bootbar.style.width = pct + '%'; };
+
+// ---------------------------------------------------------------- data
+let CORPUS, CARDS, CHUNKS, INVERTED, BY_ID = new Map();
+try {
+  step('loading the model…', 15);
+  const [c, k] = await Promise.all([
+    fetch('../index/corpus.json').then(r => r.json()),
+    fetch('../index/cards.json').then(r => r.json())
+  ]);
+  CORPUS = c; CARDS = k; CHUNKS = c.chunks; INVERTED = c.inverted;
+  for (const ch of CHUNKS) if (ch.kind === 'ingredient') BY_ID.set(ch.id, ch);
+} catch (e) {
+  bootmsg.textContent = 'could not load the data files: ' + e.message;
+  throw e;
+}
+
+// ---------------------------------------------------------------- cell geometry (nm)
+const R = 400, L = 1400, HALF = L / 2, TIP = HALF + R;
+const V_CYL = Math.PI * R * R * L, V_CAP = (4 / 3) * Math.PI * R ** 3;
+const P_CYL = V_CYL / (V_CYL + V_CAP);
+const NUC = {x: 0.58 * TIP, y: 0.62 * R, z: 0.62 * R};
+const inNuc = (x, y, z) => (x*x)/(NUC.x**2) + (y*y)/(NUC.y**2) + (z*z)/(NUC.z**2) <= 1;
+
+function inCapsule(o, i, rad) {
+  let x, y, z;
+  if (Math.random() < P_CYL) {
+    x = (Math.random() * 2 - 1) * HALF;
+    const rr = rad * Math.sqrt(Math.random()), th = Math.random() * 6.2832;
+    y = rr * Math.cos(th); z = rr * Math.sin(th);
+  } else {
+    const rr = rad * Math.cbrt(Math.random()), u = Math.random() * 2 - 1, th = Math.random() * 6.2832;
+    const s = Math.sqrt(1 - u * u);
+    x = rr * u; y = rr * s * Math.cos(th); z = rr * s * Math.sin(th);
+    x += x >= 0 ? HALF : -HALF;
+  }
+  o[i] = x; o[i+1] = y; o[i+2] = z;
+}
+
+function onShell(o, i, rad) {
+  const aCyl = 2 * Math.PI * rad * L, aCap = 4 * Math.PI * rad * rad;
+  let x, y, z;
+  if (Math.random() < aCyl / (aCyl + aCap)) {
+    x = (Math.random() * 2 - 1) * HALF;
+    const th = Math.random() * 6.2832;
+    y = rad * Math.cos(th); z = rad * Math.sin(th);
+  } else {
+    const u = Math.random() * 2 - 1, th = Math.random() * 6.2832, s = Math.sqrt(1 - u * u);
+    x = rad * u; y = rad * s * Math.cos(th); z = rad * s * Math.sin(th);
+    x += x >= 0 ? HALF : -HALF;
+  }
+  o[i] = x; o[i+1] = y; o[i+2] = z;
+}
+
+// ---------------------------------------------------------------- build the census
+step('placing molecules…', 35);
+
+const COMPARTMENTS = {
+  'cytoplasm':      {color: 0x6f7ed8, label: 'cytoplasm'},
+  'nucleoid':       {color: 0xF2C14E, label: 'nucleoid'},
+  'inner membrane': {color: 0x1D9E75, label: 'inner membrane'},
+  'periplasm':      {color: 0xD4537E, label: 'periplasm'},
+  'outer membrane': {color: 0x97C459, label: 'outer membrane'},
+  'extracellular':  {color: 0x8A8A82, label: 'extracellular'}
+};
+const COMP_KEYS = Object.keys(COMPARTMENTS);
+
+// 6.7 M molecules is more than a browser should draw. Subsample proportionally to a
+// fixed budget, but keep at least one of every species so that even a 40-copy protein
+// like DnaB can be highlighted — and so its rarity is visible.
+const BUDGET = 420000;
+const species = CHUNKS.filter(c => c.kind === 'ingredient' && c.copies > 0)
+                      .sort((a, b) => b.copies - a.copies);
+const totalCopies = species.reduce((s, c) => s + c.copies, 0);
+const scale = Math.min(1, BUDGET / totalCopies);
+
+const ranges = new Map();          // ingredient id -> [firstInstance, lastInstance)
+let n = 0;
+const counts = species.map(sp => {
+  const c = Math.max(1, Math.round(sp.copies * scale));
+  n += c; return c;
+});
+
+const pos = new Float32Array(n * 3);
+const rad = new Float32Array(n);
+const comp = new Float32Array(n);
+
+let w = 0;
+for (let s = 0; s < species.length; s++) {
+  const sp = species[s], c = counts[s];
+  const ci = Math.max(0, COMP_KEYS.indexOf(sp.compartment));
+  ranges.set(sp.id, [w, w + c]);
+  for (let j = 0; j < c; j++) {
+    const i3 = w * 3;
+    switch (sp.compartment) {
+      case 'inner membrane': onShell(pos, i3, R - 22); break;
+      case 'periplasm':      onShell(pos, i3, R - 13); break;
+      case 'outer membrane': onShell(pos, i3, R - 3);  break;
+      case 'extracellular':  onShell(pos, i3, R + 9);  break;
+      case 'nucleoid':
+        do { inCapsule(pos, i3, R - 26); } while (!inNuc(pos[i3], pos[i3+1], pos[i3+2]));
+        break;
+      default:
+        // ribosomes are excluded from the nucleoid in a real cell, and it shows
+        if (sp.id === 'ribosome') {
+          do { inCapsule(pos, i3, R - 26); } while (inNuc(pos[i3], pos[i3+1], pos[i3+2]));
+        } else inCapsule(pos, i3, R - 26);
+    }
+    rad[w] = Math.max(1.2, sp.radius_nm || 2.5);
+    comp[w] = ci;
+    w++;
+  }
+}
+
+// chromosome: confined persistent random walk, 100 bp per bead, shuffled so thinning
+// samples the whole polymer rather than its first few hundred beads
+step('folding the chromosome…', 60);
+const DNA_N = 46400;
+const dna = new Float32Array(DNA_N * 3);
+{
+  let x = 0, y = 0, z = 0, dx = 1, dy = 0, dz = 0;
+  for (let i = 0; i < DNA_N; i++) {
+    const u = Math.random() * 2 - 1, th = Math.random() * 6.2832, s = Math.sqrt(1 - u * u);
+    dx = dx * .55 + s * Math.cos(th) * .45; dy = dy * .55 + s * Math.sin(th) * .45; dz = dz * .55 + u * .45;
+    const m = Math.hypot(dx, dy, dz) || 1; dx /= m; dy /= m; dz /= m;
+    x += dx * 10; y += dy * 10; z += dz * 10;
+    const f = (x*x)/(NUC.x**2) + (y*y)/(NUC.y**2) + (z*z)/(NUC.z**2);
+    if (f > 1) { const k = 1 / Math.sqrt(f); x *= k * .985; y *= k * .985; z *= k * .985; dx = -dx * .6; dy = -dy * .6; dz = -dz * .6; }
+    dna[i*3] = x; dna[i*3+1] = y; dna[i*3+2] = z;
+  }
+  for (let i = DNA_N - 1; i > 0; i--) {
+    const j = (Math.random() * (i + 1)) | 0;
+    for (let k = 0; k < 3; k++) { const t = dna[i*3+k]; dna[i*3+k] = dna[j*3+k]; dna[j*3+k] = t; }
+  }
+}
+
+// ---------------------------------------------------------------- renderer
+step('starting the renderer…', 80);
+
+const VERT = `
+precision highp float;
+in vec3 position;
+in vec3 iPos;
+in float iRadius;
+in float iComp;
+uniform mat4 modelViewMatrix, projectionMatrix;
+uniform vec3 uComp[6];
+uniform vec4 uRanges[6];
+uniform int uNRanges;
+uniform float uFixedRadius;
+out vec2 vUv;
+out vec3 vCenter, vColor;
+out float vRadius, vHi;
+void main(){
+  float r = uFixedRadius > 0.0 ? uFixedRadius : iRadius;
+  float hi = 0.0;
+  for (int i = 0; i < 6; i++) {
+    if (i >= uNRanges) break;
+    float id = float(gl_InstanceID);
+    if (id >= uRanges[i].x && id < uRanges[i].y) hi = 1.0;
+    if (id >= uRanges[i].z && id < uRanges[i].w) hi = 1.0;
+  }
+  vHi = hi;
+  vRadius = r * (hi > 0.5 ? 1.45 : 1.0);
+  int ci = int(iComp + 0.5);
+  vColor = uComp[ci];
+  vec4 cv = modelViewMatrix * vec4(iPos, 1.0);
+  vCenter = cv.xyz;
+  vUv = position.xy * 2.0;
+  cv.xy += position.xy * 2.0 * vRadius * 1.15;
+  gl_Position = projectionMatrix * cv;
+}`;
+
+const FRAG = `
+precision highp float;
+in vec2 vUv;
+in vec3 vCenter, vColor;
+in float vRadius, vHi;
+uniform mat4 projectionMatrix, uViewInv;
+uniform float uDimOthers, uClipX;
+out vec4 fragColor;
+void main(){
+  vec2 p = vUv * 1.15;
+  float d = dot(p, p);
+  if (d > 1.0) discard;
+  float z = sqrt(1.0 - d);
+  vec3 nrm = vec3(p, z);
+  vec3 pv = vCenter + nrm * vRadius;
+  vec3 world = (uViewInv * vec4(pv, 1.0)).xyz;
+  if (world.x > uClipX) discard;
+  vec4 clip = projectionMatrix * vec4(pv, 1.0);
+  gl_FragDepth = (clip.z / clip.w) * 0.5 + 0.5;
+
+  float diff = max(dot(nrm, normalize(vec3(.45,.6,.85))), 0.0) * .85
+             + max(dot(nrm, normalize(vec3(-.5,-.3,.4))), 0.0) * .25;
+  float rim = pow(1.0 - z, 3.0) * .35;
+  float dim = (uDimOthers > 0.5 && vHi < 0.5) ? 1.0 : 0.0;
+  vec3 base = mix(vColor, vec3(0.26), dim * 0.82);
+  vec3 col = base * (0.30 + diff) + rim * (1.0 - dim * 0.7);
+  if (vHi > 0.5) col += vec3(0.16, 0.14, 0.05);
+  fragColor = vec4(col, 1.0);
+}`;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0d0f12);
+const camera = new THREE.PerspectiveCamera(40, 1, 5, 40000);
+const HOME = new THREE.Vector3(1500, 820, 2050);
+camera.position.copy(HOME);
+
+const host = document.getElementById('scene');
+const renderer = new THREE.WebGLRenderer({antialias: false, powerPreference: 'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+renderer.localClippingEnabled = true;
+host.appendChild(renderer.domElement);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = .07;
+controls.minDistance = 90; controls.maxDistance = 9000;
+
+const clipPlane = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 1e6);
+const quad = new THREE.PlaneGeometry(1, 1);
+
+function cloud(positions, radii, comps, fixedRadius, compColors) {
+  const g = new THREE.InstancedBufferGeometry();
+  g.setIndex(quad.index);
+  g.setAttribute('position', quad.attributes.position);
+  g.setAttribute('iPos', new THREE.InstancedBufferAttribute(positions, 3));
+  g.setAttribute('iRadius', new THREE.InstancedBufferAttribute(radii, 1));
+  g.setAttribute('iComp', new THREE.InstancedBufferAttribute(comps, 1));
+  g.instanceCount = positions.length / 3;
+  const m = new THREE.RawShaderMaterial({
+    glslVersion: THREE.GLSL3, vertexShader: VERT, fragmentShader: FRAG,
+    uniforms: {
+      uComp: {value: compColors},
+      uRanges: {value: Array.from({length: 6}, () => new THREE.Vector4(-1,-1,-1,-1))},
+      uNRanges: {value: 0},
+      uDimOthers: {value: 0},
+      uFixedRadius: {value: fixedRadius},
+      uClipX: {value: 1e6},
+      uViewInv: {value: new THREE.Matrix4()}
+    }
+  });
+  const mesh = new THREE.Mesh(g, m);
+  mesh.frustumCulled = false;
+  scene.add(mesh);
+  return mesh;
+}
+
+const compColors = COMP_KEYS.map(k => new THREE.Color(COMPARTMENTS[k].color));
+const main = cloud(pos, rad, comp, 0, compColors);
+
+const dnaComp = new Float32Array(DNA_N).fill(COMP_KEYS.indexOf('nucleoid'));
+const dnaRad = new Float32Array(DNA_N).fill(3);
+const dnaMesh = cloud(dna, dnaRad, dnaComp, 3, compColors);
+
+function shell(r, color, opacity) {
+  const g = new THREE.CapsuleGeometry(r, L, 10, 44); g.rotateZ(Math.PI / 2);
+  const mesh = new THREE.Mesh(g, new THREE.MeshBasicMaterial({
+    color, transparent: true, opacity, fog: false,
+    side: THREE.BackSide, depthWrite: false, clippingPlanes: [clipPlane]}));
+  scene.add(mesh); return mesh;
+}
+shell(R, 0x6ad1b0, .09);
+shell(R - 16, 0x4a8fd6, .06);
+
+// ---------------------------------------------------------------- scene bridge
+// This is the window.vcell contract from engine/README.md. In the real build these
+// functions wrap viewer.html; here they drive this preview scene.
+let highlighted = [];
+
+function applyHighlight(ids) {
+  highlighted = (ids || []).filter(id => ranges.has(id)).slice(0, 12);
+  const vecs = main.material.uniforms.uRanges.value;
+  for (const v of vecs) v.set(-1, -1, -1, -1);
+  highlighted.forEach((id, i) => {
+    const slot = vecs[(i / 2) | 0];
+    const [lo, hi] = ranges.get(id);
+    if (i % 2 === 0) { slot.x = lo; slot.y = hi; } else { slot.z = lo; slot.w = hi; }
+  });
+  main.material.uniforms.uNRanges.value = Math.min(6, Math.ceil(highlighted.length / 2));
+  main.material.uniforms.uDimOthers.value = highlighted.length ? 1 : 0;
+  dnaMesh.material.uniforms.uDimOthers.value = highlighted.length ? 1 : 0;
+}
+
+const capEl = document.getElementById('caption');
+let capTimer;
+function caption(text, hold = 5200) {
+  clearTimeout(capTimer);
+  if (!text) { capEl.classList.remove('on'); return; }
+  capEl.textContent = text;
+  capEl.classList.add('on');
+  capTimer = setTimeout(() => capEl.classList.remove('on'), hold);
+}
+
+// The outer membrane is a dense opaque crust of Lpp, OmpA and OmpX - realistic, and
+// completely hiding the interior. So every interior view cuts the cell open; only the
+// envelope view keeps it whole, because there the crust IS the subject.
+const VIEWS = {
+  whole:     {t: [0,0,0],          p: [1250, 700, 1750], clip: 40},
+  nucleoid:  {t: [0,0,0],          p: [700, 400, 1000],  clip: 40},
+  midcell:   {t: [0,0,0],          p: [260, 330, 880],   clip: 20},
+  pole:      {t: [TIP*0.72,0,0],   p: [1700, 430, 950],  clip: 1e6},
+  membrane:  {t: [0,0,0],          p: [980, 820, 1150],  clip: 1e6},
+  cytoplasm: {t: [0,0,0],          p: [620, 330, 820],   clip: -120}
+};
+const DEFAULT_CLIP = 40;
+
+function setClip(x) {
+  clipPlane.constant = x;
+  main.material.uniforms.uClipX.value = x;
+  dnaMesh.material.uniforms.uClipX.value = x;
+}
+
+function focusRegion(region) {
+  const v = VIEWS[region] || VIEWS.whole;
+  controls.target.set(...v.t);
+  camera.position.set(...v.p);
+  controls.update();
+  setClip(v.clip);
+  const slider = document.getElementById('cut');
+  if (slider) slider.value = Math.round(((Math.min(v.clip, TIP) + TIP) / (2 * TIP)) * 100);
+}
+
+window.vcell = {
+  highlight: (ids, label) => { applyHighlight(ids); if (label) caption(label); },
+  clearHighlight: () => { applyHighlight([]); caption(null); },
+  focus: focusRegion,
+  listCompartment: (c, limit = 20) =>
+    species.filter(s => s.compartment === c).slice(0, limit)
+           .map(s => ({id: s.id, title: s.title, copies: s.copies})),
+  playSteps: async (cardId) => {
+    const card = CARDS[cardId];
+    if (!card || !card.scene || !card.scene.steps) return false;
+    for (const st of card.scene.steps) {
+      if (st.focus) focusRegion(st.focus);
+      applyHighlight(st.highlight);
+      caption(st.caption, 3400);
+      await new Promise(r => setTimeout(r, 3100));
+    }
+    return true;
+  }
+};
+
+// ---------------------------------------------------------------- retrieval
+const STOP = new Set('a an and are as at be by for from has have in is it its of on or that the to with this these those was were will can could which what how why when where who whom whose do does'.split(' '));
+const tok = s => (s || '').toLowerCase().match(/[a-z0-9]+/g)?.filter(t => !STOP.has(t) && t.length > 1) || [];
+
+function search(query, kind = 'any', limit = 6) {
+  const terms = tok(query);
+  if (!terms.length) return [];
+  const N = CHUNKS.length, scores = new Map();
+  for (const t of terms) {
+    const post = INVERTED[t];
+    if (!post) continue;
+    const idf = Math.log(1 + N / post.length);
+    for (const i of post) scores.set(i, (scores.get(i) || 0) + idf);
+  }
+  const out = [];
+  for (const [i, s0] of scores) {
+    const ch = CHUNKS[i];
+    if (kind !== 'any' && ch.kind !== kind) continue;
+    let s = s0;
+    if (ch.kind === 'card') {
+      s *= 2.2;
+      if ((ch.aliases || []).some(a => query.toLowerCase().includes(a.toLowerCase()))) s *= 2;
+    } else if (ch.is_assembly) s *= 1.3;
+    out.push([s, ch]);
+  }
+  out.sort((a, b) => b[0] - a[0]);
+  return out.slice(0, limit).map(([s, c]) => ({score: +s.toFixed(2), ...c}));
+}
+
+// ---------------------------------------------------------------- chat
+const logEl = document.getElementById('log');
+const qEl = document.getElementById('q');
+const sendEl = document.getElementById('send');
+
+const esc = s => String(s).replace(/[&<>"']/g, m =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+function md(t) {
+  const safe = esc(t);
+  const blocks = safe.split(/\n{2,}/).map(b => {
+    if (/^\s*[-*]\s+/m.test(b)) {
+      const items = b.split('\n').filter(l => l.trim()).map(l =>
+        '<li>' + l.replace(/^\s*[-*]\s+/, '') + '</li>').join('');
+      return '<ul>' + items + '</ul>';
+    }
+    return '<p>' + b.replace(/\n/g, '<br>') + '</p>';
+  }).join('');
+  return blocks.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+}
+
+function bubble(cls) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + cls;
+  logEl.appendChild(d);
+  logEl.scrollTop = logEl.scrollHeight;
+  return d;
+}
+
+function provenance(el, cardIds, ingIds) {
+  const bits = [];
+  for (const id of cardIds) {
+    const c = CARDS[id];
+    if (!c) continue;
+    const draft = c.review && c.review.status !== 'reviewed';
+    bits.push(`<b>${esc(c.title)}</b>` + (draft ? ' <span class="draft">· draft, not yet reviewed</span>' : ''));
+  }
+  if (ingIds.length) bits.push(`${ingIds.length} ingredient record${ingIds.length > 1 ? 's' : ''}`);
+  if (!bits.length) return;
+  const d = document.createElement('div');
+  d.className = 'src';
+  d.innerHTML = 'answered from: ' + bits.join(' · ');
+  el.appendChild(d);
+
+  if (cardIds.length) {
+    const card = CARDS[cardIds[0]];
+    if (card && card.scene && card.scene.steps) {
+      const acts = document.createElement('div');
+      acts.className = 'acts';
+      const b = document.createElement('button');
+      b.textContent = '▸ walk through it in the cell';
+      b.onclick = () => window.vcell.playSteps(card.id);
+      acts.appendChild(b);
+      for (const r of (card.related || []).slice(0, 2)) {
+        if (!CARDS[r]) continue;
+        const rb = document.createElement('button');
+        rb.textContent = CARDS[r].title;
+        rb.onclick = () => ask(CARDS[r].title);
+        acts.appendChild(rb);
+      }
+      el.appendChild(acts);
+    }
+  }
+}
+
+// --- tools handed to the model -------------------------------------------------
+const usedCards = new Set(), usedIngredients = new Set();
+
+const TOOLS = [
+  {
+    name: 'search_knowledge',
+    description: 'Search the curated corpus: four process cards plus one fact record per ingredient in the model. Always call this first.',
+    inputSchema: {type:'object', required:['query'], properties:{
+      query:{type:'string'}, kind:{enum:['card','ingredient','any']}, limit:{type:'integer'}}},
+    execute: ({query, kind = 'any', limit = 6}) =>
+      search(query, kind, Math.min(limit, 10)).map(h => ({
+        kind: h.kind, id: h.id, title: h.title, text: h.text, score: h.score
+      }))
+  },
+  {
+    name: 'get_card',
+    description: 'Fetch a full process card: summary, detail, key points, contrast with eukaryotes, sources, review status.',
+    inputSchema: {type:'object', required:['id'], properties:{id:{type:'string'}}},
+    execute: ({id}) => {
+      const c = CARDS[id];
+      if (!c) throw new Error(`no card '${id}'. Available: ${Object.keys(CARDS).join(', ')}`);
+      usedCards.add(id);
+      return {id: c.id, title: c.title, summary: c.summary, detail: c.detail,
+              key_points: c.key_points, contrast: c.contrast, ingredients: c.ingredients,
+              has_steps: !!(c.scene && c.scene.steps), related: c.related,
+              review_status: c.review?.status, sources: (c.sources || []).map(s => s.label)};
+    }
+  },
+  {
+    name: 'get_ingredient',
+    description: "Fetch one molecule's record by ingredient id (a gene like 'ftsZ', or an assembly like 'ribosome', 'rnap', 'gyrase', 'ef_tu', 'hu').",
+    inputSchema: {type:'object', required:['id'], properties:{id:{type:'string'}}},
+    execute: ({id}) => {
+      const c = BY_ID.get(id);
+      if (!c) throw new Error(`no ingredient '${id}'`);
+      usedIngredients.add(id);
+      return {id: c.id, name: c.title, compartment: c.compartment,
+              copies_per_cell: c.copies, radius_nm: c.radius_nm,
+              is_assembly: c.is_assembly, facts: c.text};
+    }
+  },
+  {
+    name: 'highlight',
+    description: 'Light up these molecules in the 3D cell and dim the rest. Call whenever you name molecules.',
+    inputSchema: {type:'object', required:['ids'], properties:{
+      ids:{type:'array', items:{type:'string'}}, label:{type:'string'}}},
+    execute: ({ids, label}) => {
+      const known = (ids || []).filter(i => ranges.has(i));
+      window.vcell.highlight(known, label);
+      return {highlighted: known, not_in_model: (ids || []).filter(i => !ranges.has(i))};
+    }
+  },
+  {
+    name: 'focus',
+    description: 'Move the camera. Regions: whole, midcell, nucleoid, pole, membrane, cytoplasm.',
+    inputSchema: {type:'object', required:['region'], properties:{region:{type:'string'}}},
+    execute: ({region}) => { window.vcell.focus(region); return {focused: region}; }
+  },
+  {
+    name: 'play_steps',
+    description: "Run a card's scripted walkthrough in the viewer. Prefer this over highlight when the card has steps.",
+    inputSchema: {type:'object', required:['card_id'], properties:{card_id:{type:'string'}}},
+    execute: ({card_id}) => { window.vcell.playSteps(card_id); return {playing: card_id}; }
+  },
+  {
+    name: 'list_compartment',
+    description: 'List molecules in one compartment, most abundant first.',
+    inputSchema: {type:'object', required:['compartment'], properties:{
+      compartment:{type:'string'}, limit:{type:'integer'}}},
+    execute: ({compartment, limit = 15}) => window.vcell.listCompartment(compartment, limit)
+  }
+];
+
+const SYSTEM = `You explain how an E. coli cell works to learners, using a 3D model of the cell that you can drive.
+
+Rules you follow without exception:
+1. Answer only from what the tools return. If they return nothing that covers the question, say plainly that this model does not cover it yet, and offer the nearest thing it does. Never fill a gap from memory.
+2. When a process card covers the question, use it, and call play_steps (or highlight) so the learner sees it in the cell as you explain.
+3. If a card's review_status is not "reviewed", end with one short sentence saying the explanation has not yet been checked by a specialist.
+4. Many learners arrive with eukaryotic assumptions - nucleosomes, mitosis, splicing, a nucleus. Do not refuse those. Use the card's contrast section: say what E. coli does not have, then show what it uses instead.
+5. Copy numbers, masses and radii from get_ingredient are real measured or deposited values. Quote them with units. Never invent a number a tool did not give you.
+6. A few short paragraphs. You are speaking to someone looking at a cell, not reading a review article. Use **bold** for emphasis and - for bullets.`;
+
+let sampler = null, history = [];
+try {
+  window.claude?.use?.('sample')?.then?.(s => { sampler = s; })?.catch?.(() => {});
+} catch (e) { /* capability not served here; the page falls back */ }
+
+function fallbackAnswer(hits) {
+  const card = hits.find(h => h.kind === 'card');
+  if (!card) {
+    const ing = hits.filter(h => h.kind === 'ingredient').slice(0, 4);
+    if (!ing.length) return {text: "I couldn't find anything in the model about that.", cards: [], ings: []};
+    return {text: ing.map(i => '- ' + i.text).join('\n'), cards: [], ings: ing.map(i => i.id)};
+  }
+  const c = CARDS[card.id];
+  let t = c.summary + '\n\n' + c.key_points.map(k => '- ' + k).join('\n');
+  if (c.contrast && c.contrast.explanation) t += '\n\n**Compared with eukaryotes.** ' + c.contrast.explanation;
+  return {text: t, cards: [c.id], ings: []};
+}
+
+async function ask(question) {
+  question = (question || '').trim();
+  if (!question) return;
+  qEl.value = '';
+  sendEl.disabled = true;
+  bubble('me').textContent = question;
+
+  usedCards.clear(); usedIngredients.clear();
+  const el = bubble('ai');
+  el.innerHTML = '<p style="color:var(--fg3)">Thinking…</p>';
+
+  const hits = search(question, 'any', 6);
+  const top = hits.find(h => h.kind === 'card');
+  if (top) window.vcell.highlight((CARDS[top.id]?.scene?.highlight) || [], CARDS[top.id]?.title);
+
+  try {
+    if (!sampler) {
+      const fb = fallbackAnswer(hits);
+      el.innerHTML = md(fb.text);
+      const warn = document.createElement('div');
+      warn.className = 'note';
+      warn.style.marginTop = '9px';
+      warn.textContent = 'Claude is not available to this page right now, so this is the card read out directly rather than an answer written for your question. The retrieval, the card routing and the 3D scene control are all live.';
+      el.appendChild(warn);
+      provenance(el, fb.cards, fb.ings);
+      return;
+    }
+
+    history.push({role: 'user', content: question});
+    const input = [
+      {role: 'user', content: SYSTEM + '\n\n---\n\nLearner asks: ' + question}
+    ];
+    for (let i = Math.max(0, history.length - 7); i < history.length - 1; i++) input.unshift(history[i]);
+
+    let acc = '';
+    const res = await sampler(input, {
+      tools: TOOLS,
+      modelTier: 'default',
+      onText: ({text}) => { acc = text; el.innerHTML = md(text); logEl.scrollTop = logEl.scrollHeight; }
+    });
+    acc = res.text || acc;
+    el.innerHTML = md(acc);
+    history.push({role: 'assistant', content: acc});
+    provenance(el, [...usedCards], [...usedIngredients]);
+  } catch (e) {
+    const fb = fallbackAnswer(hits);
+    el.innerHTML = md(fb.text);
+    const warn = document.createElement('div');
+    warn.className = 'note';
+    warn.style.marginTop = '9px';
+    warn.textContent = (e && e.code === 'rate_limited')
+      ? 'Rate limited, so this is the card read out directly. Try again in a moment.'
+      : 'Could not reach Claude from this page, so this is the card read out directly. Retrieval and scene control are still live.';
+    el.appendChild(warn);
+    provenance(el, fb.cards, fb.ings);
+  } finally {
+    sendEl.disabled = false;
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+}
+
+sendEl.onclick = () => ask(qEl.value);
+qEl.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(qEl.value); } };
+
+const CHIPS = ['How does the cell divide?', 'What is a nucleosome?', 'How is the DNA copied?',
+               'What does EF-Tu do?', "What's in the periplasm?", 'How many ribosomes are there?'];
+const chipsEl = document.getElementById('chips');
+for (const c of CHIPS) {
+  const b = document.createElement('button');
+  b.textContent = c;
+  b.onclick = () => ask(c);
+  chipsEl.appendChild(b);
+}
+
+// ---------------------------------------------------------------- hud
+const legendRows = document.getElementById('legendrows');
+for (const k of COMP_KEYS) {
+  const d = document.createElement('div');
+  d.className = 'lrow';
+  const sw = document.createElement('span');
+  sw.className = 'sw';
+  sw.style.background = '#' + COMPARTMENTS[k].color.toString(16).padStart(6, '0');
+  d.appendChild(sw);
+  d.appendChild(document.createTextNode(COMPARTMENTS[k].label));
+  legendRows.appendChild(d);
+}
+document.querySelectorAll('#ctrls button[data-f]').forEach(b =>
+  b.onclick = () => window.vcell.focus(b.dataset.f));
+document.getElementById('clearhl').onclick = () => window.vcell.clearHighlight();
+document.getElementById('cut').oninput = e =>
+  setClip(-TIP + (e.target.value / 100) * (2 * TIP));
+setClip(DEFAULT_CLIP);
+
+document.getElementById('stats').textContent =
+  `${(totalCopies/1e6).toFixed(1)} M molecules in the cell · ${n.toLocaleString()} drawn · `
+  + `${species.length.toLocaleString()} species · ${DNA_N.toLocaleString()} DNA beads`;
+
+// ---------------------------------------------------------------- loop
+function resize() {
+  const w = host.clientWidth, h = host.clientHeight;
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+  renderer.setSize(w, h);
+}
+addEventListener('resize', resize);
+resize();
+
+function tick() {
+  requestAnimationFrame(tick);
+  controls.update();
+  main.material.uniforms.uViewInv.value.copy(camera.matrixWorld);
+  dnaMesh.material.uniforms.uViewInv.value.copy(camera.matrixWorld);
+  renderer.render(scene, camera);
+}
+step('ready', 100);
+boot.remove();
+
+const intro = bubble('ai');
+intro.innerHTML = md("Ask me how something in this cell works. Every molecule you see is placed from the real model: **6.7 million molecules**, **3,494 species**, with measured copy numbers and real radii.\n\nI answer only from four process cards and the ingredient records — if something isn't in there, I'll say so rather than guess.");
+const n2 = document.createElement('div');
+n2.className = 'note';
+n2.style.marginTop = '9px';
+n2.textContent = 'Preview build. The four cards were drafted by Claude and have not been checked against their sources yet, so treat the biology as provisional.';
+intro.appendChild(n2);
+
+tick();
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "id": "binary-fission",
+  "title": "How E. coli divides",
+  "aliases": [
+    "how does the cell divide",
+    "cell division",
+    "binary fission",
+    "cytokinesis",
+    "septum",
+    "Z ring",
+    "divisome",
+    "mitosis",
+    "how do bacteria reproduce",
+    "how does E. coli make two cells"
+  ],
+  "level": "intro",
+  "summary": "E. coli divides by binary fission: it grows, copies its single circular chromosome, moves the two copies apart, and then builds a wall straight across the middle. The machine that does the building is a ring of FtsZ, a protein related to the tubulin that makes eukaryotic microtubules. The ring assembles on the inner face of the inner membrane at midcell, recruits about a dozen other proteins, and guides the synthesis of new cell wall inward until the cell is pinched into two.",
+  "detail": "**Where the ring goes.** Two systems decide on midcell. The Min system (MinC, MinD, MinE) oscillates from pole to pole every minute or so; MinC inhibits FtsZ assembly wherever it is, and because the oscillation spends least time at the centre, the time-averaged inhibition is lowest there. Nucleoid occlusion does the other half: SlmA, bound to sites spread over the chromosome, blocks FtsZ polymerisation over the DNA, so the ring cannot form on top of an unsegregated nucleoid.\n\n**Building the ring.** FtsZ polymerises into short filaments that are tethered to the membrane by FtsA and ZipA. The filaments do not contract like a muscle — they *treadmill*, adding subunits at one end and losing them at the other, so the pattern of filaments rotates around the ring. Treadmilling distributes the wall-building enzymes around the circumference.\n\n**Building the wall.** FtsK, FtsQ, FtsL, FtsB, FtsW and FtsI (also called PBP3) join in a roughly fixed order to make the divisome. FtsW and FtsI synthesise septal peptidoglycan. FtsK also pumps any chromosomal DNA still caught in the closing septum out of the way, reading directional sequences in the DNA to know which way to push.\n\n**Splitting.** The new wall is shared between the two daughters until amidases — AmiA, AmiB and AmiC, switched on by EnvC and NlpD — cut it down the middle, and the daughters separate.\n\n**Timing.** At fast growth E. coli divides every 20 minutes or so, which is faster than it can copy its own chromosome. It manages this by starting the next round of replication before the current one finishes, so a fast-growing cell contains several partially copied chromosomes at once.",
+  "key_points": [
+    "The division machine is a ring of FtsZ, a tubulin relative, on the inside of the inner membrane",
+    "FtsZ filaments treadmill around the ring rather than contracting",
+    "Min oscillation and nucleoid occlusion together place the ring at midcell",
+    "FtsI and FtsW build the new wall; amidases then cut it to separate the daughters",
+    "There is no spindle, no centrosome and no mitosis — the chromosome is moved by other means"
+  ],
+  "ingredients": [
+    "ftsZ", "ftsA", "zipA", "ftsK", "ftsQ", "ftsL", "ftsN", "ftsI",
+    "minC", "minD", "minE", "slmA", "matP", "zapA", "amiC", "envC"
+  ],
+  "scene": {
+    "focus": "midcell",
+    "highlight": ["ftsZ", "ftsA", "zipA"],
+    "layers": { "membranes": true, "dna": true },
+    "steps": [
+      {
+        "caption": "Min proteins oscillate pole to pole, leaving midcell as the only place FtsZ can assemble.",
+        "highlight": ["minC", "minD", "minE"],
+        "focus": "whole"
+      },
+      {
+        "caption": "SlmA keeps the ring off the chromosome until the two copies have moved apart.",
+        "highlight": ["slmA", "matP"],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "FtsZ polymerises into a ring at midcell, tethered to the membrane by FtsA and ZipA.",
+        "highlight": ["ftsZ", "ftsA", "zipA"],
+        "focus": "midcell"
+      },
+      {
+        "caption": "The divisome assembles around it and FtsI builds new wall inward.",
+        "highlight": ["ftsK", "ftsQ", "ftsL", "ftsN", "ftsI"],
+        "focus": "midcell"
+      },
+      {
+        "caption": "Amidases cut the shared wall and the daughter cells separate.",
+        "highlight": ["amiC", "envC"],
+        "focus": "midcell"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": ["mitosis", "mitotic spindle", "centrosome", "kinetochore", "nuclear envelope breakdown"],
+    "explanation": "If you learned cell division from a eukaryotic textbook, almost none of that apparatus is here. E. coli has no nucleus to break down, no spindle and no centrosomes. Chromosome copies are moved apart by a combination of the replication machinery itself, entropic demixing of the two daughter chromosomes, and MukBEF; the Z ring handles only the pinching. The one deep connection is FtsZ itself, which is structurally homologous to tubulin — the same ancient protein fold doing a different job."
+  },
+  "related": ["dna-replication", "nucleoid-organization"],
+  "sources": [
+    { "label": "Bi & Lutkenhaus 1991, FtsZ ring structure associated with division in Escherichia coli, Nature 354:161", "doi": "10.1038/354161a0" },
+    { "label": "Bisson-Filho et al. 2017, Treadmilling by FtsZ filaments drives peptidoglycan synthesis and bacterial cell division, Science 355:739", "doi": "10.1126/science.aak9973" },
+    { "label": "Du & Lutkenhaus 2017, Assembly and activation of the Escherichia coli divisome, Trends in Microbiology 25:781", "doi": "10.1016/j.tim.2017.04.008" },
+    { "label": "EcoCyc: cell division", "url": "https://ecocyc.org" }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge and not yet checked against the cited sources. Verify the divisome assembly order and the Min/SlmA description before this is shown to learners."
+  }
+}

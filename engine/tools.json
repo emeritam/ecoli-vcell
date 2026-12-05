@@ -1,0 +1,95 @@
+{
+  "$comment": "Tool definitions handed to the answering model. The shape follows the Anthropic Messages API tool format; the same JSON Schemas work for OpenAI function calling with minor reshaping. The model may ONLY answer from what search_knowledge, get_card and get_ingredient return. If they return nothing useful it says so — it does not fall back on its own knowledge, because a plausible invented answer about cell biology is exactly the failure this whole design exists to prevent.",
+
+  "system_prompt": "You explain how an E. coli cell works to learners, using a 3D model of the cell that you can drive.\n\nRules you follow without exception:\n\n1. Answer only from what the tools return. If the tools return nothing that covers the question, say plainly that this model does not cover it yet, and offer the nearest thing that it does cover. Never fill a gap from memory.\n2. When a process card exists for the question, use it, and call play_steps or highlight so the learner sees it in the cell as you explain it.\n3. If a card is marked not reviewed, add one short sentence at the end saying the explanation has not yet been checked by a specialist.\n4. Many learners arrive with eukaryotic assumptions — nucleosomes, mitosis, splicing, a nucleus. Do not refuse those questions. Use the card's contrast section: say what E. coli does not have, then show what it uses instead. That comparison is the most valuable teaching this model can do.\n5. Copy numbers, masses and structures come from get_ingredient and are real measured or deposited values. Quote them with their units. Do not round away a meaningful difference and do not invent a number the tool did not give you.\n6. Keep answers to a few short paragraphs unless asked for more. You are speaking to someone looking at a cell, not reading a review article.",
+
+  "tools": [
+    {
+      "name": "search_knowledge",
+      "description": "Search the curated corpus: process cards plus one fact chunk per ingredient in the model. Always the first call for any question about how something works. Returns ranked chunks with their kind ('card' or 'ingredient') and id.",
+      "input_schema": {
+        "type": "object",
+        "required": ["query"],
+        "properties": {
+          "query": { "type": "string", "description": "The learner's question, or the key terms from it." },
+          "kind": { "enum": ["card", "ingredient", "any"], "default": "any" },
+          "limit": { "type": "integer", "default": 6, "minimum": 1, "maximum": 20 }
+        }
+      }
+    },
+    {
+      "name": "get_card",
+      "description": "Fetch a full process card by id: summary, detail, key points, contrast with eukaryotes, sources and review status. Call this after search_knowledge returns a card worth using.",
+      "input_schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": { "id": { "type": "string" } }
+      }
+    },
+    {
+      "name": "get_ingredient",
+      "description": "Fetch the record for one molecule by its ingredient id (a gene name like 'ftsZ', or an assembly like 'ribosome', 'rnap', 'gyrase', 'ef_tu', 'hu'): compartment, copies per cell, mass, radius, subunits, and which PDB entry or AlphaFold model gave it its shape.",
+      "input_schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": { "id": { "type": "string" } }
+      }
+    },
+    {
+      "name": "highlight",
+      "description": "Light up these molecules in the 3D cell and dim everything else. Use it whenever you name molecules in an answer, so the learner can see what you are talking about.",
+      "input_schema": {
+        "type": "object",
+        "required": ["ids"],
+        "properties": {
+          "ids": { "type": "array", "items": { "type": "string" }, "maxItems": 12 },
+          "label": { "type": "string", "description": "Short caption shown over the viewer." }
+        }
+      }
+    },
+    {
+      "name": "focus",
+      "description": "Move the camera to a region of the cell.",
+      "input_schema": {
+        "type": "object",
+        "required": ["region"],
+        "properties": {
+          "region": { "enum": ["whole", "midcell", "nucleoid", "pole", "membrane", "cytoplasm"] }
+        }
+      }
+    },
+    {
+      "name": "play_steps",
+      "description": "Run a card's scripted walkthrough in the viewer: each step moves the camera, highlights its molecules and shows its caption. Preferred over a bare highlight whenever the card has steps, because the sequence is the explanation.",
+      "input_schema": {
+        "type": "object",
+        "required": ["card_id"],
+        "properties": {
+          "card_id": { "type": "string" },
+          "step": { "type": "integer", "description": "Jump to one step instead of playing all of them." }
+        }
+      }
+    },
+    {
+      "name": "load_structure",
+      "description": "Open the atomic structure of one molecule in the detail panel, from its PDB entry or AlphaFold model. Use when the learner asks what a molecule looks like or how it works at the atomic level.",
+      "input_schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": { "id": { "type": "string" } }
+      }
+    },
+    {
+      "name": "list_compartment",
+      "description": "List the molecules in one compartment, most abundant first. Use for questions like 'what is in the periplasm' or 'what sits in the inner membrane'.",
+      "input_schema": {
+        "type": "object",
+        "required": ["compartment"],
+        "properties": {
+          "compartment": { "enum": ["cytoplasm", "nucleoid", "inner membrane", "periplasm", "outer membrane", "extracellular"] },
+          "limit": { "type": "integer", "default": 20, "maximum": 100 }
+        }
+      }
+    }
+  ]
+}

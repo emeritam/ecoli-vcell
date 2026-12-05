@@ -1,0 +1,59 @@
+{
+  "id": "dna-replication",
+  "title": "Copying the chromosome",
+  "aliases": [
+    "DNA replication",
+    "how is DNA copied",
+    "replication fork",
+    "origin of replication",
+    "oriC",
+    "Okazaki fragments",
+    "DNA polymerase",
+    "semiconservative replication",
+    "S phase"
+  ],
+  "level": "intro",
+  "summary": "Replication starts at a single site on the circular chromosome called oriC and runs in both directions at once, so two forks travel around the circle in opposite ways and meet roughly opposite the start. Each fork copies about a thousand bases per second, and going all the way round takes about 40 minutes. A fast-growing cell divides faster than that, so it starts the next round before the previous one has finished and ends up with several partly copied chromosomes at the same time.",
+  "detail": "**Starting.** DnaA bound to ATP accumulates at oriC and pries the double helix apart at an AT-rich stretch. DnaC loads the DnaB helicase onto each of the two exposed strands, pointing in opposite directions. Once replication has started, SeqA binds the newly made, still hemimethylated oriC and keeps it from firing again too soon.\n\n**Running.** DnaB unwinds the helix. DnaG primase lays down short RNA primers. DNA polymerase III holoenzyme does the actual synthesis: DnaE is the polymerase subunit, DnaQ proofreads, and the DnaN beta clamp is a ring that encircles the DNA and slides along it, which is what makes the enzyme so fast and so processive. SSB coats the single-stranded DNA behind the helicase to stop it folding back on itself.\n\n**Two strands, two problems.** Polymerases only build in one direction, so one strand is copied continuously and the other in short pieces — Okazaki fragments, around 1 to 2 kilobases in bacteria. DNA polymerase I, encoded by polA, removes each RNA primer and fills the gap, and DNA ligase seals the nick.\n\n**Topology.** Unwinding a closed circle overwinds the DNA ahead of the fork. DNA gyrase removes that strain by introducing negative supercoils. When the two forks meet, the daughter chromosomes end up interlinked, and topoisomerase IV (ParC and ParE) unlinks them so they can be pulled apart.\n\n**Finishing.** The forks converge in a terminus region where Tus protein bound to ter sites lets a fork in but not out, so replication stops there rather than running on.",
+  "key_points": [
+    "One origin, two forks, bidirectional around a circular chromosome",
+    "About 1,000 bases per second per fork; around 40 minutes for the whole genome",
+    "The beta sliding clamp is what makes Pol III fast and processive",
+    "Lagging strand is built as Okazaki fragments, then Pol I and ligase tidy the joins",
+    "Gyrase handles the supercoiling ahead; topoisomerase IV unlinks the finished copies",
+    "At fast growth, new rounds start before the old ones finish — multifork replication"
+  ],
+  "ingredients": [
+    "dnaA", "dnaB", "dnaC", "dnaG", "dnaE", "dnaQ", "dnaN", "holA",
+    "ssb", "polA", "ligA", "gyrase", "topA", "parC", "parE", "seqA", "rep", "mukBEF"
+  ],
+  "scene": {
+    "focus": "nucleoid",
+    "highlight": ["dnaB", "dnaE", "dnaN", "ssb"],
+    "layers": { "dna": true, "membranes": false },
+    "steps": [
+      { "caption": "DnaA opens the helix at oriC and DnaC loads the helicase.", "highlight": ["dnaA", "dnaC", "dnaB"], "focus": "nucleoid" },
+      { "caption": "DnaB unwinds; SSB holds the single strands open; primase lays RNA primers.", "highlight": ["dnaB", "ssb", "dnaG"] },
+      { "caption": "Pol III, held on by the beta clamp, copies both strands.", "highlight": ["dnaE", "dnaQ", "dnaN", "holA"] },
+      { "caption": "Pol I removes the primers and ligase seals the nicks.", "highlight": ["polA", "ligA"] },
+      { "caption": "Gyrase relieves the strain ahead; topoisomerase IV unlinks the two finished copies.", "highlight": ["gyrase", "parC", "parE"] }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": ["S phase", "multiple origins per chromosome", "telomerase", "nuclear envelope", "licensing by MCM"],
+    "explanation": "A eukaryotic chromosome is linear, fires from many origins, is copied only during S phase, and needs telomerase to maintain its ends. E. coli's chromosome is circular with one origin, has no ends to maintain, and does not confine replication to a phase of the cycle at all — at fast growth it is replicating essentially continuously."
+  },
+  "related": ["nucleoid-organization", "binary-fission", "transcription-translation"],
+  "sources": [
+    { "label": "Kornberg & Baker, DNA Replication, 2nd ed., University Science Books", "url": "https://uscibooks.aip.org" },
+    { "label": "Reyes-Lamothe et al. 2010, Stoichiometry and architecture of active DNA replication machinery in Escherichia coli, Science 328:498", "doi": "10.1126/science.1185757" },
+    { "label": "Fossum et al. 2007, Organization of sister origins and replisomes for multifork replication in Escherichia coli, EMBO J 26:4514", "doi": "10.1038/sj.emboj.7601871" },
+    { "label": "EcoCyc: DNA replication", "url": "https://ecocyc.org" }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the fork rate, Okazaki fragment length and the Tus/ter description before use."
+  }
+}

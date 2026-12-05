@@ -1,0 +1,62 @@
+{
+  "id": "transcription-translation",
+  "title": "Reading genes: transcription and translation",
+  "aliases": [
+    "transcription",
+    "translation",
+    "protein synthesis",
+    "how are proteins made",
+    "RNA polymerase",
+    "ribosome",
+    "mRNA",
+    "central dogma",
+    "gene expression",
+    "how does the cell read DNA",
+    "splicing",
+    "mRNA processing"
+  ],
+  "level": "intro",
+  "summary": "A gene is read into RNA by RNA polymerase, and that RNA is read into protein by ribosomes. In E. coli these two steps happen in the same space at the same time: there is no nucleus separating them, so ribosomes latch onto an mRNA and begin making protein while RNA polymerase is still transcribing the far end of it. That coupling is one of the biggest practical differences between a bacterium and a eukaryotic cell, and it is why this model shows ribosomes crowded right up against the edge of the nucleoid.",
+  "detail": "**Transcription.** The core RNA polymerase is five subunits, two alpha plus beta, beta-prime and omega. On its own it cannot find a gene; it needs a sigma factor, which recognises the promoter. Sigma-70 handles everyday housekeeping genes, and the cell swaps in alternative sigmas to switch whole programmes on — sigma-38 for stationary phase and general stress, sigma-32 for heat shock, sigma-54 for nitrogen. After the polymerase opens the DNA and gets going it releases sigma and elongates at roughly 40 to 80 nucleotides per second. NusA and NusG travel with it. Transcription stops either at a hairpin in the RNA that destabilises the complex, or when the Rho helicase catches up along the RNA and pulls the polymerase off.\n\n**Translation.** The 70S ribosome is two subunits: 30S, which holds the 16S ribosomal RNA and about 21 proteins, and 50S, with the 23S and 5S RNAs and about 31 proteins. The 30S finds the start of a message by base-pairing a short sequence in the mRNA, the Shine-Dalgarno sequence, with the end of its own 16S RNA. Initiation factors position a special formyl-methionine tRNA, the 50S joins, and elongation begins.\n\nEach cycle: EF-Tu delivers an aminoacyl-tRNA and checks it against the codon; the peptide bond is then formed by the 23S ribosomal RNA itself, not by any protein — the ribosome is a ribozyme; EF-G then pushes the ribosome one codon along. This runs at roughly 15 to 20 amino acids per second. At a stop codon, release factors RF1 or RF2 cut the finished protein loose, and RRF with EF-G takes the ribosome apart for reuse.\n\n**Why they are coupled.** Because there is no nuclear membrane, several ribosomes typically load onto one mRNA to form a polysome while that mRNA is still being transcribed. Bacterial mRNAs are also short-lived, with half-lives of only a few minutes, so expression can be changed quickly.",
+  "key_points": [
+    "Core RNA polymerase plus a sigma factor finds the promoter; swapping sigmas switches whole programmes",
+    "Transcription runs at about 40 to 80 nucleotides per second; translation at about 15 to 20 amino acids per second",
+    "The peptide bond is formed by ribosomal RNA, so the ribosome is a ribozyme",
+    "EF-Tu delivers tRNAs and EF-G translocates; both are among the most abundant proteins in the cell",
+    "Transcription and translation are coupled — no nucleus separates them",
+    "Bacterial mRNA lives only minutes, so the cell can change its mind quickly"
+  ],
+  "ingredients": [
+    "rnap", "nusA", "nusG", "rho", "greA", "ribosome", "ef_tu", "fusA", "tsf",
+    "infA", "infB", "infC", "prfA", "prfB", "frr", "pheRS", "crp", "lrp", "fis"
+  ],
+  "scene": {
+    "focus": "cytoplasm",
+    "highlight": ["rnap", "ribosome", "ef_tu"],
+    "layers": { "dna": true, "ribosomes": true },
+    "steps": [
+      { "caption": "RNA polymerase, guided by a sigma factor, finds a promoter on the chromosome.", "highlight": ["rnap"], "focus": "nucleoid" },
+      { "caption": "It elongates, with NusA and NusG riding along.", "highlight": ["rnap", "nusA", "nusG"], "focus": "nucleoid" },
+      { "caption": "Ribosomes load on the new mRNA before it is finished.", "highlight": ["ribosome", "infB"], "focus": "cytoplasm" },
+      { "caption": "EF-Tu brings in each tRNA; EF-G moves the ribosome one codon on.", "highlight": ["ef_tu", "fusA"], "focus": "cytoplasm" },
+      { "caption": "Release factors free the finished protein and the ribosome is recycled.", "highlight": ["prfA", "prfB", "frr"], "focus": "cytoplasm" }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": ["nucleus", "mRNA splicing", "introns", "5' cap", "poly-A tail", "nuclear export", "spliceosome"],
+    "explanation": "A eukaryotic mRNA is capped, spliced to remove introns, given a poly-A tail and exported from the nucleus before any ribosome sees it. E. coli does none of this. Its protein-coding genes have no introns, its messages are translated as they are made, and a bacterial mRNA is typically polycistronic — one message encoding several proteins of the same pathway, read from one promoter as an operon. The lac operon is the classic example."
+  },
+  "related": ["nucleoid-organization", "dna-replication"],
+  "sources": [
+    { "label": "Browning & Busby 2016, Local and global regulation of transcription initiation in bacteria, Nat Rev Microbiol 14:638", "doi": "10.1038/nrmicro.2016.103" },
+    { "label": "Rodnina 2018, Translation in prokaryotes, Cold Spring Harb Perspect Biol 10:a032664", "doi": "10.1101/cshperspect.a032664" },
+    { "label": "Nissen et al. 2000, The structural basis of ribosome activity in peptide bond synthesis, Science 289:920", "doi": "10.1126/science.289.5481.920" },
+    { "label": "Li et al. 2014, Quantifying absolute protein synthesis rates, Cell 157:624", "doi": "10.1016/j.cell.2014.02.033" }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Elongation rates and subunit protein counts are the claims most worth checking. Consider splitting into two cards once there are enough of them."
+  }
+}

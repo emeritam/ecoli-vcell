@@ -1,0 +1,55 @@
+{
+  "id": "nucleoid-organization",
+  "title": "The chromosome and how it is packed",
+  "aliases": [
+    "what is the DNA",
+    "where is the DNA",
+    "nucleoid",
+    "chromosome",
+    "nucleosome",
+    "histones",
+    "chromatin",
+    "how is DNA packaged",
+    "DNA packing",
+    "supercoiling",
+    "is there a nucleus",
+    "karyotype",
+    "how many chromosomes"
+  ],
+  "level": "intro",
+  "summary": "E. coli carries one circular chromosome of about 4.64 million base pairs. Stretched out it would be roughly 1.5 mm long, around a thousand times the length of the cell, so it has to be compacted about a thousand-fold to fit. It is not wound onto histones and there are no nucleosomes. Instead it is supercoiled, bent and bridged by a set of abundant nucleoid-associated proteins, organised into large domains, and squeezed by the crowding of everything else in the cytoplasm. The result is the nucleoid: a dense, irregular mass filling the middle of the cell with no membrane around it.",
+  "detail": "**Supercoiling.** The circular chromosome is held underwound. DNA gyrase introduces negative supercoils using ATP, and topoisomerase I removes them; the balance between the two sets the level of supercoiling, which in turn affects how easily genes can be transcribed. Supercoiling is not uniform — the chromosome is divided into roughly 400 topological domains of tens of kilobases, so a nick in one domain does not relax the whole genome.\n\n**Nucleoid-associated proteins.** These are the bacterial counterpart to histones in function, though not in structure or mechanism.\n\n- **HU** is the most abundant and binds without sequence specificity, bending DNA sharply wherever it lands.\n- **IHF** binds specific sites and bends the DNA by about 160 degrees, acting as an architectural hinge.\n- **H-NS** binds AT-rich DNA and bridges distant segments together, silencing much of the DNA the cell has picked up horizontally.\n- **Fis** is extremely abundant in fast exponential growth and both bends DNA and regulates transcription.\n- **Dps** takes over in stationary phase, co-crystallising with the DNA into an ordered, protective array.\n\n**Large-scale organisation.** The chromosome is divided into four structured macrodomains (Ori, Ter, Left, Right) and two less structured regions. MatP binds matS sites throughout the Ter macrodomain and holds it together at midcell. MukBEF, a bacterial SMC complex related to eukaryotic condensin, juxtaposes distant parts of the chromosome and helps separate the two copies after replication.\n\n**Crowding.** The cytoplasm is around 20 to 30 percent macromolecule by volume. That crowding alone drives the DNA and the ribosomes to demix — which is why the nucleoid in this model is visibly depleted of ribosomes, and why ribosomes pile up around its edge and at the poles.",
+  "key_points": [
+    "One circular chromosome, about 4.64 Mbp, roughly 1.5 mm of DNA in a cell about 2 µm long",
+    "No nucleus, no nuclear envelope, no histones and no nucleosomes",
+    "Compaction comes from supercoiling, nucleoid-associated proteins, macrodomains and crowding",
+    "HU, IHF, H-NS, Fis and Dps are the main architectural proteins, each bending or bridging differently",
+    "The nucleoid is ribosome-depleted, which is visible in this model",
+    "Transcription and translation happen in the same space — a ribosome can start on an mRNA still being made"
+  ],
+  "ingredients": [
+    "hu", "ihf", "hns", "stpA", "fis", "dps", "matP", "mukBEF", "gyrase", "topA", "seqA", "ssb"
+  ],
+  "scene": {
+    "focus": "nucleoid",
+    "highlight": ["hu", "ihf", "hns", "fis", "dps"],
+    "layers": { "dna": true, "ribosomes": true, "membranes": false }
+  },
+  "contrast": {
+    "not_in_ecoli": ["nucleosome", "histone octamer", "chromatin", "nucleus", "nuclear pore", "heterochromatin", "centromere", "telomere"],
+    "explanation": "Nucleosomes are a eukaryotic solution: 147 base pairs wrapped about 1.7 times around an octamer of histones H2A, H2B, H3 and H4, repeated into chromatin inside a membrane-bound nucleus. E. coli has none of that. It is worth knowing that the split is not simply bacteria-versus-everyone: archaea do have histones and wrap their DNA on them, which is one of the reasons eukaryotes are thought to have arisen from within the archaea. A circular chromosome also has no ends, so E. coli needs no telomeres, and it segregates without centromeres."
+  },
+  "related": ["dna-replication", "transcription-translation", "binary-fission"],
+  "sources": [
+    { "label": "Blattner et al. 1997, The complete genome sequence of Escherichia coli K-12, Science 277:1453", "doi": "10.1126/science.277.5331.1453" },
+    { "label": "Dillon & Dorman 2010, Bacterial nucleoid-associated proteins, nucleoid structure and gene expression, Nat Rev Microbiol 8:185", "doi": "10.1038/nrmicro2261" },
+    { "label": "Lioy et al. 2018, Multiscale structuring of the E. coli chromosome by nucleoid-associated and condensin proteins, Cell 172:771", "doi": "10.1016/j.cell.2017.12.027" },
+    { "label": "Valens et al. 2004, Macrodomain organization of the Escherichia coli chromosome, EMBO J 23:4330", "doi": "10.1038/sj.emboj.7600434" }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. The ~400 topological domains figure and the macrodomain description are the two claims most worth checking against Lioy 2018 and Valens 2004 before use."
+  }
+}
