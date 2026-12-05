@@ -95,8 +95,25 @@ jobs:
             --json /tmp/report.json
           cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
 
+      # A run with `top` set is a TEST: it builds a deliberately partial cell. Committing
+      # that would replace the real 3,494-ingredient bundle with a truncated one and
+      # quietly break the site. Only a full run may ever write to the repository.
+      - name: Refuse to commit a partial build
+        if: inputs.top != '' && inputs.top != '0'
+        run: |
+          {
+            echo ""
+            echo "### Test run - nothing committed"
+            echo ""
+            echo "\`top\` was set to \`${{ inputs.top }}\`, so this build covers only part of the"
+            echo "proteome. Partial builds are never committed, with or without \`force_commit\`."
+            echo "Re-run with \`top: 0\` to produce a bundle that can be committed."
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Commit the rebuilt cell
-        if: steps.report.outputs.changed == 'true' || inputs.force_commit
+        if: >-
+          (steps.report.outputs.changed == 'true' || inputs.force_commit)
+          && (inputs.top == '' || inputs.top == '0')
         env:
           PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
         run: |
