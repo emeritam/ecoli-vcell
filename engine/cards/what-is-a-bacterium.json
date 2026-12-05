@@ -1,0 +1,261 @@
+{
+  "id": "what-is-a-bacterium",
+  "title": "What a bacterium is, and what it is made of",
+  "aliases": [
+    "what is a bacteria",
+    "what is a bacterium",
+    "are bacteria alive",
+    "what is a cell",
+    "what is inside a cell",
+    "what is a cell made of",
+    "how big is E. coli",
+    "can I see a bacterium",
+    "what is E. coli",
+    "why is E. coli used in labs",
+    "what shape is E. coli",
+    "prokaryote vs eukaryote",
+    "prokaryote",
+    "eukaryote",
+    "how is a bacterium different from my cells",
+    "do bacteria have organelles",
+    "do bacteria have a nucleus",
+    "what is the cytoplasm",
+    "how crowded is the cytoplasm",
+    "what is DNA",
+    "what are the molecules of life",
+    "how many proteins in a cell",
+    "what is the smallest living thing",
+    "how old are bacteria",
+    "are bacteria plants",
+    "is a virus a cell",
+    "bacteria vs virus",
+    "what is an archaea",
+    "how fast do bacteria grow",
+    "do bacteria age"
+  ],
+  "level": "intro",
+  "summary": "A bacterium is a complete, independent living thing about a thousandth of a millimetre across. E. coli is a rod roughly 2 µm long and 1 µm wide — a hundred of them end to end would span a human hair. Inside that volume, about one cubic micrometre, sit around 4 million protein molecules of some 4,000 kinds, 4.6 million base pairs of DNA in a single circular chromosome, tens of thousands of ribosomes, and the whole of the chemistry needed to turn sugar and salts into another complete cell in twenty minutes. There is no nucleus and essentially no internal compartments. Everything happens in one shared, extremely crowded space.",
+  "detail": "**How crowded.** Around 20 to 30% of the cytoplasm's volume is macromolecule. That is closer to a gel than to a solution, and it changes the chemistry: a protein diffuses roughly tenfold slower than in water, folding is harder because neighbours are always nearby, and weak interactions that would be negligible in dilute solution become significant. The empty-looking cytoplasm of a textbook diagram is seriously misleading, which is a large part of why this model exists.\n\n**What it is made of.** By dry weight, over half is protein. The rest is RNA (mostly ribosomal), cell wall and membrane lipid, DNA — only about 3% — and small metabolites. Water is about 70% of the wet weight.\n\n**The four molecule families.** Proteins do the work: enzymes, structure, transport, motors. Nucleic acids store and carry information — DNA as a stable double helix of four bases, RNA as its short-lived working copy and as the catalytic core of the ribosome. Lipids make the membranes, because one end of the molecule likes water and the other does not. Carbohydrates build the wall and decorate the surface.\n\n**Prokaryote and eukaryote.** The division is about internal organisation. A eukaryote keeps its DNA in a membrane-bound nucleus and runs specialised chemistry inside organelles; a prokaryote does not. Prokaryotic cells are typically 1 to 10 µm, eukaryotic ones 10 to 100 µm — often a thousandfold more volume. But 'prokaryote' covers two domains, Bacteria and Archaea, which are as different from each other as either is from you in some respects. Modern phylogeny places eukaryotes *inside* the archaeal tree, so the two-way split is a description of cell architecture, not a family tree.\n\n**Alive — and viruses are not.** A bacterium has its own metabolism, makes its own proteins, and reproduces itself. A virus is a package of genetic material that does none of these and must borrow a cell's machinery. Antibiotics are useless against viruses for exactly that reason.\n\n**Why E. coli.** It grows fast, on cheap defined media, is harmless in its K-12 laboratory form, and has been studied for a century. Much of what is in every biochemistry textbook was worked out in this organism first.",
+  "key_points": [
+    "A rod about 2 µm long: a hundred end to end span a human hair",
+    "About 4 million protein molecules of ~4,000 kinds in one cubic micrometre",
+    "The cytoplasm is 20-30% macromolecule by volume — a gel, not a solution",
+    "Over half the dry weight is protein; DNA is only about 3%",
+    "No nucleus and essentially no organelles: everything shares one space",
+    "'Prokaryote' covers Bacteria and Archaea, and eukaryotes arose from within the archaea",
+    "A virus is not a cell — it has no metabolism and cannot reproduce alone"
+  ],
+  "ingredients": [
+    "ribosome",
+    "ef_tu",
+    "groELS",
+    "rnap",
+    "gapA",
+    "lpp",
+    "ompA",
+    "hu",
+    "atp_synthase",
+    "acpP"
+  ],
+  "scene": {
+    "focus": "whole",
+    "highlight": [
+      "ribosome",
+      "ef_tu"
+    ],
+    "steps": [
+      {
+        "caption": "One cell, about 2 µm long. Everything here is at its measured abundance.",
+        "highlight": [],
+        "focus": "whole"
+      },
+      {
+        "caption": "Tens of thousands of ribosomes — the single biggest investment the cell makes.",
+        "highlight": [
+          "ribosome"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "EF-Tu is the most abundant protein, delivering tRNAs to all of them.",
+        "highlight": [
+          "ef_tu"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "The chromosome fills the centre, with no membrane around it.",
+        "highlight": [
+          "hu"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "The envelope is the boundary, and it is dense enough to be opaque.",
+        "highlight": [
+          "lpp",
+          "ompA"
+        ],
+        "focus": "membrane"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "nucleus",
+      "mitochondria",
+      "chloroplast",
+      "endoplasmic reticulum",
+      "Golgi",
+      "lysosome",
+      "organelle",
+      "cytoskeleton of actin and tubulin",
+      "nuclear envelope",
+      "vesicle"
+    ],
+    "explanation": "The textbook contrast is real but often overstated. E. coli has no nucleus, no mitochondria and no internal membrane compartments — true. But it is not a bag of enzymes. It has a cytoskeleton: MreB is an actin relative that patterns wall synthesis and keeps the cell a rod, and FtsZ is a tubulin relative that builds the division ring. Its chromosome is organised into macrodomains at fixed positions. Its ribosomes and its chromosome occupy distinct regions, which you can see in this model. The organisation is real; it is just not built from membranes."
+  },
+  "across_prokaryotes": "Size alone spans a huge range: *Mycoplasma* is around 0.2 µm, while *Thiomargarita* can reach three quarters of a millimetre and is visible without a microscope. Shapes include rods, spheres, spirals, filaments, stalks and squares. **And the claim that prokaryotes have no internal compartments has real exceptions**: cyanobacteria have thylakoid membranes, planctomycetes have an elaborate internal membrane system, magnetotactic bacteria build magnetosomes, and many bacteria make carboxysomes — protein-shelled compartments that concentrate CO2 fixation. Archaea differ from bacteria in their membrane lipids, their walls, their histones and their transcription machinery, while resembling them in size and in lacking a nucleus. So 'prokaryote' is a useful word for a kind of cell architecture and a poor one for a group of organisms.",
+  "related": [
+    "cell-envelope",
+    "nucleoid-organization",
+    "transcription-translation",
+    "enzymes-and-metabolism"
+  ],
+  "sources": [
+    {
+      "label": "Neidhardt, Ingraham & Schaechter, Physiology of the Bacterial Cell: A Molecular Approach, Sinauer"
+    },
+    {
+      "label": "Milo & Phillips, Cell Biology by the Numbers, Garland Science",
+      "url": "http://book.bionumbers.org"
+    },
+    {
+      "label": "Ellis 2001, Macromolecular crowding: obvious but underappreciated, Trends Biochem Sci 26:597",
+      "doi": "10.1016/S0968-0004(01)01938-7"
+    },
+    {
+      "label": "Woese, Kandler & Wheelis 1990, Towards a natural system of organisms, PNAS 87:4576",
+      "doi": "10.1073/pnas.87.12.4576"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapter 1 (The Foundations of Biochemistry)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. The composition percentages, protein count and crowding figure should be checked against Cell Biology by the Numbers and Lehninger ch. 1 — they are the numbers most likely to be quoted back."
+  },
+  "i18n": {
+    "es": {
+      "title": "Qué es una bacteria y de qué está hecha",
+      "aliases": [
+        "qué es una bacteria",
+        "están vivas las bacterias",
+        "qué es una célula",
+        "qué hay dentro de una célula",
+        "de qué está hecha una célula",
+        "qué tamaño tiene E. coli",
+        "se puede ver una bacteria",
+        "qué es E. coli",
+        "por qué se usa E. coli en el laboratorio",
+        "procariota vs eucariota",
+        "procariota",
+        "eucariota",
+        "en qué se diferencia de mis células",
+        "tienen orgánulos las bacterias",
+        "tienen núcleo las bacterias",
+        "qué es el citoplasma",
+        "qué tan apiñado está el citoplasma",
+        "qué es el ADN",
+        "cuántas proteínas hay en una célula",
+        "qué es lo más pequeño que está vivo",
+        "son plantas las bacterias",
+        "es un virus una célula",
+        "bacteria o virus",
+        "qué es una arquea",
+        "qué tan rápido crecen"
+      ],
+      "summary": "Una bacteria es un ser vivo completo e independiente de una milésima de milímetro. E. coli es un bastón de unos 2 µm de largo y 1 µm de ancho: cien puestas en fila cruzarían un cabello humano. Dentro de ese volumen, aproximadamente un micrómetro cúbico, hay unos 4 millones de moléculas de proteína de unas 4.000 clases, 4,6 millones de pares de bases de ADN en un único cromosoma circular, decenas de miles de ribosomas, y toda la química necesaria para convertir azúcar y sales en otra célula completa en veinte minutos. No hay núcleo ni prácticamente compartimentos internos. Todo ocurre en un único espacio compartido y extremadamente apiñado.",
+      "key_points": [
+        "Un bastón de unos 2 µm: cien en fila cruzan un cabello humano",
+        "Unos 4 millones de moléculas de proteína de ~4.000 clases en un micrómetro cúbico",
+        "El citoplasma es 20-30 % macromolécula en volumen: un gel, no una disolución",
+        "Más de la mitad del peso seco es proteína; el ADN es solo un 3 %",
+        "Sin núcleo y prácticamente sin orgánulos: todo comparte un mismo espacio",
+        "«Procariota» abarca Bacteria y Archaea, y los eucariotas surgieron desde dentro de las arqueas",
+        "Un virus no es una célula: no tiene metabolismo y no puede reproducirse solo"
+      ],
+      "not_in_ecoli": [
+        "núcleo",
+        "mitocondrias",
+        "cloroplasto",
+        "retículo endoplásmico",
+        "Golgi",
+        "lisosoma",
+        "orgánulo",
+        "citoesqueleto de actina y tubulina",
+        "envoltura nuclear",
+        "vesícula"
+      ],
+      "contrast": "El contraste de los libros de texto es real pero a menudo se exagera. E. coli no tiene núcleo, ni mitocondrias, ni compartimentos membranosos internos: cierto. Pero no es una bolsa de enzimas. Tiene citoesqueleto: MreB es pariente de la actina y dirige la síntesis de pared manteniendo la forma de bastón, y FtsZ es pariente de la tubulina y construye el anillo de división. Su cromosoma se organiza en macrodominios en posiciones fijas. Sus ribosomas y su cromosoma ocupan regiones distintas, y eso se ve en este modelo. La organización es real; simplemente no está hecha de membranas.",
+      "across_prokaryotes": "El tamaño por sí solo abarca un rango enorme: *Mycoplasma* ronda las 0,2 µm, mientras que *Thiomargarita* puede alcanzar tres cuartos de milímetro y verse sin microscopio. Hay bastones, esferas, espirales, filamentos, pedúnculos y cuadrados. **Y la idea de que los procariotas no tienen compartimentos internos tiene excepciones reales**: las cianobacterias tienen tilacoides, los planctomicetos un sistema de membranas internas elaborado, las bacterias magnetotácticas construyen magnetosomas, y muchas bacterias fabrican carboxisomas, compartimentos con cubierta proteica que concentran la fijación de CO2. Las arqueas se diferencian de las bacterias en sus lípidos de membrana, sus paredes, sus histonas y su maquinaria de transcripción, y se les parecen en tamaño y en carecer de núcleo. Así que «procariota» es una palabra útil para un tipo de arquitectura celular y mala para un grupo de organismos."
+    },
+    "pt": {
+      "title": "O que é uma bactéria e do que ela é feita",
+      "aliases": [
+        "o que é uma bactéria",
+        "as bactérias estão vivas",
+        "o que é uma célula",
+        "o que há dentro de uma célula",
+        "do que é feita uma célula",
+        "qual o tamanho da E. coli",
+        "dá para ver uma bactéria",
+        "o que é E. coli",
+        "por que a E. coli é usada no laboratório",
+        "procarioto vs eucarioto",
+        "procarioto",
+        "eucarioto",
+        "como difere das minhas células",
+        "bactérias têm organelas",
+        "bactérias têm núcleo",
+        "o que é o citoplasma",
+        "quão aglomerado é o citoplasma",
+        "o que é o DNA",
+        "quantas proteínas há numa célula",
+        "qual é a menor coisa viva",
+        "bactérias são plantas",
+        "um vírus é uma célula",
+        "bactéria ou vírus",
+        "o que é uma arqueia",
+        "quão rápido crescem"
+      ],
+      "summary": "Uma bactéria é um ser vivo completo e independente de um milésimo de milímetro. A E. coli é um bastonete de cerca de 2 µm de comprimento e 1 µm de largura: cem delas enfileiradas atravessariam um fio de cabelo humano. Dentro desse volume, aproximadamente um micrômetro cúbico, há cerca de 4 milhões de moléculas de proteína de umas 4.000 espécies, 4,6 milhões de pares de bases de DNA num único cromossomo circular, dezenas de milhares de ribossomos, e toda a química necessária para transformar açúcar e sais em outra célula completa em vinte minutos. Não há núcleo nem praticamente compartimentos internos. Tudo acontece num único espaço compartilhado e extremamente aglomerado.",
+      "key_points": [
+        "Um bastonete de cerca de 2 µm: cem enfileiradas atravessam um fio de cabelo",
+        "Cerca de 4 milhões de moléculas de proteína de ~4.000 espécies num micrômetro cúbico",
+        "O citoplasma é 20-30 % macromolécula em volume: um gel, não uma solução",
+        "Mais da metade do peso seco é proteína; o DNA é só cerca de 3 %",
+        "Sem núcleo e praticamente sem organelas: tudo compartilha um mesmo espaço",
+        "«Procarioto» abrange Bacteria e Archaea, e os eucariotos surgiram de dentro das arqueias",
+        "Um vírus não é uma célula: não tem metabolismo e não pode se reproduzir sozinho"
+      ],
+      "not_in_ecoli": [
+        "núcleo",
+        "mitocôndrias",
+        "cloroplasto",
+        "retículo endoplasmático",
+        "Golgi",
+        "lisossomo",
+        "organela",
+        "citoesqueleto de actina e tubulina",
+        "envoltório nuclear",
+        "vesícula"
+      ],
+      "contrast": "O contraste dos livros didáticos é real mas costuma ser exagerado. A E. coli não tem núcleo, nem mitocôndrias, nem compartimentos membranosos internos: verdade. Mas não é um saco de enzimas. Tem citoesqueleto: a MreB é parente da actina e dirige a síntese de parede mantendo a forma de bastonete, e a FtsZ é parente da tubulina e constrói o anel de divisão. Seu cromossomo organiza-se em macrodomínios em posições fixas. Seus ribossomos e seu cromossomo ocupam regiões distintas, e isso é visível neste modelo. A organização é real; apenas não é feita de membranas.",
+      "across_prokaryotes": "O tamanho sozinho cobre uma faixa enorme: o *Mycoplasma* fica em torno de 0,2 µm, enquanto a *Thiomargarita* pode chegar a três quartos de milímetro e ser vista sem microscópio. Há bastonetes, esferas, espirais, filamentos, pedúnculos e quadrados. **E a ideia de que procariotos não têm compartimentos internos tem exceções reais**: cianobactérias têm tilacoides, planctomicetos um sistema de membranas internas elaborado, bactérias magnetotáticas constroem magnetossomos, e muitas bactérias fabricam carboxissomos, compartimentos com casca proteica que concentram a fixação de CO2. As arqueias diferem das bactérias em seus lipídios de membrana, suas paredes, suas histonas e sua maquinaria de transcrição, e se parecem com elas em tamanho e na ausência de núcleo. Portanto «procarioto» é uma palavra útil para um tipo de arquitetura celular e ruim para um grupo de organismos."
+    }
+  }
+}

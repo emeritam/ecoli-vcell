@@ -1,0 +1,243 @@
+{
+  "id": "gene-regulation",
+  "title": "Deciding which genes to use",
+  "aliases": [
+    "gene regulation",
+    "how do bacteria control their genes",
+    "operon",
+    "lac operon",
+    "repressor",
+    "promoter",
+    "sigma factor",
+    "how do bacteria respond to stress",
+    "quorum sensing",
+    "stress response",
+    "heat shock response",
+    "how do bacteria sense their environment",
+    "gene expression control",
+    "starvation",
+    "stringent response",
+    "two-component system"
+  ],
+  "level": "intro",
+  "summary": "E. coli carries about 4,400 genes and never needs most of them at once. It has no nucleus to regulate across, no splicing to tune and short-lived messages, so control happens almost entirely at the moment of transcription — and it can be fast. Genes for one job sit together in an operon, read from a single promoter as one message, so the whole pathway switches on together. On top of that sit repressors, activators, alternative sigma factors that swap out the polymerase's whole promoter preference, and two-component sensors that reach through the membrane.",
+  "detail": "**The operon.** The lac operon is the founding example of all gene regulation. LacI sits on the operator and blocks transcription; lactose binds LacI and lifts it off. But that only gets you permission — the operon is also activated by CRP, which only works when cAMP is high, and cAMP is only high when glucose is absent. So the cell computes *lactose AND NOT glucose* with two proteins. That is a logic gate made of chemistry, and it won Jacob and Monod a Nobel Prize.\n\n**Sigma factors.** Rather than regulating genes one at a time, the cell can change which promoters the polymerase can even see. Swap sigma-70 for sigma-32 and the heat shock regulon comes on together. Sigma-38 (RpoS) runs the general stress and stationary phase programme; sigma-24 (RpoE) handles damage in the envelope specifically; sigma-54 handles nitrogen. One protein swap, hundreds of genes.\n\n**Sensing outside.** Two-component systems are the standard bacterial way of noticing the world: a sensor kinase in the membrane, like EnvZ, autophosphorylates when it detects something and passes the phosphate to a response regulator, like OmpR, which then binds DNA. E. coli has around thirty such pairs. PhoB-PhoR watches phosphate; CpxA-CpxR watches envelope stress.\n\n**Starving.** When a ribosome stalls for want of an amino acid, RelA makes the alarmone ppGpp, which with DksA reaches straight into RNA polymerase and shuts down ribosomal RNA synthesis while turning on amino acid biosynthesis. The cell stops building the machinery for growth within seconds of growth becoming impossible.\n\n**Counting neighbours.** Quorum sensing lets a population act together: cells release a small signal, and when it accumulates enough that the neighbourhood must be crowded, genes switch on that are only worth expressing in a group. E. coli uses LuxS and AI-2, and listens to signals from other species.",
+  "key_points": [
+    "Control is mostly at transcription — there is no nucleus and messages live only minutes",
+    "An operon reads several genes of one pathway from a single promoter, so they switch on together",
+    "The lac operon computes 'lactose AND NOT glucose' using LacI and CRP: a logic gate made of proteins",
+    "Swapping a sigma factor changes which promoters the polymerase can see, moving hundreds of genes at once",
+    "Two-component systems sense the outside: a membrane kinase phosphorylates a DNA-binding partner",
+    "ppGpp shuts down ribosome production within seconds of starvation",
+    "Quorum sensing lets a population switch on genes only worth expressing in a crowd"
+  ],
+  "ingredients": [
+    "lacI",
+    "lacZ",
+    "lacY",
+    "crp",
+    "araC",
+    "trpR",
+    "galR",
+    "rpoS",
+    "rpoH",
+    "rpoE",
+    "rpoN",
+    "fnr",
+    "arcA",
+    "oxyR",
+    "soxS",
+    "relA",
+    "spoT",
+    "dksA",
+    "hfq",
+    "csrA",
+    "phoB",
+    "ompR",
+    "envZ",
+    "cpxA",
+    "luxS",
+    "sdiA",
+    "lrp",
+    "fis"
+  ],
+  "scene": {
+    "focus": "nucleoid",
+    "highlight": [
+      "lacI",
+      "crp",
+      "lacZ",
+      "lacY"
+    ],
+    "steps": [
+      {
+        "caption": "LacI sits on the operator and blocks the lac operon until lactose lifts it off.",
+        "highlight": [
+          "lacI",
+          "lacZ",
+          "lacY"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "CRP only activates when glucose is absent, so the cell computes lactose AND NOT glucose.",
+        "highlight": [
+          "crp"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Alternative sigma factors move hundreds of genes at once: heat, stress, envelope damage.",
+        "highlight": [
+          "rpoS",
+          "rpoH",
+          "rpoE",
+          "rpoN"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Two-component sensors reach through the membrane and phosphorylate a DNA-binding partner.",
+        "highlight": [
+          "envZ",
+          "ompR",
+          "cpxA",
+          "phoB"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Starvation makes ppGpp, which stops ribosome production within seconds.",
+        "highlight": [
+          "relA",
+          "spoT",
+          "dksA"
+        ],
+        "focus": "cytoplasm"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "enhancers",
+      "chromatin remodelling",
+      "histone modification",
+      "alternative splicing",
+      "microRNA",
+      "transcription factories",
+      "nuclear export control"
+    ],
+    "explanation": "Eukaryotic regulation is layered: chromatin must be opened, enhancers can act from tens of kilobases away, transcripts are spliced several ways, export from the nucleus is controlled, and microRNAs tune what survives in the cytoplasm. E. coli has essentially none of that. Its regulators bind within a hundred base pairs of the promoter, its messages are not spliced, and there is no nuclear membrane to export across. The payoff is speed: a bacterium can reconfigure its expression within a minute or two, which a eukaryotic cell cannot approach."
+  },
+  "across_prokaryotes": "Operons and two-component systems are essentially universal in bacteria and common in archaea — they are the bacterial way of being responsive. But **archaea regulate a eukaryote-like polymerase with bacteria-like regulators**, a genuine chimera: TBP and TFB recognise the promoter as in eukaryotes, yet the repressors and activators steering them look bacterial. Sigma factors are a bacterial invention and archaea have none. Sporulating Gram-positives like *B. subtilis* run a sigma factor cascade far more elaborate than anything in E. coli, with different sigmas active in the mother cell and the forespore at the same time. And quorum sensing chemistry splits by Gram stain: Gram-negatives mostly use acyl-homoserine lactones, Gram-positives use secreted peptides.",
+  "related": [
+    "transcription-translation",
+    "energy-and-atp",
+    "nucleoid-organization"
+  ],
+  "sources": [
+    {
+      "label": "Jacob & Monod 1961, Genetic regulatory mechanisms in the synthesis of proteins, J Mol Biol 3:318",
+      "doi": "10.1016/S0022-2836(61)80072-7"
+    },
+    {
+      "label": "Browning & Busby 2016, Local and global regulation of transcription initiation in bacteria, Nat Rev Microbiol 14:638",
+      "doi": "10.1038/nrmicro.2016.103"
+    },
+    {
+      "label": "Potrykus & Cashel 2008, (p)ppGpp: still magical?, Annu Rev Microbiol 62:35",
+      "doi": "10.1146/annurev.micro.62.081307.162903"
+    },
+    {
+      "label": "Lehninger Principles of Biochemistry, chapter 28 (Regulation of Gene Expression)"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the number of two-component systems in E. coli and the ppGpp/DksA mechanism against the cited reviews and Lehninger ch. 28."
+  },
+  "i18n": {
+    "es": {
+      "title": "Decidir qué genes usar",
+      "aliases": [
+        "regulación génica",
+        "cómo controlan sus genes las bacterias",
+        "operón",
+        "operón lac",
+        "represor",
+        "promotor",
+        "factor sigma",
+        "cómo responden al estrés",
+        "quórum sensing",
+        "percepción de quórum",
+        "respuesta al choque térmico",
+        "control de la expresión génica",
+        "inanición",
+        "respuesta estricta",
+        "sistema de dos componentes"
+      ],
+      "summary": "E. coli lleva unos 4.400 genes y nunca necesita la mayoría a la vez. No tiene núcleo que regular, ni splicing que ajustar, y sus mensajes duran poco, así que el control ocurre casi todo en el momento de la transcripción, y puede ser rápido. Los genes de una misma tarea están juntos en un operón, leídos desde un solo promotor como un único mensaje, así que toda la ruta se enciende junta. Encima van represores, activadores, factores sigma alternativos que cambian de golpe las preferencias de promotor de la polimerasa, y sensores de dos componentes que atraviesan la membrana.",
+      "key_points": [
+        "El control está sobre todo en la transcripción: no hay núcleo y los mensajes duran minutos",
+        "Un operón lee varios genes de una ruta desde un solo promotor, así que se encienden juntos",
+        "El operón lac calcula «lactosa Y NO glucosa» con LacI y CRP: una puerta lógica hecha de proteínas",
+        "Cambiar de factor sigma mueve cientos de genes a la vez",
+        "Los sistemas de dos componentes perciben el exterior: una quinasa de membrana fosforila a su pareja que une ADN",
+        "El ppGpp detiene la producción de ribosomas segundos después de la inanición",
+        "El quórum sensing enciende genes que solo valen la pena en grupo"
+      ],
+      "not_in_ecoli": [
+        "enhancers",
+        "remodelación de la cromatina",
+        "modificación de histonas",
+        "splicing alternativo",
+        "microARN",
+        "exportación nuclear regulada"
+      ],
+      "contrast": "La regulación eucariota va por capas: hay que abrir la cromatina, los enhancers actúan a decenas de kilobases, los transcritos se cortan y empalman de varias formas, la salida del núcleo se controla y los microARN ajustan lo que sobrevive en el citoplasma. E. coli no tiene prácticamente nada de eso. Sus reguladores se unen a menos de cien pares de bases del promotor, sus mensajes no se empalman, y no hay membrana nuclear que cruzar. La recompensa es la velocidad: una bacteria reconfigura su expresión en un minuto o dos, algo que una célula eucariota no se acerca a igualar.",
+      "across_prokaryotes": "Los operones y los sistemas de dos componentes son casi universales en bacterias y comunes en arqueas: son la manera bacteriana de ser reactivo. Pero **las arqueas regulan una polimerasa de tipo eucariota con reguladores de tipo bacteriano**, una quimera auténtica: TBP y TFB reconocen el promotor como en eucariotas, pero los represores y activadores que los manejan parecen bacterianos. Los factores sigma son un invento bacteriano y las arqueas no tienen ninguno. Las Gram positivas esporulantes como *B. subtilis* manejan una cascada de sigmas mucho más elaborada que cualquier cosa en E. coli, con sigmas distintos activos a la vez en la célula madre y en la preespora. Y la química del quórum sensing se separa por tinción de Gram: las Gram negativas usan sobre todo acil-homoserina lactonas, las Gram positivas usan péptidos secretados."
+    },
+    "pt": {
+      "title": "Decidir quais genes usar",
+      "aliases": [
+        "regulação gênica",
+        "como as bactérias controlam seus genes",
+        "operon",
+        "operon lac",
+        "repressor",
+        "promotor",
+        "fator sigma",
+        "como respondem ao estresse",
+        "quorum sensing",
+        "percepção de quórum",
+        "resposta ao choque térmico",
+        "controle da expressão gênica",
+        "inanição",
+        "resposta estringente",
+        "sistema de dois componentes"
+      ],
+      "summary": "A E. coli carrega cerca de 4.400 genes e nunca precisa da maioria ao mesmo tempo. Não tem núcleo a regular, nem splicing a ajustar, e suas mensagens duram pouco, então o controle acontece quase todo no momento da transcrição, e pode ser rápido. Os genes de uma mesma tarefa ficam juntos num operon, lidos a partir de um único promotor como uma só mensagem, de modo que toda a via liga junta. Por cima vêm repressores, ativadores, fatores sigma alternativos que trocam de uma vez as preferências de promotor da polimerase, e sensores de dois componentes que atravessam a membrana.",
+      "key_points": [
+        "O controle está sobretudo na transcrição: não há núcleo e as mensagens duram minutos",
+        "Um operon lê vários genes de uma via a partir de um só promotor, então ligam juntos",
+        "O operon lac calcula «lactose E NÃO glicose» com LacI e CRP: uma porta lógica feita de proteínas",
+        "Trocar o fator sigma move centenas de genes de uma vez",
+        "Sistemas de dois componentes percebem o exterior: uma quinase de membrana fosforila seu parceiro que liga DNA",
+        "O ppGpp interrompe a produção de ribossomos segundos após a inanição",
+        "O quorum sensing liga genes que só valem a pena em grupo"
+      ],
+      "not_in_ecoli": [
+        "enhancers",
+        "remodelação da cromatina",
+        "modificação de histonas",
+        "splicing alternativo",
+        "microRNA",
+        "exportação nuclear regulada"
+      ],
+      "contrast": "A regulação eucariótica é em camadas: é preciso abrir a cromatina, os enhancers agem a dezenas de quilobases, os transcritos são processados de várias formas, a saída do núcleo é controlada e os microRNAs ajustam o que sobrevive no citoplasma. A E. coli não tem praticamente nada disso. Seus reguladores ligam a menos de cem pares de bases do promotor, suas mensagens não sofrem splicing, e não há membrana nuclear a atravessar. A recompensa é a velocidade: uma bactéria reconfigura sua expressão em um ou dois minutos, algo que uma célula eucariótica não chega perto de igualar.",
+      "across_prokaryotes": "Operons e sistemas de dois componentes são quase universais em bactérias e comuns em arqueias: são o jeito bacteriano de ser responsivo. Mas **as arqueias regulam uma polimerase de tipo eucariótico com reguladores de tipo bacteriano**, uma quimera autêntica: TBP e TFB reconhecem o promotor como nos eucariotos, mas os repressores e ativadores que os conduzem parecem bacterianos. Fatores sigma são uma invenção bacteriana e as arqueias não têm nenhum. Gram-positivas esporulantes como o *B. subtilis* operam uma cascata de sigmas bem mais elaborada do que qualquer coisa na E. coli, com sigmas diferentes ativos ao mesmo tempo na célula-mãe e no pré-esporo. E a química do quorum sensing separa-se pela coloração de Gram: as Gram-negativas usam sobretudo acil-homosserina lactonas, as Gram-positivas usam peptídeos secretados."
+    }
+  }
+}

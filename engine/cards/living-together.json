@@ -1,0 +1,255 @@
+{
+  "id": "living-together",
+  "title": "Plasmids, biofilms and life in a community",
+  "aliases": [
+    "what is a plasmid",
+    "plasmid",
+    "what is a biofilm",
+    "biofilm",
+    "how do bacteria share genes",
+    "horizontal gene transfer",
+    "conjugation",
+    "transformation",
+    "transduction",
+    "what is a probiotic",
+    "probiotics",
+    "gut bacteria",
+    "microbiome",
+    "how many bacteria are in my gut",
+    "do bacteria cooperate",
+    "what is a spore",
+    "sporulation",
+    "how do bacteria survive bad conditions",
+    "persister cells",
+    "why do bacteria stick together",
+    "dental plaque"
+  ],
+  "level": "intro",
+  "summary": "A bacterium in the wild is almost never alone and almost never free-swimming. Most live in biofilms — dense communities stuck to a surface inside a matrix they secrete themselves — and most carry DNA that did not come from their parent. Plasmids are small circles of DNA, separate from the chromosome, that copy themselves and move between cells, sometimes between species. Both facts matter clinically: biofilms are far harder to kill than free cells, and plasmids are how antibiotic resistance travels.",
+  "detail": "**Plasmids.** Typically a few kilobases to a couple of hundred, carrying genes the cell does not strictly need but may benefit from: resistance, toxins, the ability to use an unusual sugar. They replicate independently and partition into daughters. The F plasmid encodes a conjugation apparatus that builds a pilus, pulls two cells together and transfers a copy. Note that E. coli K-12 — the strain in this model — has had its F plasmid removed, which is one reason it is a safe laboratory workhorse.\n\n**Three ways DNA moves sideways.** Conjugation, cell to cell through a pilus. Transformation, taking up naked DNA from the surroundings, which some species do naturally and which is how we put plasmids into E. coli in the lab. Transduction, carried accidentally by a bacteriophage. Together these mean a bacterial genome is less a family tree than a river with tributaries, and why 'species' is a slippery term in bacteria.\n\n**Biofilms.** Cells attach using pili and adhesins, then secrete a matrix of polysaccharide, protein and extracellular DNA — in E. coli, curli fibres from CsgA and cellulose from the Bcs system. Inside, cells are physically protected, slow-growing, and sharing DNA at high rates. Antibiotics that clear free-swimming cells often fail against the same strain in a biofilm, partly because the matrix impedes the drug and partly because slow-growing cells are poor targets for drugs that need active growth. Dental plaque and catheter infections are biofilms.\n\n**Surviving the bad times.** E. coli has no spore. It uses the RpoS general stress response, thickens its envelope, compacts its chromosome with Dps and waits. A small fraction of any population are persisters — dormant, not resistant, and able to survive antibiotic treatment simply by not growing, then resume afterwards. That is a different phenomenon from genetic resistance and a likely reason some infections relapse.\n\n**In you.** Your gut holds on the order of 10^13 to 10^14 bacteria of hundreds of species. E. coli is a normal, minor member of that community — usually well under 1% — and most strains are harmless. A probiotic is a live culture taken in the hope of shifting that community; the evidence for specific benefits varies a great deal by strain and condition.",
+  "key_points": [
+    "Most bacteria live in biofilms, not free-swimming, and biofilms resist antibiotics far better",
+    "Plasmids are independent DNA circles that move between cells, often between species",
+    "Conjugation, transformation and transduction all move genes sideways, so a bacterial genome is a river with tributaries",
+    "E. coli K-12 has had its F plasmid removed, which is part of why it is a safe lab strain",
+    "E. coli does not sporulate — it waits out hard times with the RpoS stress programme",
+    "Persisters survive antibiotics by not growing, which is not the same as being resistant",
+    "Your gut holds 10^13-10^14 bacteria; E. coli is a normal and minor member of that community"
+  ],
+  "ingredients": [
+    "fimA",
+    "fimH",
+    "csgA",
+    "flu",
+    "bcsA",
+    "bcsB",
+    "luxS",
+    "sdiA",
+    "mqsR",
+    "rpoS",
+    "dps",
+    "hsdR",
+    "hsdM",
+    "hsdS",
+    "mobA",
+    "cascade",
+    "mcrB",
+    "recA",
+    "ompR",
+    "envZ",
+    "rcsB",
+    "cpxA"
+  ],
+  "scene": {
+    "focus": "membrane",
+    "highlight": [
+      "fimA",
+      "fimH",
+      "csgA"
+    ],
+    "steps": [
+      {
+        "caption": "Pili and adhesins grip a surface. This is the first step of a biofilm.",
+        "highlight": [
+          "fimA",
+          "fimH",
+          "flu"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Cells secrete curli and cellulose, building a matrix around themselves.",
+        "highlight": [
+          "csgA",
+          "bcsA",
+          "bcsB"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Signals accumulate as the neighbourhood fills, switching on group behaviour.",
+        "highlight": [
+          "luxS",
+          "sdiA",
+          "mqsR"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "DNA moves sideways between neighbours; restriction systems screen what arrives.",
+        "highlight": [
+          "mobA",
+          "recA",
+          "hsdR",
+          "hsdM",
+          "hsdS",
+          "cascade"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "When conditions turn bad, RpoS takes over and Dps packs the chromosome away.",
+        "highlight": [
+          "rpoS",
+          "dps"
+        ],
+        "focus": "nucleoid"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "tissue",
+      "multicellular organism",
+      "stem cell",
+      "differentiation into organs",
+      "cell junctions",
+      "gap junction"
+    ],
+    "explanation": "A biofilm is not a tissue. There is no shared development, no fixed body plan and no germ line — cells in a biofilm are individuals that happen to be physically and chemically interdependent, and any of them can leave and live alone. The division of labour is real but reversible. A few bacteria go further than E. coli does: *Myxococcus* builds fruiting bodies from thousands of cells, and filamentous cyanobacteria differentiate nitrogen-fixing heterocysts that cannot divide again. Those are the closest bacteria come to multicellularity, and they are still a long way from a tissue."
+  },
+  "across_prokaryotes": "Biofilms are universal — bacteria and archaea alike — and are probably the normal state of microbial life, with free-swimming cells the exception. **Sporulation is not universal**: it is a speciality of some Gram-positive Firmicutes such as *Bacillus* and *Clostridium*, whose endospores survive boiling, drying and years of starvation. That is why *C. difficile* spreads in hospitals and why canning must reach temperatures that kill *C. botulinum* spores. E. coli and most Gram-negatives have no such option. Natural transformation is common in some species, *Streptococcus pneumoniae* and *Bacillus subtilis* among them, and absent in others. Archaea exchange DNA too, sometimes by direct cell fusion, which has no close bacterial counterpart.",
+  "related": [
+    "antibiotics-and-resistance",
+    "chemotaxis-and-motility",
+    "gene-regulation",
+    "dna-damage-and-mutation"
+  ],
+  "sources": [
+    {
+      "label": "Flemming & Wingender 2010, The biofilm matrix, Nat Rev Microbiol 8:623",
+      "doi": "10.1038/nrmicro2415"
+    },
+    {
+      "label": "Thomas & Nielsen 2005, Mechanisms of, and barriers to, horizontal gene transfer between bacteria, Nat Rev Microbiol 3:711",
+      "doi": "10.1038/nrmicro1234"
+    },
+    {
+      "label": "Sender, Fuchs & Milo 2016, Revised estimates for the number of human and bacteria cells in the body, PLoS Biol 14:e1002533",
+      "doi": "10.1371/journal.pbio.1002533"
+    },
+    {
+      "label": "Lewis 2010, Persister cells, Annu Rev Microbiol 64:357",
+      "doi": "10.1146/annurev.micro.112408.134306"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "Written by Claude from general knowledge. Check the gut bacterial count (Sender 2016 revised the old 10:1 figure), the E. coli share of gut flora, and the probiotic statement, which should stay cautious."
+  },
+  "i18n": {
+    "es": {
+      "title": "Plásmidos, biopelículas y la vida en comunidad",
+      "aliases": [
+        "qué es un plásmido",
+        "plásmido",
+        "qué es una biopelícula",
+        "biopelícula",
+        "biofilm",
+        "cómo comparten genes las bacterias",
+        "transferencia horizontal de genes",
+        "conjugación",
+        "transformación",
+        "transducción",
+        "qué es un probiótico",
+        "probióticos",
+        "bacterias del intestino",
+        "microbiota",
+        "cuántas bacterias tengo en el intestino",
+        "cooperan las bacterias",
+        "qué es una espora",
+        "esporulación",
+        "cómo sobreviven a condiciones malas",
+        "células persistentes",
+        "placa dental"
+      ],
+      "summary": "Una bacteria en la naturaleza casi nunca está sola ni nadando libre. La mayoría vive en biopelículas —comunidades densas pegadas a una superficie dentro de una matriz que ellas mismas secretan— y la mayoría lleva ADN que no vino de su progenitor. Los plásmidos son pequeños círculos de ADN, separados del cromosoma, que se copian solos y se mueven entre células, a veces entre especies. Ambas cosas importan en la clínica: las biopelículas son mucho más difíciles de matar que las células libres, y los plásmidos son la vía por la que viaja la resistencia a antibióticos.",
+      "key_points": [
+        "La mayoría de las bacterias viven en biopelículas, no nadando libres, y así resisten mucho mejor los antibióticos",
+        "Los plásmidos son círculos de ADN independientes que se mueven entre células, a menudo entre especies",
+        "Conjugación, transformación y transducción mueven genes de lado: un genoma bacteriano es un río con afluentes",
+        "A E. coli K-12 se le quitó el plásmido F, y en parte por eso es una cepa de laboratorio segura",
+        "E. coli no esporula: aguanta los malos tiempos con el programa de estrés de RpoS",
+        "Las persistentes sobreviven a los antibióticos por no crecer, que no es lo mismo que ser resistentes",
+        "Tu intestino alberga 10^13-10^14 bacterias; E. coli es un miembro normal y minoritario de esa comunidad"
+      ],
+      "not_in_ecoli": [
+        "tejido",
+        "organismo pluricelular",
+        "célula madre",
+        "diferenciación en órganos",
+        "uniones celulares",
+        "unión comunicante"
+      ],
+      "contrast": "Una biopelícula no es un tejido. No hay desarrollo compartido, ni plan corporal fijo, ni línea germinal: las células de una biopelícula son individuos que resultan ser interdependientes física y químicamente, y cualquiera puede irse y vivir sola. La división del trabajo es real pero reversible. Algunas bacterias van más lejos que E. coli: *Myxococcus* construye cuerpos fructíferos con miles de células, y las cianobacterias filamentosas diferencian heterocistos fijadores de nitrógeno que ya no pueden dividirse. Eso es lo más cerca que llegan las bacterias de la pluricelularidad, y sigue estando muy lejos de un tejido.",
+      "across_prokaryotes": "Las biopelículas son universales —bacterias y arqueas por igual— y probablemente son el estado normal de la vida microbiana, siendo las células nadadoras la excepción. **La esporulación no es universal**: es una especialidad de algunos Firmicutes Gram positivos como *Bacillus* y *Clostridium*, cuyas endosporas sobreviven a la ebullición, la desecación y años de inanición. Por eso *C. difficile* se propaga en hospitales y por eso las conservas deben alcanzar temperaturas que maten las esporas de *C. botulinum*. E. coli y la mayoría de las Gram negativas no tienen esa opción. La transformación natural es común en algunas especies, *Streptococcus pneumoniae* y *Bacillus subtilis* entre ellas, y ausente en otras. Las arqueas también intercambian ADN, a veces por fusión celular directa, algo sin equivalente cercano en bacterias."
+    },
+    "pt": {
+      "title": "Plasmídeos, biofilmes e a vida em comunidade",
+      "aliases": [
+        "o que é um plasmídeo",
+        "plasmídeo",
+        "o que é um biofilme",
+        "biofilme",
+        "como as bactérias compartilham genes",
+        "transferência horizontal de genes",
+        "conjugação",
+        "transformação",
+        "transdução",
+        "o que é um probiótico",
+        "probióticos",
+        "bactérias do intestino",
+        "microbiota",
+        "quantas bactérias tenho no intestino",
+        "as bactérias cooperam",
+        "o que é um esporo",
+        "esporulação",
+        "como sobrevivem a condições ruins",
+        "células persistentes",
+        "placa dentária"
+      ],
+      "summary": "Uma bactéria na natureza quase nunca está sozinha nem nadando livre. A maioria vive em biofilmes — comunidades densas grudadas a uma superfície dentro de uma matriz que elas mesmas secretam — e a maioria carrega DNA que não veio do progenitor. Plasmídeos são pequenos círculos de DNA, separados do cromossomo, que se copiam sozinhos e se movem entre células, às vezes entre espécies. Ambas as coisas importam na clínica: biofilmes são bem mais difíceis de matar do que células livres, e plasmídeos são a via pela qual a resistência a antibióticos viaja.",
+      "key_points": [
+        "A maioria das bactérias vive em biofilmes, não nadando livre, e assim resiste muito melhor aos antibióticos",
+        "Plasmídeos são círculos de DNA independentes que se movem entre células, muitas vezes entre espécies",
+        "Conjugação, transformação e transdução movem genes lateralmente: um genoma bacteriano é um rio com afluentes",
+        "A E. coli K-12 teve seu plasmídeo F removido, e em parte por isso é uma cepa de laboratório segura",
+        "A E. coli não esporula: aguenta os tempos ruins com o programa de estresse do RpoS",
+        "As persistentes sobrevivem aos antibióticos por não crescerem, o que não é o mesmo que serem resistentes",
+        "Seu intestino abriga 10^13-10^14 bactérias; a E. coli é um membro normal e minoritário dessa comunidade"
+      ],
+      "not_in_ecoli": [
+        "tecido",
+        "organismo pluricelular",
+        "célula-tronco",
+        "diferenciação em órgãos",
+        "junções celulares",
+        "junção comunicante"
+      ],
+      "contrast": "Um biofilme não é um tecido. Não há desenvolvimento compartilhado, nem plano corporal fixo, nem linhagem germinativa: as células de um biofilme são indivíduos que por acaso são interdependentes física e quimicamente, e qualquer uma pode sair e viver sozinha. A divisão de trabalho é real mas reversível. Algumas bactérias vão mais longe que a E. coli: o *Myxococcus* constrói corpos de frutificação com milhares de células, e cianobactérias filamentosas diferenciam heterocistos fixadores de nitrogênio que não podem mais se dividir. Isso é o mais perto que as bactérias chegam da pluricelularidade, e ainda está muito longe de um tecido.",
+      "across_prokaryotes": "Biofilmes são universais — bactérias e arqueias igualmente — e provavelmente são o estado normal da vida microbiana, sendo as células nadadoras a exceção. **A esporulação não é universal**: é uma especialidade de alguns Firmicutes Gram-positivos como *Bacillus* e *Clostridium*, cujos endosporos sobrevivem à fervura, à secagem e a anos de inanição. É por isso que o *C. difficile* se espalha em hospitais e por isso as conservas precisam atingir temperaturas que matem os esporos de *C. botulinum*. A E. coli e a maioria das Gram-negativas não têm essa opção. A transformação natural é comum em algumas espécies, *Streptococcus pneumoniae* e *Bacillus subtilis* entre elas, e ausente em outras. As arqueias também trocam DNA, às vezes por fusão celular direta, algo sem equivalente próximo em bactérias."
+    }
+  }
+}
