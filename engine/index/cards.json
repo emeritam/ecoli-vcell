@@ -1433,6 +1433,299 @@
     },
     "across_prokaryotes": "The chemistry is universal but the parts are not. Bacteria use DNA polymerase III with a beta sliding clamp; **archaea use B-family and D-family polymerases with PCNA**, the same clamp eukaryotes use, and they load it with an RFC-like loader. Archaeal origin recognition uses Orc1/Cdc6 proteins rather than DnaA, and many archaea fire from several origins on one circular chromosome — something no bacterium does. Primase differs too: bacteria use DnaG, archaea use a eukaryote-like primase. If you are learning replication to understand eukaryotes, the archaeal version is the better bridge."
   },
+  "ecoli-in-the-lab": {
+    "id": "ecoli-in-the-lab",
+    "title": "E. coli in the lab: why this organism, and what it costs",
+    "aliases": [
+      "why E. coli",
+      "why this organism",
+      "model organism",
+      "protein expression",
+      "recombinant protein",
+      "how do you make a protein",
+      "overexpression",
+      "expression vector",
+      "expression plasmid",
+      "T7 promoter",
+      "pET",
+      "BL21",
+      "BL21(DE3)",
+      "IPTG",
+      "induction",
+      "auto-induction",
+      "inclusion bodies from overexpression",
+      "my protein is insoluble",
+      "why won't my protein express",
+      "solubility tag",
+      "MBP",
+      "selenomethionine",
+      "SeMet",
+      "codon optimisation",
+      "rare codons",
+      "cloning",
+      "transforming competent cells",
+      "expression host"
+    ],
+    "level": "intro",
+    "summary": "Nearly everything known about this cell was learned from an organism picked for convenience, and that same convenience made it the default factory for other organisms' proteins. Its genome was finished in 1997: 4,639,221 base pairs and 4,288 protein-coding genes, 38% of which had no attributed function at the time. The standard way to make a protein here puts the gene behind a T7 promoter — a sequence that does not occur naturally in E. coli — so nothing reads it until T7 RNA polymerase is supplied; once it is, the target can pass half of the cell's total protein within three hours. The rest of this card is what that convenience costs you.",
+    "detail": "**Why this organism.** The K-12 genome was the first thing that made E. coli fully legible: 4,639,221 base pairs, 4,288 annotated protein-coding genes, and — a detail worth keeping in mind whenever this model looks complete — 38% of those genes had no attributed function when the sequence was published. The largest family of paralogues in the cell is 80 ABC transporters.\n\n**The T7 system, and why it is so sharp.** T7 RNA polymerase is highly selective for its own promoters, and those promoters do not occur naturally in E. coli. So a cloned gene behind a T7 promoter is invisible to the cell until you deliver the polymerase. A small amount of T7 RNA polymerase, from a single cloned copy of T7 gene 1, is enough to drive high-level transcription from a multicopy plasmid — so active that transcription by the cell's own RNA polymerase is greatly decreased. When the message is translated efficiently, the target protein can accumulate to greater than 50% of total cell protein in three hours or less.\n\n**The same property is why your toxic construct will not clone.** With gene 1 resident in the chromosome, even the very low basal level of T7 RNA polymerase in an *uninduced* cell can prevent the establishment of plasmids carrying toxic target genes, or make the plasmid unstable. The construct that never gives colonies, or gives colonies that have deleted your insert, is usually failing here — before induction, not during it.\n\n**Induction, and the lactose problem.** Sporadic unintended induction of T7 expression strains in complex media is almost certainly caused by small amounts of lactose. Glucose prevents induction by lactose; amino acids inhibit it during log-phase growth; high aeration inhibits it at low lactose concentrations. Turning those facts around gives auto-induction: media formulated so that cultures induce themselves on reaching saturation, with yields typically several-fold higher than conventional IPTG induction and no need to watch an OD. Auto-inducing media have also been formulated for labelling with selenomethionine, ^15^N and ^13^C — and selenomethionine labelling is equally efficient in the methionine auxotroph B834(DE3) or in the prototroph BL21(DE3).\n\n**When the cell fights back.** Over-production is not simply a yield problem. Across seven membrane proteins tested in BL21(DE3), induction killed most of the host cells — and the same was seen with ten globular proteins. Protein over-production in this system is limited or prevented by bacterial cell death. The widely used hosts C41(DE3) and C43(DE3) were selected from the few survivors of exactly that: C41(DE3) from cells expressing a mitochondrial carrier protein, and C43(DE3) from C41(DE3) cells carrying the plasmid for subunit b of the F-ATPase.\n\n**Inclusion bodies.** When folding loses the race against synthesis, the product collects as dense aggregates. This is a significant hurdle for therapeutic protein production, and it sets the whole downstream route: isolation, solubilisation, refolding, then purification, with losses at each step. Inclusion bodies are no longer only a nuisance — their structure is ordered enough that they are now being used deliberately in drug delivery and materials.\n\n**Codons, carefully.** The folk rule that rare codons explain poor expression is only conditionally true. Codon usage is relevant to protein levels when the mRNA's 5' secondary structure is not strong; where that structure is strong, it dominates. Natural E. coli genes have weaker 5' structures than the engineered GFP variants the argument was originally built on. Codon-optimising before checking the 5' end is a common way to spend money without changing anything.\n\n**Disulfides.** DsbA, in the periplasm, catalyses disulfide bond formation, and its oxidising power comes from the oxidised form being the less stable of its two redox states — a strained conformation relaxing as it hands the bond over. That is why a disulfide-bonded target is commonly directed through SecYEG into the periplasm rather than left in the cytoplasm.",
+    "key_points": [
+      "The K-12 genome is 4,639,221 bp with 4,288 protein-coding genes; 38% had no attributed function when published",
+      "T7 promoters do not occur naturally in E. coli, so a T7 construct is silent until T7 RNA polymerase is supplied",
+      "An induced target can exceed 50% of total cell protein in three hours or less",
+      "The leakiness of the same system is why toxic constructs will not clone — basal polymerase destabilises the plasmid before induction",
+      "Over-production frequently kills the host; C41(DE3) and C43(DE3) were selected from the survivors",
+      "Unintended induction in rich media comes from traces of lactose — which is also what auto-induction media exploit deliberately",
+      "Rare codons matter mainly when the 5' mRNA structure is weak; they are not a general explanation for poor expression",
+      "Disulfide-bonded targets go to the periplasm, where DsbA forms the bonds"
+    ],
+    "ingredients": [
+      "lacI",
+      "lacZ",
+      "araC",
+      "rnap",
+      "ribosome",
+      "ef_tu",
+      "groELS",
+      "dnaK",
+      "clpXP",
+      "lon",
+      "secYEG",
+      "dsbA",
+      "dsbB",
+      "dsbC",
+      "degP",
+      "malE",
+      "trxA",
+      "trxB"
+    ],
+    "scene": {
+      "focus": "cytoplasm",
+      "highlight": [
+        "rnap",
+        "ribosome",
+        "groELS",
+        "clpXP"
+      ],
+      "steps": [
+        {
+          "caption": "A T7 promoter is invisible to the cell's own RNA polymerase. The construct sits silent until T7 RNA polymerase is supplied — and LacI holds even that shut.",
+          "highlight": [
+            "rnap",
+            "lacI",
+            "lacZ"
+          ],
+          "focus": "nucleoid"
+        },
+        {
+          "caption": "Induced, the target message can saturate the translation machinery and pass half the cell's total protein in three hours.",
+          "highlight": [
+            "ribosome",
+            "ef_tu"
+          ],
+          "focus": "cytoplasm"
+        },
+        {
+          "caption": "Chaperones buy folding time; proteases take back what misfolds. Your yield is what survives both.",
+          "highlight": [
+            "groELS",
+            "dnaK",
+            "clpXP",
+            "lon"
+          ],
+          "focus": "cytoplasm"
+        },
+        {
+          "caption": "A protein needing disulfide bonds is sent through SecYEG to the periplasm, where DsbA and DsbC form and reshuffle them.",
+          "highlight": [
+            "secYEG",
+            "dsbA",
+            "dsbB",
+            "dsbC",
+            "degP"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Fusion partners such as MBP are used to drag a reluctant protein into solution — a workaround, not a fix.",
+          "highlight": [
+            "malE"
+          ],
+          "focus": "cytoplasm"
+        }
+      ]
+    },
+    "contrast": {
+      "not_in_ecoli": [
+        "endoplasmic reticulum",
+        "Golgi",
+        "transfection",
+        "cell culture",
+        "serum",
+        "N-linked glycan",
+        "secretory pathway",
+        "nucleus"
+      ],
+      "explanation": "A eukaryotic cell makes a secreted protein through a dedicated set of compartments: translocation into the ER, folding and disulfide formation there, sugars added and trimmed on the way out. E. coli has none of those compartments. Its only 'outside the cytoplasm' is the periplasm, reached through SecYEG, and that is where DsbA forms disulfide bonds instead. For a protein that genuinely depends on a eukaryotic compartment, no expression strain repairs the mismatch and the work moves to insect or mammalian cells. The practical consequence is worth stating plainly: when someone says a protein 'did not express in E. coli', the step that failed is far more often folding, toxicity or degradation than transcription."
+    },
+    "across_prokaryotes": "That E. coli is the default host is a fact about convenience, not about bacteria. **A Gram-positive host such as Bacillus has no outer membrane**, so a protein exported across its single membrane goes straight into the culture medium rather than being trapped in a periplasm — which changes the entire downstream workflow, usually for the better. **Thermophilic and archaeal proteins are often easy guests here**, precisely because they are rigid and tend to fold without assistance; that same rigidity is why they are over-represented among solved structures. And for much of the bacterial tree the question does not arise in this form at all: many lineages have never been grown in culture, so their proteins are reached by synthesising the gene and putting it back into — once again — E. coli. The lab's picture of 'a bacterium' is substantially a picture of this one organism.",
+    "related": [
+      "transcription-translation",
+      "protein-quality-control",
+      "where-these-shapes-come-from"
+    ],
+    "sources": [
+      {
+        "label": "Blattner et al. 1997, The complete genome sequence of Escherichia coli K-12, Science 277:1453",
+        "doi": "10.1126/science.277.5331.1453"
+      },
+      {
+        "label": "Studier & Moffatt 1986, Use of bacteriophage T7 RNA polymerase to direct selective high-level expression of cloned genes, J Mol Biol 189:113",
+        "doi": "10.1016/0022-2836(86)90385-2"
+      },
+      {
+        "label": "Studier 2005, Protein production by auto-induction in high density shaking cultures, Protein Expr Purif 41:207",
+        "doi": "10.1016/j.pep.2005.01.016"
+      },
+      {
+        "label": "Miroux & Walker 1996, Over-production of proteins in Escherichia coli: mutant hosts that allow synthesis of some membrane proteins and globular proteins at high levels, J Mol Biol 260:289",
+        "doi": "10.1006/jmbi.1996.0399"
+      },
+      {
+        "label": "Supek & Smuc 2010, On relevance of codon usage to expression of synthetic and natural genes in Escherichia coli, Genetics 185:1129",
+        "doi": "10.1534/genetics.110.115477"
+      },
+      {
+        "label": "Kachhawaha et al. 2023, Bioprocessing of recombinant proteins from Escherichia coli inclusion bodies, Prep Biochem Biotechnol 53:728",
+        "doi": "10.1080/10826068.2022.2155835"
+      },
+      {
+        "label": "Li & Hu 2002, Redox properties and conformational changes of DsbA protein from Escherichia coli periplasm, Acta Biochim Biophys Sin 34:583",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12198560/"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "provenance": "claude-sourced",
+      "by": null,
+      "date": null,
+      "notes": "Drafted while reading the cited sources; every number here comes from one of them. SOURCED AND SOLID: genome figures and the 38% unannotated share (Blattner 1997); T7 promoter absence in E. coli, >50% total cell protein in <=3 h, and basal-polymerase plasmid instability (Studier & Moffatt 1986); the lactose/glucose/aeration behaviour and the several-fold auto-induction advantage (Studier 2005); host death on induction and the selection of C41/C43 (Miroux & Walker 1996); the conditional role of codon usage (Supek & Smuc 2010); DsbA as periplasmic oxidase with the oxidised form less stable (Li & Hu 2002). LEAST CONFIDENT / NOT VERIFIED HERE: (1) the claim that the cytoplasm is a reducing compartment is implied by the DsbA/periplasm logic but I did not retrieve a source for it, and trxA/trxB/grxA are listed as ingredients on that reasoning alone; (2) E. coli's lack of N-linked glycosylation is stated in the contrast section from general knowledge only - my search for a Campylobacter/E. coli glycosylation-transfer source returned nothing, so this needs a citation or removal; (3) 'many lineages have never been grown in culture' in across_prokaryotes is unsourced and deliberately carries no number; (4) the Bacillus secretion advantage and the claim that thermophilic proteins are over-represented among solved structures are both unsourced here - the second overlaps where-these-shapes-come-from, which makes a similar point about the PDB being a sample of what was tractable; (5) the DsbA citation is a Chinese-language paper with no DOI, found via PubMed - it supports the claim but a stronger English-language reference would be better. NOT COVERED, deliberately: His-tag and IMAC purification, doubling time, and plasmid copy number, because I could not source figures for them and rule 3 says leave them out rather than estimate."
+    },
+    "i18n": {
+      "es": {
+        "title": "E. coli en el laboratorio: por qué este organismo, y qué cuesta",
+        "aliases": [
+          "por qué E. coli",
+          "por qué este organismo",
+          "organismo modelo",
+          "expresión de proteínas",
+          "proteína recombinante",
+          "cómo se produce una proteína",
+          "sobreexpresión",
+          "vector de expresión",
+          "plásmido de expresión",
+          "promotor T7",
+          "pET",
+          "BL21",
+          "BL21(DE3)",
+          "IPTG",
+          "inducción",
+          "autoinducción",
+          "cuerpos de inclusión por sobreexpresión",
+          "mi proteína es insoluble",
+          "por qué no se expresa mi proteína",
+          "etiqueta de solubilidad",
+          "MBP",
+          "selenometionina",
+          "SeMet",
+          "optimización de codones",
+          "codones raros",
+          "clonación",
+          "transformación de células competentes",
+          "cepa de expresión"
+        ],
+        "summary": "Casi todo lo que se sabe de esta célula se aprendió de un organismo elegido por comodidad, y esa misma comodidad lo convirtió en la fábrica por defecto para proteínas de otros organismos. Su genoma se terminó en 1997: 4.639.221 pares de bases y 4.288 genes codificantes, de los cuales un 38% no tenía función atribuida entonces. La forma habitual de producir una proteína aquí coloca el gen detrás de un promotor T7 —una secuencia que no existe de forma natural en E. coli—, así que nada lo lee hasta que se suministra la ARN polimerasa de T7; cuando se hace, el producto puede superar la mitad de la proteína total de la célula en tres horas. El resto de esta ficha es lo que esa comodidad cuesta.",
+        "key_points": [
+          "El genoma de K-12 tiene 4.639.221 pb y 4.288 genes codificantes; el 38% no tenía función atribuida al publicarse",
+          "Los promotores T7 no existen de forma natural en E. coli: la construcción está muda hasta que se aporta la ARN polimerasa de T7",
+          "Inducido, el producto puede superar el 50% de la proteína total de la célula en tres horas o menos",
+          "La fuga de ese mismo sistema explica por qué no se clona una construcción tóxica: la polimerasa basal desestabiliza el plásmido antes de inducir",
+          "La sobreproducción mata al hospedador con frecuencia; C41(DE3) y C43(DE3) se seleccionaron entre los supervivientes",
+          "La inducción no deseada en medios ricos viene de trazas de lactosa, que es justo lo que explotan los medios de autoinducción",
+          "Los codones raros importan sobre todo cuando la estructura 5' del ARNm es débil; no explican por sí solos una mala expresión",
+          "Las proteínas con puentes disulfuro se dirigen al periplasma, donde DsbA los forma"
+        ],
+        "not_in_ecoli": [
+          "retículo endoplásmico",
+          "aparato de Golgi",
+          "transfección",
+          "cultivo celular",
+          "suero",
+          "glicano N-unido",
+          "vía secretora",
+          "núcleo"
+        ],
+        "contrast": "Una célula eucariota fabrica una proteína secretada a través de un conjunto de compartimentos dedicados: translocación al retículo endoplásmico, plegamiento y formación de puentes disulfuro allí, y azúcares añadidos y recortados a la salida. E. coli no tiene ninguno de esos compartimentos. Su único «fuera del citoplasma» es el periplasma, al que se llega por SecYEG, y es ahí donde DsbA forma los puentes disulfuro. Para una proteína que depende de verdad de un compartimento eucariota, ninguna cepa de expresión arregla el desajuste y el trabajo se traslada a células de insecto o de mamífero. La consecuencia práctica conviene decirla claro: cuando alguien dice que una proteína «no se expresó en E. coli», el paso que falló suele ser el plegamiento, la toxicidad o la degradación, mucho más que la transcripción.",
+        "across_prokaryotes": "Que E. coli sea el hospedador por defecto es un hecho sobre la comodidad, no sobre las bacterias. **Un hospedador Gram positivo como Bacillus no tiene membrana externa**, así que una proteína exportada a través de su única membrana pasa directamente al medio de cultivo en lugar de quedar atrapada en un periplasma, lo que cambia todo el procesamiento posterior, normalmente para mejor. **Las proteínas termófilas y arqueanas suelen ser huéspedes fáciles aquí**, precisamente porque son rígidas y tienden a plegarse sin ayuda; esa misma rigidez explica que estén sobrerrepresentadas entre las estructuras resueltas. Y para buena parte del árbol bacteriano la pregunta ni siquiera se plantea así: muchos linajes nunca se han cultivado, de modo que a sus proteínas se llega sintetizando el gen y metiéndolo —otra vez— en E. coli. La imagen que el laboratorio tiene de «una bacteria» es en buena medida la imagen de este organismo."
+      },
+      "pt": {
+        "title": "E. coli no laboratório: por que este organismo, e o que isso custa",
+        "aliases": [
+          "por que E. coli",
+          "por que este organismo",
+          "organismo modelo",
+          "expressão de proteínas",
+          "proteína recombinante",
+          "como se produz uma proteína",
+          "superexpressão",
+          "vetor de expressão",
+          "plasmídeo de expressão",
+          "promotor T7",
+          "pET",
+          "BL21",
+          "BL21(DE3)",
+          "IPTG",
+          "indução",
+          "autoindução",
+          "corpos de inclusão por superexpressão",
+          "minha proteína está insolúvel",
+          "por que minha proteína não expressa",
+          "etiqueta de solubilidade",
+          "MBP",
+          "selenometionina",
+          "SeMet",
+          "otimização de códons",
+          "códons raros",
+          "clonagem",
+          "transformação de células competentes",
+          "cepa de expressão"
+        ],
+        "summary": "Quase tudo o que se sabe desta célula foi aprendido de um organismo escolhido por conveniência, e essa mesma conveniência fez dele a fábrica padrão para proteínas de outros organismos. Seu genoma foi concluído em 1997: 4.639.221 pares de bases e 4.288 genes codificantes, dos quais 38% não tinham função atribuída na época. A maneira usual de produzir uma proteína aqui coloca o gene atrás de um promotor T7 — uma sequência que não ocorre naturalmente em E. coli —, de modo que nada o lê até que a RNA polimerase de T7 seja fornecida; quando é, o produto pode passar de metade da proteína total da célula em três horas. O resto desta ficha é o que essa conveniência custa.",
+        "key_points": [
+          "O genoma de K-12 tem 4.639.221 pb e 4.288 genes codificantes; 38% sem função atribuída na publicação",
+          "Promotores T7 não ocorrem naturalmente em E. coli: a construção fica muda até que a RNA polimerase de T7 seja fornecida",
+          "Induzido, o produto pode ultrapassar 50% da proteína total da célula em três horas ou menos",
+          "O vazamento desse mesmo sistema explica por que uma construção tóxica não clona: a polimerase basal desestabiliza o plasmídeo antes da indução",
+          "A superprodução frequentemente mata o hospedeiro; C41(DE3) e C43(DE3) foram selecionadas entre os sobreviventes",
+          "A indução não intencional em meios ricos vem de traços de lactose — exatamente o que os meios de autoindução exploram",
+          "Códons raros importam sobretudo quando a estrutura 5' do mRNA é fraca; não explicam sozinhos uma expressão ruim",
+          "Proteínas com pontes dissulfeto são dirigidas ao periplasma, onde DsbA as forma"
+        ],
+        "not_in_ecoli": [
+          "retículo endoplasmático",
+          "complexo de Golgi",
+          "transfecção",
+          "cultura de células",
+          "soro",
+          "glicano N-ligado",
+          "via secretora",
+          "núcleo"
+        ],
+        "contrast": "Uma célula eucariótica fabrica uma proteína secretada através de um conjunto dedicado de compartimentos: translocação para o retículo endoplasmático, enovelamento e formação de pontes dissulfeto ali, açúcares adicionados e aparados na saída. A E. coli não tem nenhum desses compartimentos. Seu único «fora do citoplasma» é o periplasma, alcançado por SecYEG, e é lá que DsbA forma as pontes dissulfeto. Para uma proteína que realmente depende de um compartimento eucariótico, nenhuma cepa de expressão corrige o descompasso e o trabalho migra para células de inseto ou de mamífero. Vale dizer a consequência prática sem rodeios: quando alguém diz que uma proteína «não expressou em E. coli», a etapa que falhou é muito mais frequentemente o enovelamento, a toxicidade ou a degradação do que a transcrição.",
+        "across_prokaryotes": "Que a E. coli seja o hospedeiro padrão é um fato sobre conveniência, não sobre bactérias. **Um hospedeiro Gram-positivo como Bacillus não tem membrana externa**, então uma proteína exportada através de sua única membrana vai direto para o meio de cultura em vez de ficar presa num periplasma — o que muda todo o processamento seguinte, em geral para melhor. **Proteínas termofílicas e de arqueias costumam ser hóspedes fáceis aqui**, justamente por serem rígidas e tenderem a enovelar sem ajuda; essa mesma rigidez explica por que estão super-representadas entre as estruturas resolvidas. E para boa parte da árvore bacteriana a pergunta nem se coloca assim: muitas linhagens nunca foram cultivadas, de modo que suas proteínas são alcançadas sintetizando o gene e colocando-o — mais uma vez — em E. coli. A imagem que o laboratório tem de «uma bactéria» é em boa medida a imagem deste organismo."
+      }
+    }
+  },
   "energy-and-atp": {
     "id": "energy-and-atp",
     "title": "Where the energy comes from",
@@ -2710,6 +3003,365 @@
         ],
         "contrast": "Suas células conseguem engolir coisas inteiras: um trecho de membrana invagina, estrangula e leva a carga ao citoplasma dentro de uma vesícula. As bactérias praticamente nunca fazem isso. Com uma parede rígida por fora da membrana não há o que invaginar, então tudo precisa atravessar como moléculas individuais por uma proteína dedicada. É por isso que as bactérias captam DNA, ferro e vitaminas por receptores específicos de alta afinidade em vez de englobá-los, e por isso uma bactéria não pode comer outra célula.",
         "across_prokaryotes": "A lógica do transporte é universal: ATP ou gradiente iônico, canal ou carreador ou bomba. O que muda é a geografia. **As Gram-positivas não têm membrana externa**, então não há porinas nem sistema TonB para alimentar através de um periplasma; as proteínas de ligação ao substrato ficam ancoradas à membrana como lipoproteínas em vez de flutuarem livres. **As arqueias usam a mesma arquitetura de transportadores ABC** — uma das famílias de proteínas mais antigas que existem — mas muitas bombeiam sódio em vez de prótons, e as halófilas extremas mantêm potássio intracelular molar por bombas dedicadas só para se equilibrarem osmoticamente em salmoura saturada. O sistema Sec é universal nos três domínios; o Tat é encontrado em bactérias, arqueias e cloroplastos. Os canais mecanossensíveis também são universais, pela razão óbvia de que sobre qualquer célula pode cair água."
+      }
+    }
+  },
+  "metals-and-metalloproteins": {
+    "id": "metals-and-metalloproteins",
+    "title": "Metals: the atoms the cell cannot make",
+    "aliases": [
+      "metals",
+      "metalloprotein",
+      "metal cofactor",
+      "iron",
+      "iron-sulfur cluster",
+      "Fe-S cluster",
+      "4Fe-4S",
+      "2Fe-2S",
+      "zinc",
+      "copper",
+      "manganese",
+      "nickel",
+      "molybdenum",
+      "cofactor",
+      "siderophore",
+      "enterobactin",
+      "iron uptake",
+      "iron starvation",
+      "metal toxicity",
+      "heavy metals",
+      "why does the cell need iron",
+      "Fur",
+      "IscR",
+      "isc operon",
+      "suf operon",
+      "XAS",
+      "EXAFS",
+      "XANES",
+      "X-ray absorption spectroscopy",
+      "how do you see a metal in a protein",
+      "metal homeostasis",
+      "mismetallation",
+      "trace element"
+    ],
+    "level": "intro",
+    "summary": "A cell can build every one of its own atoms into molecules except the metals, which have to be taken from outside and then put in exactly the right place. Almost half of all enzymes must associate with a particular metal to function, so this is not a minor accounting problem: it is a condition of the cell working at all. The difficulty is that the chemistry which makes a metal useful also makes it dangerous and hard to tell apart from its neighbours, so E. coli spends real effort on acquiring metals, on sensing how much it has, and on getting the right one into each site. Seeing where a metal actually sits is its own problem, and the method built for it is X-ray absorption spectroscopy.",
+    "detail": "**Why metals are a special case.** Almost half of all enzymes must associate with a particular metal to function. Metal availability has changed over geological time and varies between habitats, yet inside a cell it is held within vital limits — which requires sensors, and requires those sensors to distinguish correctly between inorganic elements that are chemically similar. That last requirement is the hard one, and it is where metal biology stops being bookkeeping and becomes a real problem of molecular recognition.\n\n**Iron-sulfur clusters, and the two systems that build them.** E. coli builds Fe-S clusters with two parallel machineries, Isc and Suf. A cluster is assembled *de novo* on a scaffold — IscU in the Isc system, SufB in Suf — and then handed to an A-type carrier, IscA or SufA, and onward to ErpA before reaching the final apoprotein. The routes are not interchangeable in detail: different target proteins take different paths, apparently depending on whether they need a [2Fe-2S] or a [4Fe-4S] cluster, and a high level of SufA can bypass the requirement for ErpA.\n\n**The cell senses its own assembly line.** IscR, encoded immediately upstream of the assembly genes, is itself an Fe-S protein: isolated anaerobically it carries a [2Fe-2S]^1+^ cluster. It represses the iscRSUA operon, and that repression is significantly reduced in strains lacking assembly components. So the regulator reports on the very process it regulates — if cluster assembly is failing, IscR cannot be loaded, repression lifts, and the cell makes more assembly machinery. It is a thermostat whose sensor is the product.\n\n**Getting iron in at all.** Iron is abundant and almost entirely unavailable, so E. coli secretes enterobactin, built by the Ent enzymes, and recovers the iron-loaded siderophore through dedicated outer membrane receptors such as FepA — transporters that need energy from the inner membrane, delivered by TonB with ExbB/ExbD, because the outer membrane has no gradient of its own to spend. Once inside, iron is stored on bacterioferritin and ferritin, and Fur sets the whole programme according to how much iron there is.\n\n**The right metal in the right site.** Getting a metal in is not the same as getting the correct metal in. Zinc overload inhibits Fe-S cluster biogenesis while leaving already-assembled clusters intact — IscU, IscA and ferredoxin all bind zinc strongly, and mutating their conserved cysteines to serine abolishes that binding, which says plainly that zinc is competing for the same thiol sites iron should occupy. Copper does the same thing and does it worse without oxygen: anaerobically, E. coli accumulates more intracellular copper, and 0.2 mM copper(II) chloride in rich medium largely inactivates Fe-S proteins by blocking their assembly, while proteins with no Fe-S cluster are unaffected. Metal toxicity here is specific, not general — it is a mis-filled site, not corrosion.\n\n**How you see it: X-ray absorption spectroscopy.** Most structural methods tell you where the protein is; XAS tells you about the metal. Tuning to an element's absorption edge makes the measurement element-specific, so the signal comes from that metal and nothing else in the sample. The near-edge region (XANES) reports on oxidation state and site geometry; the extended fine structure (EXAFS) gives the identity, number and distance of the atoms immediately around the metal. It needs no crystal and very little sample preparation, and it is one of the few routes to metals that are spectroscopically silent by other means — Zn(II) and Cu(I) have completely filled valence bands and are invisible to the techniques that rely on d-d transitions or unpaired spins. The honest limitation is in the averaging: the signal is the mean of every atom of that element in the sample, so a mixture of sites gives a mixed answer, which is what makes it hard to use on whole cells or lysates without first separating the species.",
+    "key_points": [
+      "Almost half of all enzymes must associate with a particular metal to function",
+      "Metals cannot be synthesised — only acquired, sensed and placed correctly",
+      "E. coli builds Fe-S clusters with two parallel systems, Isc and Suf, assembling on IscU or SufB scaffolds and delivering through carriers IscA/SufA and ErpA",
+      "IscR is itself a [2Fe-2S] protein that represses the assembly operon, so the cell regulates assembly using the product of assembly",
+      "Iron is abundant but unavailable: enterobactin scavenges it, FepA takes it back in, and TonB-ExbBD pays for transport the outer membrane cannot pay for itself",
+      "Zinc and copper poison the cell specifically, by occupying the thiol sites where iron belongs and blocking Fe-S assembly — pre-assembled clusters survive",
+      "Copper does this far more severely without oxygen, where E. coli accumulates more of it",
+      "XAS is element-specific, needs no crystal, and reaches Zn(II) and Cu(I) that other spectroscopies cannot — but it averages over every site in the sample"
+    ],
+    "ingredients": [
+      "iscR",
+      "iscA",
+      "hscA",
+      "hscB",
+      "fdx",
+      "iscX",
+      "sufA",
+      "sufB",
+      "sufC",
+      "sufD",
+      "sufE",
+      "sufS",
+      "erpA",
+      "nfuA",
+      "fur",
+      "zur",
+      "mntR",
+      "entB",
+      "entE",
+      "entF",
+      "fepA",
+      "fepB",
+      "tonB",
+      "exbBD",
+      "fhuA",
+      "bfr",
+      "ftnA",
+      "sodA",
+      "sodB",
+      "sodC",
+      "copA",
+      "cueO",
+      "zntA",
+      "mntH",
+      "nikA",
+      "modA",
+      "hemH",
+      "nrdB",
+      "sdh",
+      "complex_I"
+    ],
+    "scene": {
+      "focus": "cytoplasm",
+      "highlight": [
+        "iscR",
+        "iscA",
+        "sufB",
+        "fdx",
+        "fur"
+      ],
+      "steps": [
+        {
+          "caption": "Iron is everywhere and almost none of it is available. E. coli makes enterobactin to go and take it.",
+          "highlight": [
+            "entB",
+            "entE",
+            "entF"
+          ],
+          "focus": "cytoplasm"
+        },
+        {
+          "caption": "The loaded siderophore comes back through FepA — and the outer membrane has no gradient to spend, so TonB and ExbB/ExbD pay for the transport from the inner membrane.",
+          "highlight": [
+            "fepA",
+            "fepB",
+            "tonB",
+            "exbBD",
+            "fhuA"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Clusters are built de novo on a scaffold and handed along carriers to the apoprotein that needs them.",
+          "highlight": [
+            "iscA",
+            "sufA",
+            "sufB",
+            "erpA",
+            "nfuA",
+            "hscA",
+            "hscB"
+          ],
+          "focus": "cytoplasm"
+        },
+        {
+          "caption": "IscR carries a [2Fe-2S] cluster and represses the very operon that builds clusters — a thermostat whose sensor is the product.",
+          "highlight": [
+            "iscR",
+            "fdx",
+            "iscX"
+          ],
+          "focus": "nucleoid"
+        },
+        {
+          "caption": "Zinc and copper poison by occupying the thiol sites where iron belongs, so the cell pumps them back out.",
+          "highlight": [
+            "zntA",
+            "copA",
+            "cueO",
+            "zur"
+          ],
+          "focus": "membrane"
+        },
+        {
+          "caption": "Where the metals end up: respiration, superoxide defence, ribonucleotide reduction, haem.",
+          "highlight": [
+            "complex_I",
+            "sdh",
+            "sodA",
+            "sodB",
+            "sodC",
+            "nrdB",
+            "hemH",
+            "bfr",
+            "ftnA"
+          ],
+          "focus": "cytoplasm"
+        }
+      ]
+    },
+    "contrast": {
+      "not_in_ecoli": [
+        "transferrin",
+        "haemoglobin",
+        "ceruloplasmin",
+        "hepcidin",
+        "metallothionein",
+        "lysosome",
+        "mitochondrial ISC export"
+      ],
+      "explanation": "Your cells run the same chemistry, but they inherited the machine to do it. The mitochondrial iron-sulfur cluster assembly (ISC) machinery is bacteria-derived, and Fe-S protein biogenesis has emerged as the essential and minimal function of mitochondria — not ATP production. It works in three steps: a [2Fe-2S] cluster built de novo on a scaffold, Hsp70 chaperone-mediated trafficking and insertion into [2Fe-2S] targets, then conversion to [4Fe-4S] and insertion into those recipients. Because the first two steps are also required for cytosolic and nuclear Fe-S proteins, a eukaryotic cell cannot make its cytosolic Fe-S proteins without a mitochondrion — which is a large part of why mitochondria are not optional. A separate cytosolic assembly system (CIA) handles the rest, and of roughly 20 assembly components more than ten are encoded by essential genes. So the contrast is not that E. coli does something you do not. It is that E. coli does in one compartment what you do across three, using machinery your ancestors took from a cell like this one."
+    },
+    "across_prokaryotes": "Metal demand follows metabolism, so it varies far more across prokaryotes than most cell biology does. **Anaerobes and many archaea rely more heavily on Fe-S chemistry** than an aerobe like E. coli can afford to, because oxygen destroys exposed clusters — the same reason E. coli's copper problem is so much worse anaerobically is the reason strict anaerobes organise their chemistry around metals that an aerobic cell handles cautiously. Nitrogen-fixing bacteria add a requirement for molybdenum in nitrogenase that E. coli does not have, and some archaea use tungsten where other organisms use molybdenum. **Gram-positives have no periplasm and no outer membrane**, so the TonB-ExbBD arrangement described here has no counterpart in them: with only one membrane to cross, there is no energetically isolated compartment needing to import power from inside, and siderophore recapture works through surface lipoproteins instead. The deep point is that metal availability itself has changed over geological time and still varies between habitats, so which metals a given lineage is built around is partly a record of where and when it evolved.",
+    "related": [
+      "energy-and-atp",
+      "enzymes-and-metabolism",
+      "membrane-transport",
+      "where-these-shapes-come-from"
+    ],
+    "sources": [
+      {
+        "label": "Waldron, Rutherford, Ford & Robinson 2009, Metalloproteins and metal sensing, Nature 460:823",
+        "doi": "10.1038/nature08300"
+      },
+      {
+        "label": "Schwartz et al. 2001, IscR, an Fe-S cluster-containing transcription factor, represses expression of Escherichia coli genes encoding Fe-S cluster assembly proteins, PNAS 98:14895",
+        "doi": "10.1073/pnas.251550898"
+      },
+      {
+        "label": "Vinella et al. 2013, In vivo [Fe-S] cluster acquisition by IscR and NsrR, two stress regulators in Escherichia coli, Mol Microbiol 87:493",
+        "doi": "10.1111/mmi.12135"
+      },
+      {
+        "label": "Li et al. 2019, Zinc toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 85:e01967-18",
+        "doi": "10.1128/AEM.01967-18"
+      },
+      {
+        "label": "Tan et al. 2017, Anaerobic copper toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 83:e00867-17",
+        "doi": "10.1128/AEM.00867-17"
+      },
+      {
+        "label": "Lill & Freibert 2020, Mechanisms of mitochondrial iron-sulfur protein biogenesis, Annu Rev Biochem 89:471",
+        "doi": "10.1146/annurev-biochem-013118-111540"
+      },
+      {
+        "label": "Lill & Muhlenhoff 2005, Iron-sulfur-protein biogenesis in eukaryotes, Trends Biochem Sci 30:133",
+        "doi": "10.1016/j.tibs.2005.01.006"
+      },
+      {
+        "label": "Zhang 2019, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1876:179",
+        "doi": "10.1007/978-1-4939-8864-8_12"
+      },
+      {
+        "label": "Ward et al. 2014, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1122:171",
+        "doi": "10.1007/978-1-62703-794-5_12"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "provenance": "claude-sourced",
+      "by": null,
+      "date": null,
+      "notes": "Drafted while reading the cited sources. Mery is an XAS specialist - the XAS paragraph is the one she should rewrite outright, and it is written deliberately plainly so there is something to push against. SOURCED AND SOLID: 'almost half of all enzymes' and the geological/habitat variation in metal availability (Waldron 2009); IscR as a [2Fe-2S] regulator repressing iscRSUA, with repression reduced in assembly-null strains (Schwartz 2001); IscU/SufB scaffolds, IscA/SufA and ErpA carriers, target-dependent routes and SufA bypassing ErpA (Vinella 2013); zinc inhibiting biogenesis but not pre-assembled clusters, with cysteine-to-serine abolishing zinc binding (Li 2019); anaerobic copper accumulation, the 0.2 mM CuCl2 figure, and Fe-S specificity of the effect (Tan 2017); the mitochondrial ISC contrast, three-step mechanism, ~20 components and >10 essential genes (Lill & Freibert 2020; Lill & Muhlenhoff 2005); XAS element specificity, XANES/EXAFS division, minimal sample prep, access to spectroscopically silent Zn(II)/Cu(I), and the averaging limitation (Zhang 2019; Ward 2014). LEAST CONFIDENT / NOT VERIFIED HERE: (1) the whole enterobactin and TonB-ExbBD paragraph is written from general knowledge - I could not retrieve a source for enterobactin biosynthesis, FepA recapture, or TonB energisation in the time available, so every claim in it needs a citation before use, and no number appears in it on purpose; (2) likewise Fur as the global iron regulator and bacterioferritin/ferritin as iron stores - stated without a retrieved source; (3) across_prokaryotes is the weakest section: the anaerobe/archaeal Fe-S reliance, nitrogenase molybdenum, archaeal tungsten, and the Gram-positive surface-lipoprotein route are all unsourced here, though the final sentence about geological variation is Waldron 2009; (4) IscR is described as 'encoded immediately upstream of the assembly genes', which is Schwartz 2001's wording for iscRSUA - note that iscS and iscU are NOT present in this repository's ingredients bundle, so the prose names them but the ingredients list cannot, which may read oddly in the viewer; (5) the claim that oxygen destroys exposed Fe-S clusters is general knowledge used to motivate the anaerobe contrast and is not cited. CHECK AGAINST THE BUNDLE: cusB is listed in the bundle as CYTO, which looks like a compartment annotation error upstream rather than a card problem - it is not used here."
+    },
+    "i18n": {
+      "es": {
+        "title": "Metales: los átomos que la célula no puede fabricar",
+        "aliases": [
+          "metales",
+          "metaloproteína",
+          "cofactor metálico",
+          "hierro",
+          "centro hierro-azufre",
+          "clúster Fe-S",
+          "4Fe-4S",
+          "2Fe-2S",
+          "zinc",
+          "cobre",
+          "manganeso",
+          "níquel",
+          "molibdeno",
+          "cofactor",
+          "sideróforo",
+          "enterobactina",
+          "captación de hierro",
+          "falta de hierro",
+          "toxicidad por metales",
+          "metales pesados",
+          "por qué la célula necesita hierro",
+          "Fur",
+          "IscR",
+          "operón isc",
+          "operón suf",
+          "XAS",
+          "EXAFS",
+          "XANES",
+          "espectroscopía de absorción de rayos X",
+          "cómo se ve un metal en una proteína",
+          "homeostasis de metales",
+          "metalación incorrecta",
+          "oligoelemento"
+        ],
+        "summary": "Una célula puede incorporar a sus moléculas todos sus propios átomos salvo los metales, que hay que tomar de fuera y luego colocar exactamente en el sitio correcto. Casi la mitad de todas las enzimas necesitan asociarse a un metal concreto para funcionar, así que no es un problema contable menor: es una condición para que la célula funcione. La dificultad está en que la química que vuelve útil a un metal también lo vuelve peligroso y difícil de distinguir de sus vecinos, de modo que E. coli invierte esfuerzo real en conseguir metales, en medir cuántos tiene y en meter el correcto en cada sitio. Ver dónde se asienta realmente un metal es un problema aparte, y el método construido para eso es la espectroscopía de absorción de rayos X.",
+        "key_points": [
+          "Casi la mitad de todas las enzimas necesitan asociarse a un metal concreto para funcionar",
+          "Los metales no se sintetizan: solo se adquieren, se detectan y se colocan correctamente",
+          "E. coli construye centros Fe-S con dos sistemas en paralelo, Isc y Suf, que ensamblan sobre los andamios IscU o SufB y entregan por los transportadores IscA/SufA y ErpA",
+          "IscR es a su vez una proteína [2Fe-2S] que reprime el operón de ensamblaje: la célula regula el ensamblaje con el producto del ensamblaje",
+          "El hierro abunda pero no está disponible: la enterobactina lo rapiña, FepA lo recupera y TonB-ExbBD paga un transporte que la membrana externa no puede costear",
+          "El zinc y el cobre envenenan de forma específica, ocupando los sitios tiólicos donde corresponde el hierro y bloqueando el ensamblaje Fe-S; los centros ya formados sobreviven",
+          "El cobre hace esto mucho peor sin oxígeno, condición en la que E. coli acumula más",
+          "XAS es específica de elemento, no necesita cristal y alcanza Zn(II) y Cu(I) que otras espectroscopías no ven, pero promedia todos los sitios de la muestra"
+        ],
+        "not_in_ecoli": [
+          "transferrina",
+          "hemoglobina",
+          "ceruloplasmina",
+          "hepcidina",
+          "metalotioneína",
+          "lisosoma",
+          "exportación ISC mitocondrial"
+        ],
+        "contrast": "Tus células hacen la misma química, pero heredaron la máquina para hacerla. La maquinaria mitocondrial de ensamblaje de centros hierro-azufre (ISC) procede de bacterias, y la biogénesis de proteínas Fe-S ha resultado ser la función esencial y mínima de las mitocondrias, no la producción de ATP. Funciona en tres pasos: un centro [2Fe-2S] construido de novo sobre un andamio, su tráfico e inserción en dianas [2Fe-2S] mediado por chaperonas Hsp70, y después la conversión a [4Fe-4S] y la inserción en los receptores correspondientes. Como los dos primeros pasos también hacen falta para las proteínas Fe-S citosólicas y nucleares, una célula eucariota no puede fabricar sus proteínas Fe-S citosólicas sin mitocondria, y eso explica en buena parte por qué la mitocondria no es opcional. Un sistema citosólico aparte (CIA) se encarga del resto, y de unos 20 componentes de ensamblaje más de diez están codificados por genes esenciales. El contraste, entonces, no es que E. coli haga algo que tú no hagas: es que E. coli lo hace en un compartimento donde tú lo haces en tres, con maquinaria que tus antepasados tomaron de una célula como esta.",
+        "across_prokaryotes": "La demanda de metales sigue al metabolismo, así que varía entre procariotas mucho más que casi toda la biología celular. **Los anaerobios y muchas arqueas dependen más de la química Fe-S** de lo que puede permitirse un aerobio como E. coli, porque el oxígeno destruye los centros expuestos; la misma razón por la que el problema del cobre en E. coli es mucho peor en anaerobiosis explica que los anaerobios estrictos organicen su química en torno a metales que una célula aerobia maneja con cautela. Las bacterias fijadoras de nitrógeno añaden una necesidad de molibdeno en la nitrogenasa que E. coli no tiene, y algunas arqueas usan tungsteno donde otros organismos usan molibdeno. **Las Gram positivas no tienen periplasma ni membrana externa**, así que el arreglo TonB-ExbBD descrito aquí no tiene equivalente en ellas: con una sola membrana que cruzar no hay un compartimento energéticamente aislado que necesite importar potencia desde dentro, y la recuperación de sideróforos ocurre mediante lipoproteínas de superficie. El fondo del asunto es que la disponibilidad de metales ha cambiado a lo largo del tiempo geológico y sigue variando entre hábitats, de modo que los metales en torno a los cuales está construido un linaje son en parte un registro de dónde y cuándo evolucionó."
+      },
+      "pt": {
+        "title": "Metais: os átomos que a célula não consegue fabricar",
+        "aliases": [
+          "metais",
+          "metaloproteína",
+          "cofator metálico",
+          "ferro",
+          "centro ferro-enxofre",
+          "cluster Fe-S",
+          "4Fe-4S",
+          "2Fe-2S",
+          "zinco",
+          "cobre",
+          "manganês",
+          "níquel",
+          "molibdênio",
+          "cofator",
+          "sideróforo",
+          "enterobactina",
+          "captação de ferro",
+          "falta de ferro",
+          "toxicidade por metais",
+          "metais pesados",
+          "por que a célula precisa de ferro",
+          "Fur",
+          "IscR",
+          "óperon isc",
+          "óperon suf",
+          "XAS",
+          "EXAFS",
+          "XANES",
+          "espectroscopia de absorção de raios X",
+          "como se vê um metal numa proteína",
+          "homeostase de metais",
+          "metalação incorreta",
+          "oligoelemento"
+        ],
+        "summary": "Uma célula consegue incorporar às suas moléculas todos os seus próprios átomos, exceto os metais, que precisam ser tomados de fora e depois colocados exatamente no lugar certo. Quase metade de todas as enzimas precisa se associar a um metal específico para funcionar, então isso não é um detalhe contábil: é uma condição para a célula funcionar. A dificuldade é que a química que torna um metal útil também o torna perigoso e difícil de distinguir dos seus vizinhos, de modo que a E. coli investe esforço real em obter metais, em medir quanto tem e em colocar o certo em cada sítio. Ver onde um metal de fato se assenta é um problema à parte, e o método construído para isso é a espectroscopia de absorção de raios X.",
+        "key_points": [
+          "Quase metade de todas as enzimas precisa se associar a um metal específico para funcionar",
+          "Metais não são sintetizados: apenas adquiridos, detectados e colocados corretamente",
+          "A E. coli constrói centros Fe-S com dois sistemas paralelos, Isc e Suf, montando nos andaimes IscU ou SufB e entregando pelos carreadores IscA/SufA e ErpA",
+          "IscR é ela própria uma proteína [2Fe-2S] que reprime o óperon de montagem: a célula regula a montagem usando o produto da montagem",
+          "O ferro é abundante mas indisponível: a enterobactina o captura, FepA o recupera e TonB-ExbBD paga um transporte que a membrana externa não tem como custear",
+          "Zinco e cobre envenenam de forma específica, ocupando os sítios tiólicos do ferro e bloqueando a montagem Fe-S; centros já formados sobrevivem",
+          "O cobre faz isso bem pior sem oxigênio, condição em que a E. coli acumula mais",
+          "XAS é específica por elemento, dispensa cristal e alcança Zn(II) e Cu(I) invisíveis a outras espectroscopias, mas faz média de todos os sítios da amostra"
+        ],
+        "not_in_ecoli": [
+          "transferrina",
+          "hemoglobina",
+          "ceruloplasmina",
+          "hepcidina",
+          "metalotioneína",
+          "lisossomo",
+          "exportação ISC mitocondrial"
+        ],
+        "contrast": "As suas células fazem a mesma química, mas herdaram a máquina para fazê-la. A maquinaria mitocondrial de montagem de centros ferro-enxofre (ISC) é de origem bacteriana, e a biogênese de proteínas Fe-S mostrou-se a função essencial e mínima das mitocôndrias — não a produção de ATP. Funciona em três etapas: um centro [2Fe-2S] construído de novo sobre um andaime, o tráfego e a inserção em alvos [2Fe-2S] mediados por chaperonas Hsp70, e depois a conversão a [4Fe-4S] e a inserção nos receptores correspondentes. Como as duas primeiras etapas também são necessárias para as proteínas Fe-S citosólicas e nucleares, uma célula eucariótica não consegue fabricar suas proteínas Fe-S citosólicas sem mitocôndria — o que explica em boa parte por que a mitocôndria não é opcional. Um sistema citosólico separado (CIA) cuida do restante, e de cerca de 20 componentes de montagem mais de dez são codificados por genes essenciais. O contraste, portanto, não é que a E. coli faça algo que você não faz: é que a E. coli faz num compartimento o que você faz em três, com maquinaria que os seus antepassados tomaram de uma célula como esta.",
+        "across_prokaryotes": "A demanda por metais acompanha o metabolismo, então varia entre procariotos muito mais do que quase toda a biologia celular. **Anaeróbios e muitas arqueias dependem mais da química Fe-S** do que um aeróbio como a E. coli pode se permitir, porque o oxigênio destrói centros expostos; a mesma razão pela qual o problema do cobre na E. coli é bem pior em anaerobiose explica que anaeróbios estritos organizem sua química em torno de metais que uma célula aeróbia manuseia com cautela. Bactérias fixadoras de nitrogênio acrescentam uma exigência de molibdênio na nitrogenase que a E. coli não tem, e algumas arqueias usam tungstênio onde outros organismos usam molibdênio. **As Gram-positivas não têm periplasma nem membrana externa**, então o arranjo TonB-ExbBD descrito aqui não tem equivalente nelas: com uma só membrana a atravessar, não há compartimento energeticamente isolado precisando importar potência de dentro, e a recaptura de sideróforos ocorre por lipoproteínas de superfície. O ponto de fundo é que a disponibilidade de metais mudou ao longo do tempo geológico e ainda varia entre hábitats, de modo que os metais em torno dos quais uma linhagem foi construída são em parte um registro de onde e quando ela evoluiu."
       }
     }
   },

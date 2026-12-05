@@ -116,6 +116,9 @@ SELFTESTS_ES = [
     ("cómo se mueven las bacterias", "chemotaxis-and-motility"),
     ("cómo entran los nutrientes", "membrane-transport"),
     ("tienen mitocondrias las bacterias", "energy-and-atp"),
+    ("qué es un centro hierro-azufre", "metals-and-metalloproteins"),
+    ("por qué la célula necesita hierro", "metals-and-metalloproteins"),
+    ("por qué E. coli", "ecoli-in-the-lab"),
 ]
 
 SELFTESTS_PT = [
@@ -137,6 +140,9 @@ SELFTESTS_PT = [
     ("como as bactérias se movem", "chemotaxis-and-motility"),
     ("como os nutrientes entram", "membrane-transport"),
     ("bactérias têm mitocôndrias", "energy-and-atp"),
+    ("o que é um centro ferro-enxofre", "metals-and-metalloproteins"),
+    ("por que a célula precisa de ferro", "metals-and-metalloproteins"),
+    ("por que E. coli", "ecoli-in-the-lab"),
 ]
 
 SELFTESTS = [
@@ -173,6 +179,13 @@ SELFTESTS = [
     ("do bacteria have mitochondria", "energy-and-atp"),
     ("how does the cell make ATP", "energy-and-atp"),
     ("proton motive force", "energy-and-atp"),
+    ("what is an iron sulfur cluster", "metals-and-metalloproteins"),
+    ("why does the cell need iron", "metals-and-metalloproteins"),
+    ("what is EXAFS", "metals-and-metalloproteins"),
+    ("how do you express a protein in E. coli", "ecoli-in-the-lab"),
+    ("why is my protein insoluble", "ecoli-in-the-lab"),
+    ("what is the T7 promoter", "ecoli-in-the-lab"),
+    ("how do we know what proteins look like", "where-these-shapes-come-from"),
 ]
 
 

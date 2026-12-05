@@ -5,7 +5,7 @@
 > listed under `sources`. Those citations are *where a claim should be verifiable*, not
 > *where it came from*. Until a card is checked, treat every number in it as unverified.
 
-_Generated 2026-12-05 — 16 cards, 0 reviewed._
+_Generated 2026-12-05 — 18 cards, 0 reviewed._
 
 ## How to mark a card reviewed
 
@@ -212,6 +212,42 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 
 ---
 
+## [ ] `ecoli-in-the-lab` — E. coli in the lab: why this organism, and what it costs
+
+**Provenance:** `claude-sourced` — drafted by an AI while reading retrieved sources — better grounded, still unverified
+
+**Specifically check:** Drafted while reading the cited sources; every number here comes from one of them. SOURCED AND SOLID: genome figures and the 38% unannotated share (Blattner 1997); T7 promoter absence in E. coli, >50% total cell protein in <=3 h, and basal-polymerase plasmid instability (Studier & Moffatt 1986); the lactose/glucose/aeration behaviour and the several-fold auto-induction advantage (Studier 2005); host death on induction and the selection of C41/C43 (Miroux & Walker 1996); the conditional role of codon usage (Supek & Smuc 2010); DsbA as periplasmic oxidase with the oxidised form less stable (Li & Hu 2002). LEAST CONFIDENT / NOT VERIFIED HERE: (1) the claim that the cytoplasm is a reducing compartment is implied by the DsbA/periplasm logic but I did not retrieve a source for it, and trxA/trxB/grxA are listed as ingredients on that reasoning alone; (2) E. coli's lack of N-linked glycosylation is stated in the contrast section from general knowledge only - my search for a Campylobacter/E. coli glycosylation-transfer source returned nothing, so this needs a citation or removal; (3) 'many lineages have never been grown in culture' in across_prokaryotes is unsourced and deliberately carries no number; (4) the Bacillus secretion advantage and the claim that thermophilic proteins are over-represented among solved structures are both unsourced here - the second overlaps where-these-shapes-come-from, which makes a similar point about the PDB being a sample of what was tractable; (5) the DsbA citation is a Chinese-language paper with no DOI, found via PubMed - it supports the claim but a stronger English-language reference would be better. NOT COVERED, deliberately: His-tag and IMAC purification, doubling time, and plasmid copy number, because I could not source figures for them and rule 3 says leave them out rather than estimate.
+
+**Claims most likely to be wrong** (numbers are what students quote back):
+
+- [ ] The K-12 genome is 4,639,221 bp with 4,288 protein-coding genes; 38% had no attributed function when published
+- [ ] T7 promoters do not occur naturally in E. coli, so a T7 construct is silent until T7 RNA polymerase is supplied
+- [ ] An induced target can exceed 50% of total cell protein in three hours or less
+- [ ] The leakiness of the same system is why toxic constructs will not clone — basal polymerase destabilises the plasmid before induction
+- [ ] Over-production frequently kills the host; C41(DE3) and C43(DE3) were selected from the survivors
+- [ ] Unintended induction in rich media comes from traces of lactose — which is also what auto-induction media exploit deliberately
+- [ ] Rare codons matter mainly when the 5' mRNA structure is weak; they are not a general explanation for poor expression
+- [ ] Disulfide-bonded targets go to the periplasm, where DsbA forms the bonds
+
+- [ ] the *Beyond E. coli* section — species claims about Gram-positives and archaea
+
+- [ ] the eukaryote contrast
+
+**Sources listed on the card:**
+
+- Blattner et al. 1997, The complete genome sequence of Escherichia coli K-12, Science 277:1453  ·  doi:10.1126/science.277.5331.1453
+- Studier & Moffatt 1986, Use of bacteriophage T7 RNA polymerase to direct selective high-level expression of cloned genes, J Mol Biol 189:113  ·  doi:10.1016/0022-2836(86)90385-2
+- Studier 2005, Protein production by auto-induction in high density shaking cultures, Protein Expr Purif 41:207  ·  doi:10.1016/j.pep.2005.01.016
+- Miroux & Walker 1996, Over-production of proteins in Escherichia coli: mutant hosts that allow synthesis of some membrane proteins and globular proteins at high levels, J Mol Biol 260:289  ·  doi:10.1006/jmbi.1996.0399
+- Supek & Smuc 2010, On relevance of codon usage to expression of synthetic and natural genes in Escherichia coli, Genetics 185:1129  ·  doi:10.1534/genetics.110.115477
+- Kachhawaha et al. 2023, Bioprocessing of recombinant proteins from Escherichia coli inclusion bodies, Prep Biochem Biotechnol 53:728  ·  doi:10.1080/10826068.2022.2155835
+- Li & Hu 2002, Redox properties and conformational changes of DsbA protein from Escherichia coli periplasm, Acta Biochim Biophys Sin 34:583
+
+**Translations** — the Spanish and Portuguese say the same thing; a correction here
+needs the same correction in `i18n.es` and `i18n.pt`.
+
+---
+
 ## [ ] `energy-and-atp` — Where the energy comes from
 
 **Provenance:** `claude-memory` — written by an AI from its own knowledge — citations are *where to verify*, not where it came from
@@ -363,6 +399,44 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 - Davidson et al. 2008, Structure, function, and evolution of bacterial ATP-binding cassette systems, Microbiol Mol Biol Rev 72:317  ·  doi:10.1128/MMBR.00031-07
 - Booth & Blount 2012, The MscS and MscL families of mechanosensitive channels act as microbial emergency release valves, J Bacteriol 194:4802  ·  doi:10.1128/JB.00576-12
 - Lehninger Principles of Biochemistry, chapter 11 (Biological Membranes and Transport)
+
+**Translations** — the Spanish and Portuguese say the same thing; a correction here
+needs the same correction in `i18n.es` and `i18n.pt`.
+
+---
+
+## [ ] `metals-and-metalloproteins` — Metals: the atoms the cell cannot make
+
+**Provenance:** `claude-sourced` — drafted by an AI while reading retrieved sources — better grounded, still unverified
+
+**Specifically check:** Drafted while reading the cited sources. Mery is an XAS specialist - the XAS paragraph is the one she should rewrite outright, and it is written deliberately plainly so there is something to push against. SOURCED AND SOLID: 'almost half of all enzymes' and the geological/habitat variation in metal availability (Waldron 2009); IscR as a [2Fe-2S] regulator repressing iscRSUA, with repression reduced in assembly-null strains (Schwartz 2001); IscU/SufB scaffolds, IscA/SufA and ErpA carriers, target-dependent routes and SufA bypassing ErpA (Vinella 2013); zinc inhibiting biogenesis but not pre-assembled clusters, with cysteine-to-serine abolishing zinc binding (Li 2019); anaerobic copper accumulation, the 0.2 mM CuCl2 figure, and Fe-S specificity of the effect (Tan 2017); the mitochondrial ISC contrast, three-step mechanism, ~20 components and >10 essential genes (Lill & Freibert 2020; Lill & Muhlenhoff 2005); XAS element specificity, XANES/EXAFS division, minimal sample prep, access to spectroscopically silent Zn(II)/Cu(I), and the averaging limitation (Zhang 2019; Ward 2014). LEAST CONFIDENT / NOT VERIFIED HERE: (1) the whole enterobactin and TonB-ExbBD paragraph is written from general knowledge - I could not retrieve a source for enterobactin biosynthesis, FepA recapture, or TonB energisation in the time available, so every claim in it needs a citation before use, and no number appears in it on purpose; (2) likewise Fur as the global iron regulator and bacterioferritin/ferritin as iron stores - stated without a retrieved source; (3) across_prokaryotes is the weakest section: the anaerobe/archaeal Fe-S reliance, nitrogenase molybdenum, archaeal tungsten, and the Gram-positive surface-lipoprotein route are all unsourced here, though the final sentence about geological variation is Waldron 2009; (4) IscR is described as 'encoded immediately upstream of the assembly genes', which is Schwartz 2001's wording for iscRSUA - note that iscS and iscU are NOT present in this repository's ingredients bundle, so the prose names them but the ingredients list cannot, which may read oddly in the viewer; (5) the claim that oxygen destroys exposed Fe-S clusters is general knowledge used to motivate the anaerobe contrast and is not cited. CHECK AGAINST THE BUNDLE: cusB is listed in the bundle as CYTO, which looks like a compartment annotation error upstream rather than a card problem - it is not used here.
+
+**Claims most likely to be wrong** (numbers are what students quote back):
+
+- [ ] Almost half of all enzymes must associate with a particular metal to function
+- [ ] Metals cannot be synthesised — only acquired, sensed and placed correctly
+- [ ] E. coli builds Fe-S clusters with two parallel systems, Isc and Suf, assembling on IscU or SufB scaffolds and delivering through carriers IscA/SufA and ErpA
+- [ ] IscR is itself a [2Fe-2S] protein that represses the assembly operon, so the cell regulates assembly using the product of assembly
+- [ ] Iron is abundant but unavailable: enterobactin scavenges it, FepA takes it back in, and TonB-ExbBD pays for transport the outer membrane cannot pay for itself
+- [ ] Zinc and copper poison the cell specifically, by occupying the thiol sites where iron belongs and blocking Fe-S assembly — pre-assembled clusters survive
+- [ ] Copper does this far more severely without oxygen, where E. coli accumulates more of it
+- [ ] XAS is element-specific, needs no crystal, and reaches Zn(II) and Cu(I) that other spectroscopies cannot — but it averages over every site in the sample
+
+- [ ] the *Beyond E. coli* section — species claims about Gram-positives and archaea
+
+- [ ] the eukaryote contrast
+
+**Sources listed on the card:**
+
+- Waldron, Rutherford, Ford & Robinson 2009, Metalloproteins and metal sensing, Nature 460:823  ·  doi:10.1038/nature08300
+- Schwartz et al. 2001, IscR, an Fe-S cluster-containing transcription factor, represses expression of Escherichia coli genes encoding Fe-S cluster assembly proteins, PNAS 98:14895  ·  doi:10.1073/pnas.251550898
+- Vinella et al. 2013, In vivo [Fe-S] cluster acquisition by IscR and NsrR, two stress regulators in Escherichia coli, Mol Microbiol 87:493  ·  doi:10.1111/mmi.12135
+- Li et al. 2019, Zinc toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 85:e01967-18  ·  doi:10.1128/AEM.01967-18
+- Tan et al. 2017, Anaerobic copper toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 83:e00867-17  ·  doi:10.1128/AEM.00867-17
+- Lill & Freibert 2020, Mechanisms of mitochondrial iron-sulfur protein biogenesis, Annu Rev Biochem 89:471  ·  doi:10.1146/annurev-biochem-013118-111540
+- Lill & Muhlenhoff 2005, Iron-sulfur-protein biogenesis in eukaryotes, Trends Biochem Sci 30:133  ·  doi:10.1016/j.tibs.2005.01.006
+- Zhang 2019, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1876:179  ·  doi:10.1007/978-1-4939-8864-8_12
+- Ward et al. 2014, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1122:171  ·  doi:10.1007/978-1-62703-794-5_12
 
 **Translations** — the Spanish and Portuguese say the same thing; a correction here
 needs the same correction in `i18n.es` and `i18n.pt`.

@@ -1,0 +1,359 @@
+{
+  "id": "metals-and-metalloproteins",
+  "title": "Metals: the atoms the cell cannot make",
+  "aliases": [
+    "metals",
+    "metalloprotein",
+    "metal cofactor",
+    "iron",
+    "iron-sulfur cluster",
+    "Fe-S cluster",
+    "4Fe-4S",
+    "2Fe-2S",
+    "zinc",
+    "copper",
+    "manganese",
+    "nickel",
+    "molybdenum",
+    "cofactor",
+    "siderophore",
+    "enterobactin",
+    "iron uptake",
+    "iron starvation",
+    "metal toxicity",
+    "heavy metals",
+    "why does the cell need iron",
+    "Fur",
+    "IscR",
+    "isc operon",
+    "suf operon",
+    "XAS",
+    "EXAFS",
+    "XANES",
+    "X-ray absorption spectroscopy",
+    "how do you see a metal in a protein",
+    "metal homeostasis",
+    "mismetallation",
+    "trace element"
+  ],
+  "level": "intro",
+  "summary": "A cell can build every one of its own atoms into molecules except the metals, which have to be taken from outside and then put in exactly the right place. Almost half of all enzymes must associate with a particular metal to function, so this is not a minor accounting problem: it is a condition of the cell working at all. The difficulty is that the chemistry which makes a metal useful also makes it dangerous and hard to tell apart from its neighbours, so E. coli spends real effort on acquiring metals, on sensing how much it has, and on getting the right one into each site. Seeing where a metal actually sits is its own problem, and the method built for it is X-ray absorption spectroscopy.",
+  "detail": "**Why metals are a special case.** Almost half of all enzymes must associate with a particular metal to function. Metal availability has changed over geological time and varies between habitats, yet inside a cell it is held within vital limits — which requires sensors, and requires those sensors to distinguish correctly between inorganic elements that are chemically similar. That last requirement is the hard one, and it is where metal biology stops being bookkeeping and becomes a real problem of molecular recognition.\n\n**Iron-sulfur clusters, and the two systems that build them.** E. coli builds Fe-S clusters with two parallel machineries, Isc and Suf. A cluster is assembled *de novo* on a scaffold — IscU in the Isc system, SufB in Suf — and then handed to an A-type carrier, IscA or SufA, and onward to ErpA before reaching the final apoprotein. The routes are not interchangeable in detail: different target proteins take different paths, apparently depending on whether they need a [2Fe-2S] or a [4Fe-4S] cluster, and a high level of SufA can bypass the requirement for ErpA.\n\n**The cell senses its own assembly line.** IscR, encoded immediately upstream of the assembly genes, is itself an Fe-S protein: isolated anaerobically it carries a [2Fe-2S]^1+^ cluster. It represses the iscRSUA operon, and that repression is significantly reduced in strains lacking assembly components. So the regulator reports on the very process it regulates — if cluster assembly is failing, IscR cannot be loaded, repression lifts, and the cell makes more assembly machinery. It is a thermostat whose sensor is the product.\n\n**Getting iron in at all.** Iron is abundant and almost entirely unavailable, so E. coli secretes enterobactin, built by the Ent enzymes, and recovers the iron-loaded siderophore through dedicated outer membrane receptors such as FepA — transporters that need energy from the inner membrane, delivered by TonB with ExbB/ExbD, because the outer membrane has no gradient of its own to spend. Once inside, iron is stored on bacterioferritin and ferritin, and Fur sets the whole programme according to how much iron there is.\n\n**The right metal in the right site.** Getting a metal in is not the same as getting the correct metal in. Zinc overload inhibits Fe-S cluster biogenesis while leaving already-assembled clusters intact — IscU, IscA and ferredoxin all bind zinc strongly, and mutating their conserved cysteines to serine abolishes that binding, which says plainly that zinc is competing for the same thiol sites iron should occupy. Copper does the same thing and does it worse without oxygen: anaerobically, E. coli accumulates more intracellular copper, and 0.2 mM copper(II) chloride in rich medium largely inactivates Fe-S proteins by blocking their assembly, while proteins with no Fe-S cluster are unaffected. Metal toxicity here is specific, not general — it is a mis-filled site, not corrosion.\n\n**How you see it: X-ray absorption spectroscopy.** Most structural methods tell you where the protein is; XAS tells you about the metal. Tuning to an element's absorption edge makes the measurement element-specific, so the signal comes from that metal and nothing else in the sample. The near-edge region (XANES) reports on oxidation state and site geometry; the extended fine structure (EXAFS) gives the identity, number and distance of the atoms immediately around the metal. It needs no crystal and very little sample preparation, and it is one of the few routes to metals that are spectroscopically silent by other means — Zn(II) and Cu(I) have completely filled valence bands and are invisible to the techniques that rely on d-d transitions or unpaired spins. The honest limitation is in the averaging: the signal is the mean of every atom of that element in the sample, so a mixture of sites gives a mixed answer, which is what makes it hard to use on whole cells or lysates without first separating the species.",
+  "key_points": [
+    "Almost half of all enzymes must associate with a particular metal to function",
+    "Metals cannot be synthesised — only acquired, sensed and placed correctly",
+    "E. coli builds Fe-S clusters with two parallel systems, Isc and Suf, assembling on IscU or SufB scaffolds and delivering through carriers IscA/SufA and ErpA",
+    "IscR is itself a [2Fe-2S] protein that represses the assembly operon, so the cell regulates assembly using the product of assembly",
+    "Iron is abundant but unavailable: enterobactin scavenges it, FepA takes it back in, and TonB-ExbBD pays for transport the outer membrane cannot pay for itself",
+    "Zinc and copper poison the cell specifically, by occupying the thiol sites where iron belongs and blocking Fe-S assembly — pre-assembled clusters survive",
+    "Copper does this far more severely without oxygen, where E. coli accumulates more of it",
+    "XAS is element-specific, needs no crystal, and reaches Zn(II) and Cu(I) that other spectroscopies cannot — but it averages over every site in the sample"
+  ],
+  "ingredients": [
+    "iscR",
+    "iscA",
+    "hscA",
+    "hscB",
+    "fdx",
+    "iscX",
+    "sufA",
+    "sufB",
+    "sufC",
+    "sufD",
+    "sufE",
+    "sufS",
+    "erpA",
+    "nfuA",
+    "fur",
+    "zur",
+    "mntR",
+    "entB",
+    "entE",
+    "entF",
+    "fepA",
+    "fepB",
+    "tonB",
+    "exbBD",
+    "fhuA",
+    "bfr",
+    "ftnA",
+    "sodA",
+    "sodB",
+    "sodC",
+    "copA",
+    "cueO",
+    "zntA",
+    "mntH",
+    "nikA",
+    "modA",
+    "hemH",
+    "nrdB",
+    "sdh",
+    "complex_I"
+  ],
+  "scene": {
+    "focus": "cytoplasm",
+    "highlight": [
+      "iscR",
+      "iscA",
+      "sufB",
+      "fdx",
+      "fur"
+    ],
+    "steps": [
+      {
+        "caption": "Iron is everywhere and almost none of it is available. E. coli makes enterobactin to go and take it.",
+        "highlight": [
+          "entB",
+          "entE",
+          "entF"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "The loaded siderophore comes back through FepA — and the outer membrane has no gradient to spend, so TonB and ExbB/ExbD pay for the transport from the inner membrane.",
+        "highlight": [
+          "fepA",
+          "fepB",
+          "tonB",
+          "exbBD",
+          "fhuA"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Clusters are built de novo on a scaffold and handed along carriers to the apoprotein that needs them.",
+        "highlight": [
+          "iscA",
+          "sufA",
+          "sufB",
+          "erpA",
+          "nfuA",
+          "hscA",
+          "hscB"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "IscR carries a [2Fe-2S] cluster and represses the very operon that builds clusters — a thermostat whose sensor is the product.",
+        "highlight": [
+          "iscR",
+          "fdx",
+          "iscX"
+        ],
+        "focus": "nucleoid"
+      },
+      {
+        "caption": "Zinc and copper poison by occupying the thiol sites where iron belongs, so the cell pumps them back out.",
+        "highlight": [
+          "zntA",
+          "copA",
+          "cueO",
+          "zur"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Where the metals end up: respiration, superoxide defence, ribonucleotide reduction, haem.",
+        "highlight": [
+          "complex_I",
+          "sdh",
+          "sodA",
+          "sodB",
+          "sodC",
+          "nrdB",
+          "hemH",
+          "bfr",
+          "ftnA"
+        ],
+        "focus": "cytoplasm"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "transferrin",
+      "haemoglobin",
+      "ceruloplasmin",
+      "hepcidin",
+      "metallothionein",
+      "lysosome",
+      "mitochondrial ISC export"
+    ],
+    "explanation": "Your cells run the same chemistry, but they inherited the machine to do it. The mitochondrial iron-sulfur cluster assembly (ISC) machinery is bacteria-derived, and Fe-S protein biogenesis has emerged as the essential and minimal function of mitochondria — not ATP production. It works in three steps: a [2Fe-2S] cluster built de novo on a scaffold, Hsp70 chaperone-mediated trafficking and insertion into [2Fe-2S] targets, then conversion to [4Fe-4S] and insertion into those recipients. Because the first two steps are also required for cytosolic and nuclear Fe-S proteins, a eukaryotic cell cannot make its cytosolic Fe-S proteins without a mitochondrion — which is a large part of why mitochondria are not optional. A separate cytosolic assembly system (CIA) handles the rest, and of roughly 20 assembly components more than ten are encoded by essential genes. So the contrast is not that E. coli does something you do not. It is that E. coli does in one compartment what you do across three, using machinery your ancestors took from a cell like this one."
+  },
+  "across_prokaryotes": "Metal demand follows metabolism, so it varies far more across prokaryotes than most cell biology does. **Anaerobes and many archaea rely more heavily on Fe-S chemistry** than an aerobe like E. coli can afford to, because oxygen destroys exposed clusters — the same reason E. coli's copper problem is so much worse anaerobically is the reason strict anaerobes organise their chemistry around metals that an aerobic cell handles cautiously. Nitrogen-fixing bacteria add a requirement for molybdenum in nitrogenase that E. coli does not have, and some archaea use tungsten where other organisms use molybdenum. **Gram-positives have no periplasm and no outer membrane**, so the TonB-ExbBD arrangement described here has no counterpart in them: with only one membrane to cross, there is no energetically isolated compartment needing to import power from inside, and siderophore recapture works through surface lipoproteins instead. The deep point is that metal availability itself has changed over geological time and still varies between habitats, so which metals a given lineage is built around is partly a record of where and when it evolved.",
+  "related": [
+    "energy-and-atp",
+    "enzymes-and-metabolism",
+    "membrane-transport",
+    "where-these-shapes-come-from"
+  ],
+  "sources": [
+    {
+      "label": "Waldron, Rutherford, Ford & Robinson 2009, Metalloproteins and metal sensing, Nature 460:823",
+      "doi": "10.1038/nature08300"
+    },
+    {
+      "label": "Schwartz et al. 2001, IscR, an Fe-S cluster-containing transcription factor, represses expression of Escherichia coli genes encoding Fe-S cluster assembly proteins, PNAS 98:14895",
+      "doi": "10.1073/pnas.251550898"
+    },
+    {
+      "label": "Vinella et al. 2013, In vivo [Fe-S] cluster acquisition by IscR and NsrR, two stress regulators in Escherichia coli, Mol Microbiol 87:493",
+      "doi": "10.1111/mmi.12135"
+    },
+    {
+      "label": "Li et al. 2019, Zinc toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 85:e01967-18",
+      "doi": "10.1128/AEM.01967-18"
+    },
+    {
+      "label": "Tan et al. 2017, Anaerobic copper toxicity and iron-sulfur cluster biogenesis in Escherichia coli, Appl Environ Microbiol 83:e00867-17",
+      "doi": "10.1128/AEM.00867-17"
+    },
+    {
+      "label": "Lill & Freibert 2020, Mechanisms of mitochondrial iron-sulfur protein biogenesis, Annu Rev Biochem 89:471",
+      "doi": "10.1146/annurev-biochem-013118-111540"
+    },
+    {
+      "label": "Lill & Muhlenhoff 2005, Iron-sulfur-protein biogenesis in eukaryotes, Trends Biochem Sci 30:133",
+      "doi": "10.1016/j.tibs.2005.01.006"
+    },
+    {
+      "label": "Zhang 2019, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1876:179",
+      "doi": "10.1007/978-1-4939-8864-8_12"
+    },
+    {
+      "label": "Ward et al. 2014, X-ray absorption spectroscopy of metalloproteins, Methods Mol Biol 1122:171",
+      "doi": "10.1007/978-1-62703-794-5_12"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "provenance": "claude-sourced",
+    "by": null,
+    "date": null,
+    "notes": "Drafted while reading the cited sources. Mery is an XAS specialist - the XAS paragraph is the one she should rewrite outright, and it is written deliberately plainly so there is something to push against. SOURCED AND SOLID: 'almost half of all enzymes' and the geological/habitat variation in metal availability (Waldron 2009); IscR as a [2Fe-2S] regulator repressing iscRSUA, with repression reduced in assembly-null strains (Schwartz 2001); IscU/SufB scaffolds, IscA/SufA and ErpA carriers, target-dependent routes and SufA bypassing ErpA (Vinella 2013); zinc inhibiting biogenesis but not pre-assembled clusters, with cysteine-to-serine abolishing zinc binding (Li 2019); anaerobic copper accumulation, the 0.2 mM CuCl2 figure, and Fe-S specificity of the effect (Tan 2017); the mitochondrial ISC contrast, three-step mechanism, ~20 components and >10 essential genes (Lill & Freibert 2020; Lill & Muhlenhoff 2005); XAS element specificity, XANES/EXAFS division, minimal sample prep, access to spectroscopically silent Zn(II)/Cu(I), and the averaging limitation (Zhang 2019; Ward 2014). LEAST CONFIDENT / NOT VERIFIED HERE: (1) the whole enterobactin and TonB-ExbBD paragraph is written from general knowledge - I could not retrieve a source for enterobactin biosynthesis, FepA recapture, or TonB energisation in the time available, so every claim in it needs a citation before use, and no number appears in it on purpose; (2) likewise Fur as the global iron regulator and bacterioferritin/ferritin as iron stores - stated without a retrieved source; (3) across_prokaryotes is the weakest section: the anaerobe/archaeal Fe-S reliance, nitrogenase molybdenum, archaeal tungsten, and the Gram-positive surface-lipoprotein route are all unsourced here, though the final sentence about geological variation is Waldron 2009; (4) IscR is described as 'encoded immediately upstream of the assembly genes', which is Schwartz 2001's wording for iscRSUA - note that iscS and iscU are NOT present in this repository's ingredients bundle, so the prose names them but the ingredients list cannot, which may read oddly in the viewer; (5) the claim that oxygen destroys exposed Fe-S clusters is general knowledge used to motivate the anaerobe contrast and is not cited. CHECK AGAINST THE BUNDLE: cusB is listed in the bundle as CYTO, which looks like a compartment annotation error upstream rather than a card problem - it is not used here."
+  },
+  "i18n": {
+    "es": {
+      "title": "Metales: los átomos que la célula no puede fabricar",
+      "aliases": [
+        "metales",
+        "metaloproteína",
+        "cofactor metálico",
+        "hierro",
+        "centro hierro-azufre",
+        "clúster Fe-S",
+        "4Fe-4S",
+        "2Fe-2S",
+        "zinc",
+        "cobre",
+        "manganeso",
+        "níquel",
+        "molibdeno",
+        "cofactor",
+        "sideróforo",
+        "enterobactina",
+        "captación de hierro",
+        "falta de hierro",
+        "toxicidad por metales",
+        "metales pesados",
+        "por qué la célula necesita hierro",
+        "Fur",
+        "IscR",
+        "operón isc",
+        "operón suf",
+        "XAS",
+        "EXAFS",
+        "XANES",
+        "espectroscopía de absorción de rayos X",
+        "cómo se ve un metal en una proteína",
+        "homeostasis de metales",
+        "metalación incorrecta",
+        "oligoelemento"
+      ],
+      "summary": "Una célula puede incorporar a sus moléculas todos sus propios átomos salvo los metales, que hay que tomar de fuera y luego colocar exactamente en el sitio correcto. Casi la mitad de todas las enzimas necesitan asociarse a un metal concreto para funcionar, así que no es un problema contable menor: es una condición para que la célula funcione. La dificultad está en que la química que vuelve útil a un metal también lo vuelve peligroso y difícil de distinguir de sus vecinos, de modo que E. coli invierte esfuerzo real en conseguir metales, en medir cuántos tiene y en meter el correcto en cada sitio. Ver dónde se asienta realmente un metal es un problema aparte, y el método construido para eso es la espectroscopía de absorción de rayos X.",
+      "key_points": [
+        "Casi la mitad de todas las enzimas necesitan asociarse a un metal concreto para funcionar",
+        "Los metales no se sintetizan: solo se adquieren, se detectan y se colocan correctamente",
+        "E. coli construye centros Fe-S con dos sistemas en paralelo, Isc y Suf, que ensamblan sobre los andamios IscU o SufB y entregan por los transportadores IscA/SufA y ErpA",
+        "IscR es a su vez una proteína [2Fe-2S] que reprime el operón de ensamblaje: la célula regula el ensamblaje con el producto del ensamblaje",
+        "El hierro abunda pero no está disponible: la enterobactina lo rapiña, FepA lo recupera y TonB-ExbBD paga un transporte que la membrana externa no puede costear",
+        "El zinc y el cobre envenenan de forma específica, ocupando los sitios tiólicos donde corresponde el hierro y bloqueando el ensamblaje Fe-S; los centros ya formados sobreviven",
+        "El cobre hace esto mucho peor sin oxígeno, condición en la que E. coli acumula más",
+        "XAS es específica de elemento, no necesita cristal y alcanza Zn(II) y Cu(I) que otras espectroscopías no ven, pero promedia todos los sitios de la muestra"
+      ],
+      "not_in_ecoli": [
+        "transferrina",
+        "hemoglobina",
+        "ceruloplasmina",
+        "hepcidina",
+        "metalotioneína",
+        "lisosoma",
+        "exportación ISC mitocondrial"
+      ],
+      "contrast": "Tus células hacen la misma química, pero heredaron la máquina para hacerla. La maquinaria mitocondrial de ensamblaje de centros hierro-azufre (ISC) procede de bacterias, y la biogénesis de proteínas Fe-S ha resultado ser la función esencial y mínima de las mitocondrias, no la producción de ATP. Funciona en tres pasos: un centro [2Fe-2S] construido de novo sobre un andamio, su tráfico e inserción en dianas [2Fe-2S] mediado por chaperonas Hsp70, y después la conversión a [4Fe-4S] y la inserción en los receptores correspondientes. Como los dos primeros pasos también hacen falta para las proteínas Fe-S citosólicas y nucleares, una célula eucariota no puede fabricar sus proteínas Fe-S citosólicas sin mitocondria, y eso explica en buena parte por qué la mitocondria no es opcional. Un sistema citosólico aparte (CIA) se encarga del resto, y de unos 20 componentes de ensamblaje más de diez están codificados por genes esenciales. El contraste, entonces, no es que E. coli haga algo que tú no hagas: es que E. coli lo hace en un compartimento donde tú lo haces en tres, con maquinaria que tus antepasados tomaron de una célula como esta.",
+      "across_prokaryotes": "La demanda de metales sigue al metabolismo, así que varía entre procariotas mucho más que casi toda la biología celular. **Los anaerobios y muchas arqueas dependen más de la química Fe-S** de lo que puede permitirse un aerobio como E. coli, porque el oxígeno destruye los centros expuestos; la misma razón por la que el problema del cobre en E. coli es mucho peor en anaerobiosis explica que los anaerobios estrictos organicen su química en torno a metales que una célula aerobia maneja con cautela. Las bacterias fijadoras de nitrógeno añaden una necesidad de molibdeno en la nitrogenasa que E. coli no tiene, y algunas arqueas usan tungsteno donde otros organismos usan molibdeno. **Las Gram positivas no tienen periplasma ni membrana externa**, así que el arreglo TonB-ExbBD descrito aquí no tiene equivalente en ellas: con una sola membrana que cruzar no hay un compartimento energéticamente aislado que necesite importar potencia desde dentro, y la recuperación de sideróforos ocurre mediante lipoproteínas de superficie. El fondo del asunto es que la disponibilidad de metales ha cambiado a lo largo del tiempo geológico y sigue variando entre hábitats, de modo que los metales en torno a los cuales está construido un linaje son en parte un registro de dónde y cuándo evolucionó."
+    },
+    "pt": {
+      "title": "Metais: os átomos que a célula não consegue fabricar",
+      "aliases": [
+        "metais",
+        "metaloproteína",
+        "cofator metálico",
+        "ferro",
+        "centro ferro-enxofre",
+        "cluster Fe-S",
+        "4Fe-4S",
+        "2Fe-2S",
+        "zinco",
+        "cobre",
+        "manganês",
+        "níquel",
+        "molibdênio",
+        "cofator",
+        "sideróforo",
+        "enterobactina",
+        "captação de ferro",
+        "falta de ferro",
+        "toxicidade por metais",
+        "metais pesados",
+        "por que a célula precisa de ferro",
+        "Fur",
+        "IscR",
+        "óperon isc",
+        "óperon suf",
+        "XAS",
+        "EXAFS",
+        "XANES",
+        "espectroscopia de absorção de raios X",
+        "como se vê um metal numa proteína",
+        "homeostase de metais",
+        "metalação incorreta",
+        "oligoelemento"
+      ],
+      "summary": "Uma célula consegue incorporar às suas moléculas todos os seus próprios átomos, exceto os metais, que precisam ser tomados de fora e depois colocados exatamente no lugar certo. Quase metade de todas as enzimas precisa se associar a um metal específico para funcionar, então isso não é um detalhe contábil: é uma condição para a célula funcionar. A dificuldade é que a química que torna um metal útil também o torna perigoso e difícil de distinguir dos seus vizinhos, de modo que a E. coli investe esforço real em obter metais, em medir quanto tem e em colocar o certo em cada sítio. Ver onde um metal de fato se assenta é um problema à parte, e o método construído para isso é a espectroscopia de absorção de raios X.",
+      "key_points": [
+        "Quase metade de todas as enzimas precisa se associar a um metal específico para funcionar",
+        "Metais não são sintetizados: apenas adquiridos, detectados e colocados corretamente",
+        "A E. coli constrói centros Fe-S com dois sistemas paralelos, Isc e Suf, montando nos andaimes IscU ou SufB e entregando pelos carreadores IscA/SufA e ErpA",
+        "IscR é ela própria uma proteína [2Fe-2S] que reprime o óperon de montagem: a célula regula a montagem usando o produto da montagem",
+        "O ferro é abundante mas indisponível: a enterobactina o captura, FepA o recupera e TonB-ExbBD paga um transporte que a membrana externa não tem como custear",
+        "Zinco e cobre envenenam de forma específica, ocupando os sítios tiólicos do ferro e bloqueando a montagem Fe-S; centros já formados sobrevivem",
+        "O cobre faz isso bem pior sem oxigênio, condição em que a E. coli acumula mais",
+        "XAS é específica por elemento, dispensa cristal e alcança Zn(II) e Cu(I) invisíveis a outras espectroscopias, mas faz média de todos os sítios da amostra"
+      ],
+      "not_in_ecoli": [
+        "transferrina",
+        "hemoglobina",
+        "ceruloplasmina",
+        "hepcidina",
+        "metalotioneína",
+        "lisossomo",
+        "exportação ISC mitocondrial"
+      ],
+      "contrast": "As suas células fazem a mesma química, mas herdaram a máquina para fazê-la. A maquinaria mitocondrial de montagem de centros ferro-enxofre (ISC) é de origem bacteriana, e a biogênese de proteínas Fe-S mostrou-se a função essencial e mínima das mitocôndrias — não a produção de ATP. Funciona em três etapas: um centro [2Fe-2S] construído de novo sobre um andaime, o tráfego e a inserção em alvos [2Fe-2S] mediados por chaperonas Hsp70, e depois a conversão a [4Fe-4S] e a inserção nos receptores correspondentes. Como as duas primeiras etapas também são necessárias para as proteínas Fe-S citosólicas e nucleares, uma célula eucariótica não consegue fabricar suas proteínas Fe-S citosólicas sem mitocôndria — o que explica em boa parte por que a mitocôndria não é opcional. Um sistema citosólico separado (CIA) cuida do restante, e de cerca de 20 componentes de montagem mais de dez são codificados por genes essenciais. O contraste, portanto, não é que a E. coli faça algo que você não faz: é que a E. coli faz num compartimento o que você faz em três, com maquinaria que os seus antepassados tomaram de uma célula como esta.",
+      "across_prokaryotes": "A demanda por metais acompanha o metabolismo, então varia entre procariotos muito mais do que quase toda a biologia celular. **Anaeróbios e muitas arqueias dependem mais da química Fe-S** do que um aeróbio como a E. coli pode se permitir, porque o oxigênio destrói centros expostos; a mesma razão pela qual o problema do cobre na E. coli é bem pior em anaerobiose explica que anaeróbios estritos organizem sua química em torno de metais que uma célula aeróbia manuseia com cautela. Bactérias fixadoras de nitrogênio acrescentam uma exigência de molibdênio na nitrogenase que a E. coli não tem, e algumas arqueias usam tungstênio onde outros organismos usam molibdênio. **As Gram-positivas não têm periplasma nem membrana externa**, então o arranjo TonB-ExbBD descrito aqui não tem equivalente nelas: com uma só membrana a atravessar, não há compartimento energeticamente isolado precisando importar potência de dentro, e a recaptura de sideróforos ocorre por lipoproteínas de superfície. O ponto de fundo é que a disponibilidade de metais mudou ao longo do tempo geológico e ainda varia entre hábitats, de modo que os metais em torno dos quais uma linhagem foi construída são em parte um registro de onde e quando ela evoluiu."
+    }
+  }
+}
