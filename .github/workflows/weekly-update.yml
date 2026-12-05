@@ -1,0 +1,127 @@
+name: weekly cell update
+
+# The PDB releases new entries on Wednesdays at 00:00 UTC, so this runs a few hours
+# later and picks up the same release. Most weeks nothing a cell cares about will have
+# changed and the job finishes without committing — that is the expected outcome, not
+# a failure. The interesting weeks are the ones where a protein that only had an
+# AlphaFold model gains an experimental structure.
+
+on:
+  schedule:
+    - cron: '0 6 * * WED'
+  workflow_dispatch:
+    inputs:
+      top:
+        description: 'Limit to the N proteins carrying the most mass (0 = whole proteome)'
+        type: string
+        default: '0'
+      force_commit:
+        description: 'Commit even if nothing changed'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+env:
+  PIPELINE: ecoli-vcell-data-0.1.1
+  ABUNDANCE: versions/1-s2.0-S0092867414002323-mmc1.xlsx
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    # Downloading and coarse-graining the whole proteome takes a while. Public repos
+    # get unlimited Actions minutes, so a long ceiling costs nothing.
+    timeout-minutes: 330
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: ${{ env.PIPELINE }}/requirements.txt
+
+      - name: Install pipeline dependencies
+        run: pip install -r "$PIPELINE/requirements.txt"
+
+      # structures/ and cache/ are gitignored and expensive to rebuild (1-3 GB from
+      # RCSB and AlphaFold). Restoring them means a normal week only downloads the
+      # handful of entries that are actually new, instead of the whole set again.
+      - name: Restore structure cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ env.PIPELINE }}/structures
+            ${{ env.PIPELINE }}/cache
+          key: structures-${{ github.run_id }}
+          restore-keys: |
+            structures-
+
+      - name: Keep a copy of the current ingredients for the diff
+        run: |
+          mkdir -p /tmp/previous
+          if [ -f "$PIPELINE/output/ingredients.json" ]; then
+            cp "$PIPELINE/output/ingredients.json" /tmp/previous/ingredients.json
+            echo "baseline saved"
+          else
+            echo "no baseline — first run"
+          fi
+
+      - name: Run the pipeline
+        working-directory: ${{ env.PIPELINE }}
+        env:
+          TOP: ${{ inputs.top || '0' }}
+        run: |
+          set -euo pipefail
+          python step1_fetch_proteome.py
+          python step2_add_abundance.py "../$ABUNDANCE" --value-col "MOPS complete" --skiprows 1
+          python step3_pick_structures.py --top "${TOP:-0}"
+          python step4_download_structures.py
+          python step5_coarse_grain.py
+
+      - name: Report what changed
+        id: report
+        run: |
+          python3 tools/weekly_report.py \
+            --old /tmp/previous/ingredients.json \
+            --new "$PIPELINE/output/ingredients.json" \
+            --markdown /tmp/report.md \
+            --json /tmp/report.json
+          cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the rebuilt cell
+        if: steps.report.outputs.changed == 'true' || inputs.force_commit
+        run: |
+          set -euo pipefail
+          git config user.name  "ecoli-vcell bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$PIPELINE/data" "$PIPELINE/output" || true
+          if git diff --cached --quiet; then
+            echo "nothing staged after all"
+            exit 0
+          fi
+          {
+            echo "data: weekly rebuild ${{ steps.report.outputs.stamp }}"
+            echo
+            cat /tmp/report.md
+          } > /tmp/commit_msg.txt
+          git commit -F /tmp/commit_msg.txt
+          git push
+
+      # A week where a protein swaps an AlphaFold model for a real structure is worth
+      # a human look, so it gets an issue rather than disappearing into the log.
+      - name: Open an issue when structures were upgraded
+        if: steps.report.outputs.upgraded != '0' && steps.report.outputs.upgraded != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Weekly rebuild: ${{ steps.report.outputs.upgraded }} proteins gained an experimental structure" \
+            --body-file /tmp/report.md \
+            --label "data" || echo "issue creation skipped"
