@@ -2,15 +2,20 @@
   "id": "dna-replication",
   "title": "Copying the chromosome",
   "aliases": [
-    "DNA replication",
-    "how is DNA copied",
-    "replication fork",
-    "origin of replication",
-    "oriC",
-    "Okazaki fragments",
     "DNA polymerase",
+    "DNA polymerase III",
+    "DNA replication",
+    "Okazaki fragments",
+    "S phase",
+    "how is DNA copied",
+    "how is DNA replicated",
+    "lagging strand",
+    "leading strand",
+    "oriC",
+    "origin of replication",
+    "replication fork",
     "semiconservative replication",
-    "S phase"
+    "sliding clamp"
   ],
   "level": "intro",
   "summary": "Replication starts at a single site on the circular chromosome called oriC and runs in both directions at once, so two forks travel around the circle in opposite ways and meet roughly opposite the start. Each fork copies about a thousand bases per second, and going all the way round takes about 40 minutes. A fast-growing cell divides faster than that, so it starts the next round before the previous one has finished and ends up with several partly copied chromosomes at the same time.",
@@ -142,15 +147,19 @@
     "es": {
       "title": "Copiar el cromosoma",
       "aliases": [
-        "replicación del ADN",
-        "cómo se copia el ADN",
-        "horquilla de replicación",
-        "origen de replicación",
-        "oriC",
-        "fragmentos de Okazaki",
         "ADN polimerasa",
-        "replicación semiconservativa",
-        "fase S"
+        "cómo se copia el ADN",
+        "cómo se replica el ADN",
+        "fase S",
+        "fragmentos de Okazaki",
+        "hebra conductora",
+        "hebra retrasada",
+        "horquilla de replicación",
+        "oriC",
+        "origen de replicación",
+        "pinza deslizante",
+        "replicación del ADN",
+        "replicación semiconservativa"
       ],
       "summary": "La replicación empieza en un único sitio del cromosoma circular llamado oriC y avanza en ambas direcciones a la vez, de modo que dos horquillas recorren el círculo en sentidos opuestos y se encuentran más o menos enfrente del inicio. Cada horquilla copia unas mil bases por segundo, y dar la vuelta completa lleva unos 40 minutos. Una célula de crecimiento rápido se divide más deprisa que eso, así que inicia la ronda siguiente antes de terminar la anterior y acaba con varios cromosomas parcialmente copiados a la vez.",
       "key_points": [
@@ -174,15 +183,19 @@
     "pt": {
       "title": "Copiar o cromossomo",
       "aliases": [
-        "replicação do DNA",
-        "como o DNA é copiado",
-        "forquilha de replicação",
-        "origem de replicação",
-        "oriC",
-        "fragmentos de Okazaki",
         "DNA polimerase",
-        "replicação semiconservativa",
-        "fase S"
+        "como o DNA é copiado",
+        "como o DNA é replicado",
+        "fase S",
+        "fita contínua",
+        "fita descontínua",
+        "forquilha de replicação",
+        "fragmentos de Okazaki",
+        "oriC",
+        "origem de replicação",
+        "pinça deslizante",
+        "replicação do DNA",
+        "replicação semiconservativa"
       ],
       "summary": "A replicação começa num único sítio do cromossomo circular chamado oriC e avança nos dois sentidos ao mesmo tempo, de modo que duas forquilhas percorrem o círculo em direções opostas e se encontram mais ou menos do lado oposto ao início. Cada forquilha copia cerca de mil bases por segundo, e dar a volta completa leva cerca de 40 minutos. Uma célula de crescimento rápido divide-se mais depressa do que isso, então inicia a rodada seguinte antes de terminar a anterior e acaba com vários cromossomos parcialmente copiados ao mesmo tempo.",
       "key_points": [
