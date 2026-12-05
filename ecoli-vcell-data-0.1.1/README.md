@@ -22,7 +22,7 @@ pip install -r requirements.txt
 | 4 | `python step4_download_structures.py` | `structures/*.cif(.gz)` | 20–60 min, roughly 1–3 GB for everything |
 | 5 | `python step5_coarse_grain.py` | `output/ingredients.json` + summary CSV | 5–20 min |
 
-Or run everything: `./run_all.sh li2014_tableS1.xlsx --value-col "MOPS complete" --skiprows 1`
+Or run everything: `./run_all.sh ../versions/1-s2.0-S0092867414002323-mmc1.xlsx --value-col "MOPS complete"`
 (set `TOP=500` in front to limit step 3 to the 500 proteins carrying the most mass).
 
 For a first test, use `python step3_pick_structures.py --top 300`. The few hundred
@@ -37,7 +37,9 @@ You supply the file, because neither source offers a stable direct link.
   supplementary table with absolute synthesis rates. Values are molecules per
   generation, which approximate copies per cell for stable proteins. Run the
   script once without `--value-col` to list the columns, then choose the MOPS
-  complete column. Use `--skiprows` if the column names are not on the first row.
+  complete column. The copy committed at `versions/` has its header on the first
+  row, so it needs no `--skiprows`; pass `--skiprows N` only for a file whose
+  column names sit further down.
 - **PaxDb** (pax-db.org): download an *E. coli* (511145) abundance file, then
   `--format paxdb --units ppm --total-proteins 3e6`. The total protein count per
   cell depends on growth rate (roughly 2–4 million), so treat it as a parameter.

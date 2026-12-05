@@ -1,0 +1,225 @@
+{
+  "id": "where-these-shapes-come-from",
+  "title": "Where these shapes come from",
+  "aliases": [
+    "how do we know what proteins look like",
+    "protein structure",
+    "how are structures determined",
+    "X-ray crystallography",
+    "crystallography",
+    "cryo-EM",
+    "cryoEM",
+    "electron microscopy",
+    "NMR",
+    "what is the PDB",
+    "Protein Data Bank",
+    "AlphaFold",
+    "structure prediction",
+    "what is resolution",
+    "how accurate is this model",
+    "is this real",
+    "are these shapes real",
+    "what is a predicted structure",
+    "how big is a ribosome",
+    "how was this model made",
+    "where does the data come from",
+    "coarse grained"
+  ],
+  "level": "intro",
+  "summary": "Every molecule in this cell has a provenance, and you can ask for it. Of the 3,494 species here, **1,506 come from experimental structures** deposited in the Protein Data Bank — someone grew a crystal or froze a grid and measured where the atoms are. The other **1,988 are AlphaFold predictions**: no one has ever looked at them. That is 57% of the species in this cell whose shape is a very good guess rather than a measurement, and it is worth knowing which is which before you trust a picture.",
+  "detail": "**How the measured ones were measured.** Of the experimental structures in this model, about **1,181 are X-ray crystallography**, **236 are cryo-electron microscopy** and **71 are solution NMR**. Each answers a different kind of question. Crystallography needs the protein to pack into an ordered crystal, which many membrane proteins and flexible ones refuse to do, but when it works it gives exquisite detail. Cryo-EM freezes many copies in random orientations in vitreous ice and reconstructs the average — no crystal needed, which is why it has transformed work on large complexes and membrane proteins over the last decade. NMR works in solution on smaller proteins and, uniquely, shows you motion.\n\n**What resolution means.** The median in this model is **2.10 Å**, which is good: individual side chains are visible and you can place water. 576 of them are better than 2.0 Å. At the other end, 15 are worse than 4.0 Å, where you see the shape of the chain but not its details, and the worst here is 19 Å — essentially an envelope. Resolution is not a quality score so much as a statement of what you are entitled to conclude.\n\n**What a prediction is.** AlphaFold learned from the ~200,000 structures people have deposited and generalises to sequences nobody has solved. It is often strikingly accurate for a well-folded single domain. It is not a measurement. It does not tell you which of several conformations the protein adopts, where its ligands or metals sit, whether it needs a partner to fold at all, or what a disordered region really does — it will confidently draw something there. Each prediction carries a per-residue confidence (pLDDT), and low-confidence regions are the model telling you it does not know.\n\n**What this model did to them.** Neither kind is drawn atom by atom here — several million molecules at atomic detail is beyond any browser. Each structure is coarse-grained into a handful of spheres that preserve its size and rough shape. So what you see is a faithful representation of *how much space each molecule takes up and where it sits*, built from real coordinates, but it is not a picture of atoms.",
+  "key_points": [
+    "1,506 of the 3,494 species come from experimental structures; 1,988 are AlphaFold predictions",
+    "So 57% of the species in this cell have never actually been observed",
+    "Of the experimental ones: ~1,181 X-ray, ~236 cryo-EM, ~71 NMR",
+    "Median resolution 2.10 Å; 576 better than 2.0 Å, 15 worse than 4.0 Å",
+    "A prediction is a very good guess, not a measurement, and it will not tell you about ligands, states or disorder",
+    "Everything here is coarse-grained to spheres — real sizes and positions, not real atoms"
+  ],
+  "ingredients": [
+    "ribosome",
+    "groELS",
+    "rnap",
+    "atp_synthase",
+    "gyrase",
+    "acrAB",
+    "ompC",
+    "secYEG",
+    "ef_tu",
+    "dnaK",
+    "complex_I",
+    "lpp"
+  ],
+  "scene": {
+    "focus": "whole",
+    "highlight": [
+      "ribosome",
+      "groELS",
+      "rnap"
+    ],
+    "steps": [
+      {
+        "caption": "The 70S ribosome comes from an experimental structure — someone measured these atoms.",
+        "highlight": [
+          "ribosome"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "So do GroEL and RNA polymerase. Large, abundant, much-studied complexes are well covered.",
+        "highlight": [
+          "groELS",
+          "rnap"
+        ],
+        "focus": "cytoplasm"
+      },
+      {
+        "caption": "Membrane proteins were long the hardest to solve. Cryo-EM changed that.",
+        "highlight": [
+          "acrAB",
+          "secYEG",
+          "atp_synthase",
+          "complex_I"
+        ],
+        "focus": "membrane"
+      },
+      {
+        "caption": "Most of the rest of the cell — the species you cannot name — is predicted, not measured.",
+        "highlight": [],
+        "focus": "whole"
+      }
+    ]
+  },
+  "contrast": {
+    "not_in_ecoli": [
+      "photograph",
+      "snapshot",
+      "a single true shape",
+      "the structure of a protein",
+      "microscope image of a molecule"
+    ],
+    "explanation": "A structure is not a photograph of one molecule. Crystallography and cryo-EM both average over enormous numbers of copies, so what you get is the shape most of them share — and a flexible loop that genuinely moves simply disappears from the map rather than appearing blurred. Nor is there 'the' structure of a protein: most adopt several conformations, and a deposited structure is one of them, often the one that happened to crystallise. Treating any single model as the final answer about a molecule is the commonest mistake made with structural data, and it is made most often by people reading the figure rather than the paper."
+  },
+  "across_prokaryotes": "What is in the Protein Data Bank is not a fair sample of biology — it is a sample of what has been tractable. Soluble, stable, well-behaved proteins from a handful of model organisms are heavily over-represented, and E. coli is one of the most-studied organisms on Earth, so this cell is unusually well covered. A model of a thermophilic archaeon or an uncultivated environmental bacterium would lean far more heavily on prediction. Membrane proteins are still under-represented relative to how much of any proteome they make up, because for decades they resisted crystallisation; the cryo-EM resolution revolution has been steadily correcting that since around 2013. When you look at the balance of measured versus predicted in this cell, you are partly looking at E. coli, and partly looking at a century of what was easy to work on.",
+  "related": [
+    "what-is-a-bacterium",
+    "cell-envelope",
+    "protein-quality-control"
+  ],
+  "sources": [
+    {
+      "label": "Berman et al. 2000, The Protein Data Bank, Nucleic Acids Res 28:235",
+      "doi": "10.1093/nar/28.1.235"
+    },
+    {
+      "label": "Jumper et al. 2021, Highly accurate protein structure prediction with AlphaFold, Nature 596:583",
+      "doi": "10.1038/s41586-021-03819-2"
+    },
+    {
+      "label": "Varadi et al. 2022, AlphaFold Protein Structure Database, Nucleic Acids Res 50:D439",
+      "doi": "10.1093/nar/gkab1061"
+    },
+    {
+      "label": "Kühlbrandt 2014, The resolution revolution, Science 343:1443",
+      "doi": "10.1126/science.1251652"
+    },
+    {
+      "label": "Noble et al. 2018, Assessing the quality of macromolecular structures, or: how good is my structure?",
+      "doi": "10.1107/S2059798317017557"
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "by": null,
+    "date": null,
+    "notes": "DRAFTED FOR MERY TO REWRITE. The counts (1,506/1,988, 1,181 X-ray, 236 cryo-EM, 71 NMR, median 2.10 A) are computed from this repository's own ingredients.json and structures.csv and are correct as of 2026-12-05 — but they change on every weekly rebuild, so either keep them approximate or generate them. Everything else is Claude's general knowledge and this is the card where Mery's own expertise should replace it outright."
+  },
+  "i18n": {
+    "es": {
+      "title": "De dónde salen estas formas",
+      "aliases": [
+        "cómo sabemos cómo son las proteínas",
+        "estructura de proteínas",
+        "cómo se determinan las estructuras",
+        "cristalografía de rayos X",
+        "cristalografía",
+        "crio-ME",
+        "crioEM",
+        "microscopía electrónica",
+        "RMN",
+        "qué es el PDB",
+        "Protein Data Bank",
+        "AlphaFold",
+        "predicción de estructuras",
+        "qué es la resolución",
+        "es real esto",
+        "son reales estas formas",
+        "qué es una estructura predicha",
+        "cómo se hizo este modelo",
+        "de dónde salen los datos",
+        "grano grueso"
+      ],
+      "summary": "Cada molécula de esta célula tiene una procedencia, y puedes preguntarla. De las 3.494 especies que hay aquí, **1.506 provienen de estructuras experimentales** depositadas en el Protein Data Bank: alguien creció un cristal o congeló una rejilla y midió dónde están los átomos. Las otras **1.988 son predicciones de AlphaFold**: nadie las ha visto nunca. Eso es un 57 % de las especies de esta célula cuya forma es una conjetura muy buena en lugar de una medida, y conviene saber cuál es cuál antes de fiarse de una imagen.",
+      "key_points": [
+        "1.506 de las 3.494 especies vienen de estructuras experimentales; 1.988 son predicciones de AlphaFold",
+        "Es decir, el 57 % de las especies de esta célula nunca se han observado realmente",
+        "De las experimentales: ~1.181 por rayos X, ~236 por crio-ME, ~71 por RMN",
+        "Resolución mediana 2,10 Å; 576 mejores que 2,0 Å, 15 peores que 4,0 Å",
+        "Una predicción es una conjetura muy buena, no una medida, y no te dice nada de ligandos, estados ni desorden",
+        "Todo está en grano grueso, reducido a esferas: tamaños y posiciones reales, no átomos reales"
+      ],
+      "not_in_ecoli": [
+        "fotografía",
+        "instantánea",
+        "una única forma verdadera",
+        "la estructura de una proteína",
+        "imagen de microscopio de una molécula"
+      ],
+      "contrast": "Una estructura no es una fotografía de una molécula. La cristalografía y la crio-ME promedian sobre cantidades enormes de copias, así que lo que obtienes es la forma que comparten la mayoría, y un lazo flexible que de verdad se mueve simplemente desaparece del mapa en lugar de salir borroso. Tampoco existe «la» estructura de una proteína: casi todas adoptan varias conformaciones, y una estructura depositada es una de ellas, a menudo la que se dejó cristalizar. Tratar un único modelo como la respuesta definitiva sobre una molécula es el error más común con datos estructurales, y lo comete sobre todo quien lee la figura en vez del artículo.",
+      "across_prokaryotes": "Lo que hay en el Protein Data Bank no es una muestra justa de la biología: es una muestra de lo que ha sido tratable. Las proteínas solubles, estables y de buen comportamiento, de un puñado de organismos modelo, están muy sobrerrepresentadas, y E. coli es uno de los organismos más estudiados del planeta, así que esta célula está inusualmente bien cubierta. Un modelo de una arquea termófila o de una bacteria ambiental no cultivada dependería mucho más de la predicción. Las proteínas de membrana siguen infrarrepresentadas respecto a la parte del proteoma que ocupan, porque durante décadas se resistieron a cristalizar; la revolución de resolución de la crio-ME lleva corrigiéndolo desde 2013 aproximadamente. Cuando miras el balance entre medido y predicho en esta célula, miras en parte a E. coli y en parte a un siglo de lo que era fácil de estudiar."
+    },
+    "pt": {
+      "title": "De onde vêm estas formas",
+      "aliases": [
+        "como sabemos a aparência das proteínas",
+        "estrutura de proteínas",
+        "como as estruturas são determinadas",
+        "cristalografia de raios X",
+        "cristalografia",
+        "crio-ME",
+        "crioEM",
+        "microscopia eletrônica",
+        "RMN",
+        "o que é o PDB",
+        "Protein Data Bank",
+        "AlphaFold",
+        "predição de estruturas",
+        "o que é resolução",
+        "isto é real",
+        "estas formas são reais",
+        "o que é uma estrutura predita",
+        "como este modelo foi feito",
+        "de onde vêm os dados",
+        "grão grosso"
+      ],
+      "summary": "Cada molécula desta célula tem uma procedência, e você pode perguntá-la. Das 3.494 espécies aqui, **1.506 vêm de estruturas experimentais** depositadas no Protein Data Bank: alguém cresceu um cristal ou congelou uma grade e mediu onde estão os átomos. As outras **1.988 são predições do AlphaFold**: ninguém jamais as viu. Isso é 57 % das espécies desta célula cuja forma é um palpite muito bom em vez de uma medida, e vale saber qual é qual antes de confiar numa imagem.",
+      "key_points": [
+        "1.506 das 3.494 espécies vêm de estruturas experimentais; 1.988 são predições do AlphaFold",
+        "Ou seja, 57 % das espécies desta célula nunca foram realmente observadas",
+        "Das experimentais: ~1.181 por raios X, ~236 por crio-ME, ~71 por RMN",
+        "Resolução mediana 2,10 Å; 576 melhores que 2,0 Å, 15 piores que 4,0 Å",
+        "Uma predição é um palpite muito bom, não uma medida, e não diz nada sobre ligantes, estados ou desordem",
+        "Tudo está em grão grosso, reduzido a esferas: tamanhos e posições reais, não átomos reais"
+      ],
+      "not_in_ecoli": [
+        "fotografia",
+        "instantâneo",
+        "uma única forma verdadeira",
+        "a estrutura de uma proteína",
+        "imagem de microscópio de uma molécula"
+      ],
+      "contrast": "Uma estrutura não é uma fotografia de uma molécula. A cristalografia e a crio-ME fazem média sobre quantidades enormes de cópias, então o que se obtém é a forma que a maioria compartilha, e uma alça flexível que de fato se move simplesmente desaparece do mapa em vez de sair borrada. Também não existe «a» estrutura de uma proteína: quase todas adotam várias conformações, e uma estrutura depositada é uma delas, muitas vezes a que se deixou cristalizar. Tratar um único modelo como a resposta definitiva sobre uma molécula é o erro mais comum com dados estruturais, e é cometido sobretudo por quem lê a figura em vez do artigo.",
+      "across_prokaryotes": "O que há no Protein Data Bank não é uma amostra justa da biologia: é uma amostra do que foi tratável. Proteínas solúveis, estáveis e bem-comportadas, de um punhado de organismos-modelo, estão muito super-representadas, e a E. coli é um dos organismos mais estudados do planeta, então esta célula está excepcionalmente bem coberta. Um modelo de uma arqueia termófila ou de uma bactéria ambiental não cultivada dependeria muito mais de predição. As proteínas de membrana continuam sub-representadas em relação à fração do proteoma que ocupam, porque durante décadas resistiram à cristalização; a revolução de resolução da crio-ME vem corrigindo isso desde cerca de 2013. Quando você olha o equilíbrio entre medido e predito nesta célula, olha em parte para a E. coli e em parte para um século do que era fácil de estudar."
+    }
+  }
+}

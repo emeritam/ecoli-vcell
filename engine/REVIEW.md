@@ -5,7 +5,7 @@
 > listed under `sources`. Those citations are *where a claim should be verifiable*, not
 > *where it came from*. Until a card is checked, treat every number in it as unverified.
 
-_Generated 2026-12-05 — 15 cards, 0 reviewed._
+_Generated 2026-12-05 — 16 cards, 0 reviewed._
 
 ## How to mark a card reviewed
 
@@ -453,6 +453,36 @@ needs the same correction in `i18n.es` and `i18n.pt`.
 - Ellis 2001, Macromolecular crowding: obvious but underappreciated, Trends Biochem Sci 26:597  ·  doi:10.1016/S0968-0004(01)01938-7
 - Woese, Kandler & Wheelis 1990, Towards a natural system of organisms, PNAS 87:4576  ·  doi:10.1073/pnas.87.12.4576
 - Lehninger Principles of Biochemistry, chapter 1 (The Foundations of Biochemistry)
+
+**Translations** — the Spanish and Portuguese say the same thing; a correction here
+needs the same correction in `i18n.es` and `i18n.pt`.
+
+---
+
+## [ ] `where-these-shapes-come-from` — Where these shapes come from
+
+**Specifically check:** DRAFTED FOR MERY TO REWRITE. The counts (1,506/1,988, 1,181 X-ray, 236 cryo-EM, 71 NMR, median 2.10 A) are computed from this repository's own ingredients.json and structures.csv and are correct as of 2026-12-05 — but they change on every weekly rebuild, so either keep them approximate or generate them. Everything else is Claude's general knowledge and this is the card where Mery's own expertise should replace it outright.
+
+**Claims most likely to be wrong** (numbers are what students quote back):
+
+- [ ] 1,506 of the 3,494 species come from experimental structures; 1,988 are AlphaFold predictions
+- [ ] So 57% of the species in this cell have never actually been observed
+- [ ] Of the experimental ones: ~1,181 X-ray, ~236 cryo-EM, ~71 NMR
+- [ ] Median resolution 2.10 Å; 576 better than 2.0 Å, 15 worse than 4.0 Å
+- [ ] A prediction is a very good guess, not a measurement, and it will not tell you about ligands, states or disorder
+- [ ] Everything here is coarse-grained to spheres — real sizes and positions, not real atoms
+
+- [ ] the *Beyond E. coli* section — species claims about Gram-positives and archaea
+
+- [ ] the eukaryote contrast
+
+**Sources listed on the card:**
+
+- Berman et al. 2000, The Protein Data Bank, Nucleic Acids Res 28:235  ·  doi:10.1093/nar/28.1.235
+- Jumper et al. 2021, Highly accurate protein structure prediction with AlphaFold, Nature 596:583  ·  doi:10.1038/s41586-021-03819-2
+- Varadi et al. 2022, AlphaFold Protein Structure Database, Nucleic Acids Res 50:D439  ·  doi:10.1093/nar/gkab1061
+- Kühlbrandt 2014, The resolution revolution, Science 343:1443  ·  doi:10.1126/science.1251652
+- Noble et al. 2018, Assessing the quality of macromolecular structures, or: how good is my structure?  ·  doi:10.1107/S2059798317017557
 
 **Translations** — the Spanish and Portuguese say the same thing; a correction here
 needs the same correction in `i18n.es` and `i18n.pt`.
