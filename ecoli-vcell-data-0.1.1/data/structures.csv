@@ -505,20 +505,20 @@ yggX,protein,Probable Fe(2+)-trafficking protein,CYTO,,P0A8P3,yggX,pdb,1yhd,A,0.
 gloA,protein,Lactoylglutathione lyase (EC 4.4.1.5) (Aldoketomutase) (Glyoxalase I) (Glx I) (Ketone-aldehyde mutase) (Methylglyoxalase) (S-D-lactoylglutathione methylglyoxal lyase),CYTO,,P0AC81,gloA,pdb,1f9z,A,1.00,1.5,X-ray diffraction,,,,1f9z-assembly1.cif.gz,assembly 1
 zipA,protein,Cell division protein ZipA (FtsZ interacting protein A),IM,,P77173,zipA,pdb,9iue,1,1.00,3.3,Electron Microscopy,,,,9iue-assembly1.cif.gz,assembly 1
 pheA,protein,Bifunctional chorismate mutase/prephenate dehydratase (Chorismate mutase-prephenate dehydratase) (P-protein) [Includes: Chorismate mutase (CM) (EC 5.4.99.5); Prephenate dehydratase (PDT) (EC 4.2.1.51)],CYTO,,P0A9J8,pheA,afdb,,,,,,best PDB 1ecm covers only 28%,,,AF-P0A9J8-F1-model_v6.cif,AlphaFold model
-udk,protein,Uridine kinase (EC 2.7.1.48) (Cytidine monophosphokinase) (Uridine monophosphokinase),CYTO,,P0A8F4,udk,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0A8F4-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+udk,protein,Uridine kinase (EC 2.7.1.48) (Cytidine monophosphokinase) (Uridine monophosphokinase),CYTO,,P0A8F4,udk,afdb,,,,,,,,,AF-P0A8F4-F1-model_v6.cif,AlphaFold model
 mfd,protein,Transcription-repair-coupling factor (TRCF) (EC 3.6.4.-),CYTO,,P30958,mfd,pdb,2eyq,A,1.00,3.2,X-ray diffraction,,,,2eyq-assembly1.cif.gz,assembly 1
-cpxR,protein,Transcriptional regulatory protein CpxR,CYTO,,P0AE88,cpxR,afdb,,,,,,best PDB 4uhj covers only 53%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AE88-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-metH,protein,"Methionine synthase (EC 2.1.1.13) (5-methyltetrahydrofolate--homocysteine methyltransferase) (Methionine synthase, vitamin-B12-dependent) (MS)",CYTO,,P13009,metH,afdb,,,,,,best PDB 3bul covers only 47%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P13009-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+cpxR,protein,Transcriptional regulatory protein CpxR,CYTO,,P0AE88,cpxR,afdb,,,,,,best PDB 4uhj covers only 53%,,,AF-P0AE88-F1-model_v6.cif,AlphaFold model
+metH,protein,"Methionine synthase (EC 2.1.1.13) (5-methyltetrahydrofolate--homocysteine methyltransferase) (Methionine synthase, vitamin-B12-dependent) (MS)",CYTO,,P13009,metH,afdb,,,,,,best PDB 3bul covers only 47%,,,AF-P13009-F1-model_v6.cif,AlphaFold model
 gshA,protein,Glutamate--cysteine ligase (EC 6.3.2.2) (Gamma-ECS) (GCS) (Gamma-glutamylcysteine synthetase),CYTO,,P0A6W9,gshA,pdb,1va6,A,1.00,2.1,X-ray diffraction,,,,1va6-assembly1.cif.gz,assembly 1
 uraA,protein,Uracil permease (Uracil transporter) (Uracil/H(+) symporter UraA),IM,,P0AGM7,uraA,pdb,3qe7,A,1.00,2.781,X-ray diffraction,,,,3qe7-assembly1.cif.gz,assembly 1
 purF,protein,Amidophosphoribosyltransferase (ATase) (EC 2.4.2.14) (Glutamine phosphoribosylpyrophosphate amidotransferase) (GPATase),CYTO,,P0AG16,purF,pdb,8w7d,A,1.00,2.81,X-ray diffraction,,,,8w7d-assembly1.cif.gz,assembly 1
-dadA,protein,D-amino acid dehydrogenase (EC 1.4.99.-) (D-alanine dehydrogenase),IM,,P0A6J5,dadA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0A6J5-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yggE,protein,Uncharacterized protein YggE,CYTO,,P0ADS6,yggE,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ADS6-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+dadA,protein,D-amino acid dehydrogenase (EC 1.4.99.-) (D-alanine dehydrogenase),IM,,P0A6J5,dadA,afdb,,,,,,,,,AF-P0A6J5-F1-model_v6.cif,AlphaFold model
+yggE,protein,Uncharacterized protein YggE,CYTO,,P0ADS6,yggE,afdb,,,,,,,,,AF-P0ADS6-F1-model_v6.cif,AlphaFold model
 def,protein,Peptide deformylase (PDF) (EC 3.5.1.88) (Polypeptide deformylase),CYTO,,P0A6K3,def,pdb,8ofe,A,1.00,1.4,X-ray diffraction,,,,8ofe-assembly1.cif.gz,assembly 1
 yedD,protein,Uncharacterized lipoprotein YedD,IM,,P31063,yedD,pdb,9fz5,C,0.96,3.57,Electron Microscopy,,,,9fz5-assembly1.cif.gz,assembly 1
 udp,protein,Uridine phosphorylase (UPase) (UrdPase) (EC 2.4.2.3),CYTO,,P12758,udp,pdb,1rxy,A,1.00,1.7,X-ray diffraction,,,,1rxy-assembly1.cif.gz,assembly 1
 selB,protein,Selenocysteine-specific elongation factor (SelB translation factor),CYTO,,P14081,selB,pdb,5lzd,z,1.00,3.4,Electron Microscopy,,,,5lzd-assembly1.cif.gz,assembly 1
-ftsK,protein,DNA translocase FtsK,IM,,P46889,ftsK,afdb,,,,,,best PDB 2ius covers only 38%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P46889-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ftsK,protein,DNA translocase FtsK,IM,,P46889,ftsK,afdb,,,,,,best PDB 2ius covers only 38%,,,AF-P46889-F1-model_v6.cif,AlphaFold model
 manY,protein,PTS system mannose-specific EIIC component (EII-P-Man) (EIIC-Man) (Mannose permease IIC component),IM,,P69801,manY,pdb,7dyr,B,1.00,2.28,Electron Microscopy,,,,7dyr-assembly1.cif.gz,assembly 1
 sstT,protein,Serine/threonine transporter SstT (Na(+)/serine-threonine symporter),IM,,P0AGE4,sstT,afdb,,,,,,,,,AF-P0AGE4-F1-model_v6.cif,AlphaFold model
 fdx,protein,2Fe-2S ferredoxin,CYTO,,P0A9R4,fdx,pdb,1i7h,A,1.00,1.7,X-ray diffraction,,,,1i7h-assembly1.cif.gz,assembly 1
@@ -784,22 +784,22 @@ spoT,protein,"Bifunctional (p)ppGpp synthase/hydrolase SpoT [Includes: GTP pyrop
 pstS,protein,Phosphate-binding protein PstS (PBP),PERI,,P0AG82,pstS,pdb,1ixh,A,1.00,0.98,X-ray diffraction,,,,1ixh-assembly1.cif.gz,assembly 1
 mdoD,protein,Glucans biosynthesis protein D,PERI,,P40120,mdoD,pdb,8ip1,A,1.00,2.06,X-ray diffraction,,,,8ip1-assembly1.cif.gz,assembly 1
 pnuC,protein,Nicotinamide riboside transporter PnuC,IM,,P0AFK2,pnuC,afdb,,,,,,,,,AF-P0AFK2-F1-model_v6.cif,AlphaFold model
-lpoA,protein,Penicillin-binding protein activator LpoA (PBP activator LpoA) (Lipoprotein activator of PBP from the outer membrane A),OM,,P45464,lpoA,afdb,,,,,,best PDB 2mhk covers only 35%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P45464-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+lpoA,protein,Penicillin-binding protein activator LpoA (PBP activator LpoA) (Lipoprotein activator of PBP from the outer membrane A),OM,,P45464,lpoA,afdb,,,,,,best PDB 2mhk covers only 35%,,,AF-P45464-F1-model_v6.cif,AlphaFold model
 mltB,protein,Membrane-bound lytic murein transglycosylase B (EC 4.2.2.n1) (35 kDa soluble lytic transglycosylase) (Murein hydrolase B) (Slt35),OM,,P41052,mltB,pdb,1qus,A,0.94,1.7,X-ray diffraction,,,,1qus-assembly1.cif.gz,assembly 1
 murJ,protein,Lipid II flippase MurJ (Peptidoglycan biosynthesis protein MurJ),IM,,P0AF16,murJ,pdb,11xy,A,1.00,3.9,Electron Microscopy,,,,11xy-assembly1.cif.gz,assembly 1
-frsA,protein,Esterase FrsA (EC 3.1.1.1) (Fermentation/respiration switch protein),CYTO,,P04335,frsA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P04335-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+frsA,protein,Esterase FrsA (EC 3.1.1.1) (Fermentation/respiration switch protein),CYTO,,P04335,frsA,afdb,,,,,,,,,AF-P04335-F1-model_v6.cif,AlphaFold model
 coaA,protein,Pantothenate kinase (EC 2.7.1.33) (Pantothenic acid kinase) (Rts protein),CYTO,,P0A6I3,coaA,pdb,1esm,A,1.00,2.5,X-ray diffraction,,,,1esm-assembly1.cif.gz,assembly 1
-ycfP,protein,UPF0227 protein YcfP,CYTO,,P0A8E1,ycfP,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0A8E1-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ycfP,protein,UPF0227 protein YcfP,CYTO,,P0A8E1,ycfP,afdb,,,,,,,,,AF-P0A8E1-F1-model_v6.cif,AlphaFold model
 glpX,protein,"Fructose-1,6-bisphosphatase 1 class 2 (FBPase 1 class 2) (EC 3.1.3.11) (D-fructose-1,6-bisphosphate 1-phosphohydrolase 1 class 2)",CYTO,,P0A9C9,glpX,pdb,3big,A,1.00,1.85,X-ray diffraction,,,,3big-assembly1.cif.gz,assembly 1
 efeO,protein,Iron uptake system component EfeO,PERI,,P0AB24,efeO,pdb,7wgu,A,1.00,1.85,X-ray diffraction,,,,7wgu-assembly1.cif.gz,assembly 1
 minE,protein,Cell division topological specificity factor,CYTO,,P0A734,minE,pdb,3r9j,C,0.88,4.3,X-ray diffraction,,,,3r9j-assembly1.cif.gz,assembly 1
 sppA,protein,Protease 4 (EC 3.4.21.-) (Endopeptidase IV) (Protease IV) (Signal peptide peptidase),IM,,P08395,sppA,pdb,3bf0,A,0.93,2.55,X-ray diffraction,,,,3bf0-assembly1.cif.gz,assembly 1
 yfcE,protein,Phosphodiesterase YfcE (EC 3.1.4.-),CYTO,,P67095,yfcE,pdb,1su1,A,1.00,2.25,X-ray diffraction,,,,1su1-assembly1.cif.gz,assembly 1
-pheP,protein,Phenylalanine-specific permease (Phenylalanine:H(+) symporter PheP),IM,,P24207,pheP,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P24207-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ubiA,protein,4-hydroxybenzoate octaprenyltransferase (EC 2.5.1.39) (4-HB polyprenyltransferase) (PHB octaprenyl transferase),IM,,P0AGK1,ubiA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AGK1-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+pheP,protein,Phenylalanine-specific permease (Phenylalanine:H(+) symporter PheP),IM,,P24207,pheP,afdb,,,,,,,,,AF-P24207-F1-model_v6.cif,AlphaFold model
+ubiA,protein,4-hydroxybenzoate octaprenyltransferase (EC 2.5.1.39) (4-HB polyprenyltransferase) (PHB octaprenyl transferase),IM,,P0AGK1,ubiA,afdb,,,,,,,,,AF-P0AGK1-F1-model_v6.cif,AlphaFold model
 mltA,protein,Membrane-bound lytic murein transglycosylase A (EC 4.2.2.n1) (Mlt38) (Murein hydrolase A),OM,,P0A935,mltA,pdb,2ae0,X,1.00,2.0,X-ray diffraction,,,,2ae0-assembly1.cif.gz,assembly 1
 dnaB,protein,Replicative DNA helicase DnaB (EC 5.6.2.3) (DNA 5'-3' helicase DnaB),CYTO,,P0ACB0,dnaB,pdb,9oa1,A,1.00,2.66,Electron Microscopy,,,,9oa1-assembly1.cif.gz,assembly 1
-cyaA,protein,Adenylate cyclase (EC 4.6.1.1) (ATP pyrophosphate-lyase) (Adenylyl cyclase),CYTO,,P00936,cyaA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P00936-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+cyaA,protein,Adenylate cyclase (EC 4.6.1.1) (ATP pyrophosphate-lyase) (Adenylyl cyclase),CYTO,,P00936,cyaA,afdb,,,,,,,,,AF-P00936-F1-model_v6.cif,AlphaFold model
 hemY,protein,Protein HemY,IM,,P0ACB7,hemY,afdb,,,,,,,,,AF-P0ACB7-F1-model_v6.cif,AlphaFold model
 tcyJ,protein,L-cystine-binding protein TcyJ (CBP) (Protein FliY) (Sulfate starvation-induced protein 7) (SSI7),PERI,,P0AEM9,tcyJ,afdb,,,,,,,,,AF-P0AEM9-F1-model_v6.cif,AlphaFold model
 gph,protein,Phosphoglycolate phosphatase (PGP) (PGPase) (EC 3.1.3.18),CYTO,,P32662,gph,afdb,,,,,,,,,AF-P32662-F1-model_v6.cif,AlphaFold model
@@ -1032,15 +1032,15 @@ yejG,protein,Uncharacterized protein YejG,CYTO,,P0AD21,yejG,pdb,6bi6,A,0.99,,Sol
 yigL,protein,Phosphosugar phosphatase YigL (EC 3.1.3.23) (Pyridoxal phosphate/pyridoxine phosphate phosphatase YigL) (PLP/PNP phosphatase YigL) (EC 3.1.3.74),CYTO,,P27848,yigL,afdb,,,,,,,,,AF-P27848-F1-model_v6.cif,AlphaFold model
 dcd,protein,dCTP deaminase (EC 3.5.4.13) (Deoxycytidine triphosphate deaminase),CYTO,,P28248,dcd,pdb,1xs1,A,1.00,1.8,X-ray diffraction,,,,1xs1-assembly1.cif.gz,assembly 1
 lipB,protein,Octanoyltransferase (EC 2.3.1.181) (Lipoate-protein ligase B) (Lipoyl/octanoyl transferase) (Octanoyl-[acyl-carrier-protein]-protein N-octanoyltransferase),CYTO,,P60720,lipB,afdb,,,,,,,,,AF-P60720-F1-model_v6.cif,AlphaFold model
-dnaG,protein,DNA primase (EC 2.7.7.101),CYTO,,P0ABS5,dnaG,afdb,,,,,,best PDB 1dd9 covers only 56%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ABS5-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+dnaG,protein,DNA primase (EC 2.7.7.101),CYTO,,P0ABS5,dnaG,afdb,,,,,,best PDB 1dd9 covers only 56%,,,AF-P0ABS5-F1-model_v6.cif,AlphaFold model
 bolA,protein,DNA-binding transcriptional regulator BolA,CYTO,,P0ABE2,bolA,pdb,2dhm,A,0.95,,Solution NMR,,,,2dhm-assembly1.cif.gz,assembly 1
-djlA,protein,Co-chaperone protein DjlA (DnaJ-like protein DjlA),IM,,P31680,djlA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P31680-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+djlA,protein,Co-chaperone protein DjlA (DnaJ-like protein DjlA),IM,,P31680,djlA,afdb,,,,,,,,,AF-P31680-F1-model_v6.cif,AlphaFold model
 glpG,protein,Rhomboid protease GlpG (EC 3.4.21.105) (Intramembrane serine protease),IM,,P09391,glpG,pdb,5mtf,A,0.69,1.79,X-ray diffraction,,,,5mtf-assembly1.cif.gz,assembly 1
-acnA,protein,Aconitate hydratase A (ACN) (Aconitase) (EC 4.2.1.3) (Iron-responsive protein-like) (IRP-like) (RNA-binding protein) (Stationary phase enzyme),CYTO,,P25516,acnA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P25516-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-leuD,protein,3-isopropylmalate dehydratase small subunit (EC 4.2.1.33) (Alpha-IPM isomerase) (IPMI) (Isopropylmalate isomerase),CYTO,,P30126,leuD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P30126-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+acnA,protein,Aconitate hydratase A (ACN) (Aconitase) (EC 4.2.1.3) (Iron-responsive protein-like) (IRP-like) (RNA-binding protein) (Stationary phase enzyme),CYTO,,P25516,acnA,afdb,,,,,,,,,AF-P25516-F1-model_v6.cif,AlphaFold model
+leuD,protein,3-isopropylmalate dehydratase small subunit (EC 4.2.1.33) (Alpha-IPM isomerase) (IPMI) (Isopropylmalate isomerase),CYTO,,P30126,leuD,afdb,,,,,,,,,AF-P30126-F1-model_v6.cif,AlphaFold model
 hdhA,protein,7alpha-hydroxysteroid dehydrogenase (7alpha-HSDH) (EC 1.1.1.159) (NAD-dependent 7alpha-hydroxysteroid dehydrogenase),CYTO,,P0AET8,hdhA,pdb,1fmc,A,1.00,1.8,X-ray diffraction,,,,1fmc-assembly1.cif.gz,assembly 1
-cdsA,protein,Phosphatidate cytidylyltransferase (EC 2.7.7.41) (CDP-diacylglycerol synthase) (CDP-DAG synthase) (CDP-DG synthase) (CDS) (CDP-diglyceride pyrophosphorylase) (CDP-diglyceride synthase) (CDP-diglyceride synthetase) (CTP:phosphatidate cytidylyltransferase),IM,,P0ABG1,cdsA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ABG1-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yffS,protein,Uncharacterized protein YffS,CYTO,,P76550,yffS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76550-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+cdsA,protein,Phosphatidate cytidylyltransferase (EC 2.7.7.41) (CDP-diacylglycerol synthase) (CDP-DAG synthase) (CDP-DG synthase) (CDS) (CDP-diglyceride pyrophosphorylase) (CDP-diglyceride synthase) (CDP-diglyceride synthetase) (CTP:phosphatidate cytidylyltransferase),IM,,P0ABG1,cdsA,afdb,,,,,,,,,AF-P0ABG1-F1-model_v6.cif,AlphaFold model
+yffS,protein,Uncharacterized protein YffS,CYTO,,P76550,yffS,afdb,,,,,,,,,AF-P76550-F1-model_v6.cif,AlphaFold model
 cydC,protein,Glutathione/L-cysteine transport system ATP-binding/permease protein CydC (EC 7.4.2.-),IM,,P23886,cydC,pdb,7zdt,C,1.00,2.71,Electron Microscopy,,,,7zdt-assembly1.cif.gz,assembly 1
 glnE,protein,Bifunctional glutamine synthetase adenylyltransferase/adenylyl-removing enzyme (ATP:glutamine synthetase adenylyltransferase) (ATase) [Includes: Glutamine synthetase adenylyl-L-tyrosine phosphorylase (EC 2.7.7.89) (Adenylyl removase) (AR) (AT-N) (AT-N440) (P-I); Glutamine synthetase adenylyl transferase (EC 2.7.7.42) (Adenylyl transferase) (AT) (AT-C)],CYTO,,P30870,glnE,afdb,,,,,,best PDB 3k7d covers only 53%,,,AF-P30870-F1-model_v6.cif,AlphaFold model
 mrdA,protein,"Peptidoglycan D,D-transpeptidase MrdA (EC 3.4.16.4) (Class B penicillin-binding protein 2) (Penicillin-binding protein 2) (PBP-2) (PBP2) (Transpeptidase PBP2) (TP PBP2)",IM,,P0AD65,mrdA,pdb,8tj3,C,1.00,3.2,Electron Microscopy,,,,8tj3-assembly1.cif.gz,assembly 1
@@ -1251,16 +1251,16 @@ deoA,protein,Thymidine phosphorylase (EC 2.4.2.4) (TdRPase),CYTO,,P07650,deoA,pd
 smrB,protein,Ribosome rescue factor SmrB (EC 3.1.-.-),CYTO,,P0A8B2,smrB,pdb,7qgn,B,1.00,3.37,Electron Microscopy,,,,7qgn-assembly1.cif.gz,assembly 1
 amiB,protein,N-acetylmuramoyl-L-alanine amidase AmiB (EC 3.5.1.28),PERI,,P26365,amiB,afdb,,,,,,,,,AF-P26365-F1-model_v6.cif,AlphaFold model
 panZ,protein,PanD regulatory factor,CYTO,,P37613,panZ,pdb,5ls7,B,1.00,1.16,X-ray diffraction,,,,5ls7-assembly1.cif.gz,assembly 1
-truC,protein,tRNA pseudouridine synthase C (EC 5.4.99.26) (tRNA pseudouridine(65) synthase) (tRNA pseudouridylate synthase C) (tRNA-uridine isomerase C),CYTO,,P0AA41,truC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AA41-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+truC,protein,tRNA pseudouridine synthase C (EC 5.4.99.26) (tRNA pseudouridine(65) synthase) (tRNA pseudouridylate synthase C) (tRNA-uridine isomerase C),CYTO,,P0AA41,truC,afdb,,,,,,,,,AF-P0AA41-F1-model_v6.cif,AlphaFold model
 ynhF,protein,Uncharacterized protein YnhF,IM,,A5A618,ynhF,pdb,9rzv,H,1.00,2.23,Electron Microscopy,,,,9rzv-assembly1.cif.gz,assembly 1
 rsmD,protein,Ribosomal RNA small subunit methyltransferase D (EC 2.1.1.171) (16S rRNA m2G966 methyltransferase) (rRNA (guanine-N(2)-)-methyltransferase),CYTO,,P0ADX9,rsmD,pdb,2fpo,A,1.00,2.05,X-ray diffraction,,,,2fpo-assembly1.cif.gz,assembly 1
 gstA,protein,Glutathione S-transferase GstA (EC 2.5.1.18) (GST B1-1),CYTO,,P0A9D2,gstA,pdb,1n2a,A,1.00,1.9,X-ray diffraction,,,,1n2a-assembly1.cif.gz,assembly 1
-yhiI,protein,Uncharacterized protein YhiI,CYTO,,P37626,yhiI,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P37626-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ygdQ,protein,Inner membrane protein YgdQ,IM,,P67127,ygdQ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P67127-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+yhiI,protein,Uncharacterized protein YhiI,CYTO,,P37626,yhiI,afdb,,,,,,,,,AF-P37626-F1-model_v6.cif,AlphaFold model
+ygdQ,protein,Inner membrane protein YgdQ,IM,,P67127,ygdQ,afdb,,,,,,,,,AF-P67127-F1-model_v6.cif,AlphaFold model
 sbcC,protein,Nuclease SbcCD subunit C,CYTO,,P13458,sbcC,pdb,7yzo,C,1.00,3.4,Electron Microscopy,,,,7yzo-assembly1.cif.gz,assembly 1
-ycfS,protein,"Probable L,D-transpeptidase YcfS (EC 2.-.-.-)",PERI,,P75954,ycfS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P75954-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yeiR,protein,Zinc chaperone YeiR (EC 3.6.5.-),CYTO,,P33030,yeiR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P33030-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-dcm,protein,DNA-cytosine methyltransferase (EC 2.1.1.37) (Type II methyltransferase M.EcoKDcm) (M.EcoKDcm),CYTO,,P0AED9,dcm,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AED9-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ycfS,protein,"Probable L,D-transpeptidase YcfS (EC 2.-.-.-)",PERI,,P75954,ycfS,afdb,,,,,,,,,AF-P75954-F1-model_v6.cif,AlphaFold model
+yeiR,protein,Zinc chaperone YeiR (EC 3.6.5.-),CYTO,,P33030,yeiR,afdb,,,,,,,,,AF-P33030-F1-model_v6.cif,AlphaFold model
+dcm,protein,DNA-cytosine methyltransferase (EC 2.1.1.37) (Type II methyltransferase M.EcoKDcm) (M.EcoKDcm),CYTO,,P0AED9,dcm,afdb,,,,,,,,,AF-P0AED9-F1-model_v6.cif,AlphaFold model
 lasT,protein,Uncharacterized tRNA/rRNA methyltransferase LasT (EC 2.1.1.-),CYTO,,P37005,lasT,afdb,,,,,,,,,AF-P37005-F1-model_v6.cif,AlphaFold model
 ispE,protein,4-diphosphocytidyl-2-C-methyl-D-erythritol kinase (CMK) (EC 2.7.1.148) (4-(cytidine-5'-diphospho)-2-C-methyl-D-erythritol kinase),CYTO,,P62615,ispE,pdb,8qco,A,1.00,1.55,X-ray diffraction,,,,8qco-assembly1.cif.gz,assembly 1
 yegD,protein,Uncharacterized chaperone protein YegD,CYTO,,P36928,yegD,afdb,,,,,,,,,AF-P36928-F1-model_v6.cif,AlphaFold model
@@ -1449,16 +1449,16 @@ yjbB,protein,Putative inorganic phosphate export protein YjbB,IM,,P0AF43,yjbB,af
 trpR,protein,Trp operon repressor,CYTO,,P0A881,trpR,pdb,6eni,A,1.00,1.1,X-ray diffraction,,,,6eni-assembly1.cif.gz,assembly 1
 metAS,protein,Homoserine O-succinyltransferase (HST) (EC 2.3.1.46) (Homoserine transsuccinylase) (HTS),CYTO,,P07623,metAS,pdb,7cbe,A,1.00,1.7,X-ray diffraction,,,,7cbe-assembly1.cif.gz,assembly 1
 yeaQ,protein,UPF0410 protein YeaQ,IM,,P64485,yeaQ,afdb,,,,,,,,,AF-P64485-F1-model_v6.cif,AlphaFold model
-ulaR,protein,HTH-type transcriptional regulator UlaR,CYTO,,P0A9W0,ulaR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0A9W0-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ulaR,protein,HTH-type transcriptional regulator UlaR,CYTO,,P0A9W0,ulaR,afdb,,,,,,,,,AF-P0A9W0-F1-model_v6.cif,AlphaFold model
 pliG,protein,Inhibitor of g-type lysozyme,PERI,,P76002,pliG,pdb,4g9s,B,1.00,0.95,X-ray diffraction,,,,4g9s-assembly1.cif.gz,assembly 1
-trmO,protein,tRNA (adenine(37)-N6)-methyltransferase (EC 2.1.1.-) (tRNA (m6t6A37) methyltransferase) (tRNA methyltransferase O),CYTO,,P28634,trmO,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P28634-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+trmO,protein,tRNA (adenine(37)-N6)-methyltransferase (EC 2.1.1.-) (tRNA (m6t6A37) methyltransferase) (tRNA methyltransferase O),CYTO,,P28634,trmO,afdb,,,,,,,,,AF-P28634-F1-model_v6.cif,AlphaFold model
 glpE,protein,Thiosulfate sulfurtransferase GlpE (EC 2.8.1.1) (Thiosulfate:cyanide sulfurtransferase),CYTO,,P0A6V5,glpE,pdb,1gmx,A,1.00,1.1,X-ray diffraction,,,,1gmx-assembly1.cif.gz,assembly 1
-ypfM,protein,Uncharacterized protein YpfM,CYTO,,A5A621,ypfM,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-A5A621-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-perM,protein,Putative permease PerM,IM,,P0AFI9,perM,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AFI9-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ydcR,protein,Uncharacterized HTH-type transcriptional regulator YdcR,CYTO,,P77730,ydcR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77730-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ypfM,protein,Uncharacterized protein YpfM,CYTO,,A5A621,ypfM,afdb,,,,,,,,,AF-A5A621-F1-model_v6.cif,AlphaFold model
+perM,protein,Putative permease PerM,IM,,P0AFI9,perM,afdb,,,,,,,,,AF-P0AFI9-F1-model_v6.cif,AlphaFold model
+ydcR,protein,Uncharacterized HTH-type transcriptional regulator YdcR,CYTO,,P77730,ydcR,afdb,,,,,,,,,AF-P77730-F1-model_v6.cif,AlphaFold model
 msrA,protein,Peptide methionine sulfoxide reductase MsrA (Protein-methionine-S-oxide reductase) (EC 1.8.4.11) (Peptide-methionine (S)-S-oxide reductase) (Peptide Met(O) reductase),CYTO,,P0A744,msrA,pdb,7ot4,A,1.00,2.19,X-ray diffraction,,,,7ot4-assembly1.cif.gz,assembly 1
 mntR,protein,Transcriptional regulator MntR (Manganese transport regulator),CYTO,,P0A9F1,mntR,pdb,2h09,A,1.00,2.1,X-ray diffraction,,,,2h09-assembly1.cif.gz,assembly 1
-hxpA,protein,Hexitol phosphatase A (Mannitol-1-phosphatase) (EC 3.1.3.22) (Sorbitol-6-phosphatase) (EC 3.1.3.50) (Sugar-phosphatase) (EC 3.1.3.23),CYTO,,P77625,hxpA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77625-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+hxpA,protein,Hexitol phosphatase A (Mannitol-1-phosphatase) (EC 3.1.3.22) (Sorbitol-6-phosphatase) (EC 3.1.3.50) (Sugar-phosphatase) (EC 3.1.3.23),CYTO,,P77625,hxpA,afdb,,,,,,,,,AF-P77625-F1-model_v6.cif,AlphaFold model
 ycjF,protein,UPF0283 membrane protein YcjF,IM,,P0A8R7,ycjF,afdb,,,,,,,,,AF-P0A8R7-F1-model_v6.cif,AlphaFold model
 selO,protein,Protein nucleotidyltransferase SelO (EC 2.7.7.-) (Protein adenylyltransferase SelO) (EC 2.7.7.108) (Protein uridylyltransferase SelO) (EC 2.7.7.-) (Selenoprotein O homolog) (SelO),CYTO,,P77649,selO,pdb,6lna,A,1.00,1.701,X-ray diffraction,,,,6lna-assembly1.cif.gz,assembly 1
 fiu,protein,Catecholate siderophore receptor Fiu (Ferric iron uptake protein) (TonB-dependent receptor Fiu),OM,,P75780,fiu,pdb,6bpn,A,1.00,2.1,X-ray diffraction,,,,6bpn-assembly1.cif.gz,assembly 1
@@ -1633,13 +1633,13 @@ elaB,protein,Protein ElaB,IM,,P0AEH5,elaB,afdb,,,,,,,,,AF-P0AEH5-F1-model_v6.cif
 ynaI,protein,Low conductance mechanosensitive channel YnaI,IM,,P0AEB5,ynaI,pdb,9h95,A,1.00,2.2,Electron Microscopy,,,,9h95-assembly1.cif.gz,assembly 1
 mngR,protein,Mannosyl-D-glycerate transport/metabolism system repressor MngR (Fatty acyl-responsive regulator) (Protein P30),CYTO,,P13669,mngR,afdb,,,,,,,,,AF-P13669-F1-model_v6.cif,AlphaFold model
 rimJ,protein,[Ribosomal protein uS5]-alanine N-acetyltransferase (EC 2.3.1.267) (Acetylating enzyme for N-terminal of ribosomal protein S5),CYTO,,P0A948,rimJ,afdb,,,,,,,,,AF-P0A948-F1-model_v6.cif,AlphaFold model
-ygaZ,protein,Inner membrane protein YgaZ,IM,,P76630,ygaZ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76630-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ygaZ,protein,Inner membrane protein YgaZ,IM,,P76630,ygaZ,afdb,,,,,,,,,AF-P76630-F1-model_v6.cif,AlphaFold model
 treR,protein,HTH-type transcriptional regulator TreR (Trehalose operon repressor),CYTO,,P36673,treR,pdb,4xxh,A,0.81,2.4,X-ray diffraction,,,,4xxh-assembly1.cif.gz,assembly 1
-fumD,protein,Fumarase D (EC 4.2.1.2),CYTO,,P0ACX5,fumD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ACX5-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yoaF,protein,Uncharacterized protein YoaF,CYTO,,P64493,yoaF,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P64493-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yrdB,protein,Uncharacterized protein YrdB,CYTO,,P45795,yrdB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P45795-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-livM,protein,High-affinity branched-chain amino acid transport system permease protein LivM (LIV-I protein M),IM,,P22729,livM,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P22729-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-dcuR,protein,Transcriptional regulatory protein DcuR,CYTO,,P0AD01,dcuR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AD01-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+fumD,protein,Fumarase D (EC 4.2.1.2),CYTO,,P0ACX5,fumD,afdb,,,,,,,,,AF-P0ACX5-F1-model_v6.cif,AlphaFold model
+yoaF,protein,Uncharacterized protein YoaF,CYTO,,P64493,yoaF,afdb,,,,,,,,,AF-P64493-F1-model_v6.cif,AlphaFold model
+yrdB,protein,Uncharacterized protein YrdB,CYTO,,P45795,yrdB,afdb,,,,,,,,,AF-P45795-F1-model_v6.cif,AlphaFold model
+livM,protein,High-affinity branched-chain amino acid transport system permease protein LivM (LIV-I protein M),IM,,P22729,livM,afdb,,,,,,,,,AF-P22729-F1-model_v6.cif,AlphaFold model
+dcuR,protein,Transcriptional regulatory protein DcuR,CYTO,,P0AD01,dcuR,afdb,,,,,,,,,AF-P0AD01-F1-model_v6.cif,AlphaFold model
 greB,protein,Transcription elongation factor GreB (Transcript cleavage factor GreB),CYTO,,P30128,greB,pdb,2p4v,A,1.00,2.6,X-ray diffraction,,,,2p4v-assembly1.cif.gz,assembly 1
 betA,protein,Oxygen-dependent choline dehydrogenase (CDH) (CHD) (EC 1.1.99.1) (Betaine aldehyde dehydrogenase) (BADH) (EC 1.2.1.8),IM,,P17444,betA,afdb,,,,,,,,,AF-P17444-F1-model_v6.cif,AlphaFold model
 yiiS,protein,UPF0381 protein YiiS,CYTO,,P32162,yiiS,pdb,2k3i,A,1.00,,Solution NMR,,,,2k3i-assembly1.cif.gz,assembly 1
@@ -1824,16 +1824,16 @@ flgE,protein,Flagellar hook protein FlgE,EXT,,P75937,flgE,afdb,,,,,,,,,AF-P75937
 glrR,protein,Transcriptional regulatory protein GlrR,CYTO,,P0AFU4,glrR,afdb,,,,,,,,,AF-P0AFU4-F1-model_v6.cif,AlphaFold model
 pepE,protein,Peptidase E (EC 3.4.13.21) (Alpha-aspartyl dipeptidase) (Asp-specific dipeptidase) (Dipeptidase E),CYTO,,P0A7C6,pepE,afdb,,,,,,,,,AF-P0A7C6-F1-model_v6.cif,AlphaFold model
 puuA,protein,Gamma-glutamylputrescine synthetase PuuA (Gamma-Glu-Put synthetase) (EC 6.3.1.11) (Glutamate--putrescine ligase),CYTO,,P78061,puuA,afdb,,,,,,,,,AF-P78061-F1-model_v6.cif,AlphaFold model
-etk,protein,Tyrosine-protein kinase etk (EC 2.7.10.-),IM,,P38134,etk,afdb,,,,,,best PDB 3cio covers only 38%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P38134-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-drpB,protein,Cell division protein DrpB (Division ring protein B),IM,,P76334,drpB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76334-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+etk,protein,Tyrosine-protein kinase etk (EC 2.7.10.-),IM,,P38134,etk,afdb,,,,,,best PDB 3cio covers only 38%,,,AF-P38134-F1-model_v6.cif,AlphaFold model
+drpB,protein,Cell division protein DrpB (Division ring protein B),IM,,P76334,drpB,afdb,,,,,,,,,AF-P76334-F1-model_v6.cif,AlphaFold model
 lpxH,protein,"UDP-2,3-diacylglucosamine hydrolase (EC 3.6.1.54) (UDP-2,3-diacylglucosamine diphosphatase) (UDP-2,3-diacylglucosamine pyrophosphatase)",CYTO,,P43341,lpxH,pdb,5wly,A,1.00,2.0,X-ray diffraction,,,,5wly-assembly1.cif.gz,assembly 1
-ymiA,protein,Protein YmiA,IM,,P0CB62,ymiA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0CB62-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ymiA,protein,Protein YmiA,IM,,P0CB62,ymiA,afdb,,,,,,,,,AF-P0CB62-F1-model_v6.cif,AlphaFold model
 nudG,protein,CTP pyrophosphohydrolase (EC 3.6.1.65),CYTO,,P77788,nudG,pdb,2rrk,A,1.00,,Solution NMR,,,,2rrk-assembly1.cif.gz,assembly 1
 msyB,protein,Acidic protein MsyB,CYTO,,P25738,msyB,pdb,8imq,A,1.00,,Solution NMR,,,,8imq-assembly1.cif.gz,assembly 1
 rsd,protein,Regulator of sigma D,CYTO,,P0AFX4,rsd,pdb,2p7v,A,1.00,2.6,X-ray diffraction,,,,2p7v-assembly1.cif.gz,assembly 1
-sapC,protein,Putrescine export system permease protein SapC,IM,,P0AGH5,sapC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AGH5-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ygeA,protein,Broad specificity amino-acid racemase YgeA (EC 5.1.1.10),CYTO,,P03813,ygeA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P03813-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yjjU,protein,Uncharacterized protein YjjU (EC 3.1.1.-),CYTO,,P39407,yjjU,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P39407-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+sapC,protein,Putrescine export system permease protein SapC,IM,,P0AGH5,sapC,afdb,,,,,,,,,AF-P0AGH5-F1-model_v6.cif,AlphaFold model
+ygeA,protein,Broad specificity amino-acid racemase YgeA (EC 5.1.1.10),CYTO,,P03813,ygeA,afdb,,,,,,,,,AF-P03813-F1-model_v6.cif,AlphaFold model
+yjjU,protein,Uncharacterized protein YjjU (EC 3.1.1.-),CYTO,,P39407,yjjU,afdb,,,,,,,,,AF-P39407-F1-model_v6.cif,AlphaFold model
 ybgE,protein,Uncharacterized protein YbgE,CYTO,,P0AAV0,ybgE,afdb,,,,,,,,,AF-P0AAV0-F1-model_v6.cif,AlphaFold model
 ygbI,protein,Uncharacterized HTH-type transcriptional regulator YgbI,CYTO,,P52598,ygbI,afdb,,,,,,,,,AF-P52598-F1-model_v6.cif,AlphaFold model
 ftsL,protein,Cell division protein FtsL,IM,,P0AEN4,ftsL,pdb,8hhf,L,1.00,3.04,X-ray diffraction,,,,8hhf-assembly1.cif.gz,assembly 1
@@ -1985,17 +1985,17 @@ yeeA,protein,Inner membrane protein YeeA,IM,,P33011,yeeA,afdb,,,,,,,,,AF-P33011-
 gltK,protein,Glutamate/aspartate import permease protein GltK,IM,,P0AER5,gltK,afdb,,,,,,,,,AF-P0AER5-F1-model_v6.cif,AlphaFold model
 narX,protein,Nitrate/nitrite sensor protein NarX (EC 2.7.13.3),IM,,P0AFA2,narX,afdb,,,,,,best PDB 3ezh covers only 19%,,,AF-P0AFA2-F1-model_v6.cif,AlphaFold model
 hicB,protein,Antitoxin HicB,CYTO,,P67697,hicB,pdb,6hpc,A,1.00,2.26,X-ray diffraction,,,,6hpc-assembly1.cif.gz,assembly 1
-ypdB,protein,Transcriptional regulatory protein YpdB,CYTO,,P0AE39,ypdB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AE39-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ypdB,protein,Transcriptional regulatory protein YpdB,CYTO,,P0AE39,ypdB,afdb,,,,,,,,,AF-P0AE39-F1-model_v6.cif,AlphaFold model
 yjgR,protein,Uncharacterized protein YjgR,CYTO,,P39342,yjgR,pdb,11kk,A,1.00,2.9,X-ray diffraction,,,,11kk-assembly1.cif.gz,assembly 1
-decR,protein,DNA-binding transcriptional activator DecR,CYTO,,P0ACJ5,decR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ACJ5-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+decR,protein,DNA-binding transcriptional activator DecR,CYTO,,P0ACJ5,decR,afdb,,,,,,,,,AF-P0ACJ5-F1-model_v6.cif,AlphaFold model
 relE,protein,mRNA interferase toxin RelE (EC 3.1.-.-) (Endoribonuclease RelE) (Toxin RelE),CYTO,,P0C077,relE,pdb,4fxi,A,1.00,1.8003,X-ray diffraction,,,,4fxi-assembly1.cif.gz,assembly 1
 flhD,protein,Flagellar transcriptional regulator FlhD,CYTO,,P0A8S9,flhD,pdb,1g8e,A,1.00,1.8,X-ray diffraction,,,,1g8e-assembly1.cif.gz,assembly 1
-trpGD,protein,"Bifunctional protein TrpGD [Includes: Anthranilate synthase component 2 (AS) (ASII) (EC 4.1.3.27) (Anthranilate synthase, glutamine amidotransferase component); Anthranilate phosphoribosyltransferase (EC 2.4.2.18)]",CYTO,,P00904,trpGD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P00904-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-malM,protein,Maltose operon periplasmic protein,PERI,,P03841,malM,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P03841-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-nfi,protein,Endonuclease V (EndoV) (EC 3.1.21.7) (Deoxyinosine 3'endonuclease) (Deoxyribonuclease V) (DNase V),CYTO,,P68739,nfi,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P68739-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-lplT,protein,Lysophospholipid transporter LplT,IM,,P39196,lplT,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P39196-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+trpGD,protein,"Bifunctional protein TrpGD [Includes: Anthranilate synthase component 2 (AS) (ASII) (EC 4.1.3.27) (Anthranilate synthase, glutamine amidotransferase component); Anthranilate phosphoribosyltransferase (EC 2.4.2.18)]",CYTO,,P00904,trpGD,afdb,,,,,,,,,AF-P00904-F1-model_v6.cif,AlphaFold model
+malM,protein,Maltose operon periplasmic protein,PERI,,P03841,malM,afdb,,,,,,,,,AF-P03841-F1-model_v6.cif,AlphaFold model
+nfi,protein,Endonuclease V (EndoV) (EC 3.1.21.7) (Deoxyinosine 3'endonuclease) (Deoxyribonuclease V) (DNase V),CYTO,,P68739,nfi,afdb,,,,,,,,,AF-P68739-F1-model_v6.cif,AlphaFold model
+lplT,protein,Lysophospholipid transporter LplT,IM,,P39196,lplT,afdb,,,,,,,,,AF-P39196-F1-model_v6.cif,AlphaFold model
 btsR,protein,Transcriptional regulatory protein BtsR,CYTO,,P0AFT5,btsR,afdb,,,,,,,,,AF-P0AFT5-F1-model_v6.cif,AlphaFold model
-hprR,protein,Transcriptional regulatory protein HprR (Hydrogen peroxide response regulator),CYTO,,P76340,hprR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76340-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+hprR,protein,Transcriptional regulatory protein HprR (Hydrogen peroxide response regulator),CYTO,,P76340,hprR,afdb,,,,,,,,,AF-P76340-F1-model_v6.cif,AlphaFold model
 ampE,protein,Protein AmpE,IM,,P0AE14,ampE,afdb,,,,,,,,,AF-P0AE14-F1-model_v6.cif,AlphaFold model
 btuF,protein,Vitamin B12-binding protein,PERI,,P37028,btuF,pdb,5m29,A,1.00,1.5,X-ray diffraction,,,,5m29-assembly1.cif.gz,assembly 1
 mdtA,protein,Multidrug resistance protein MdtA (Multidrug transporter MdtA),IM,,P76397,mdtA,afdb,,,,,,,,,AF-P76397-F1-model_v6.cif,AlphaFold model
@@ -2139,11 +2139,11 @@ potG,protein,Putrescine transport ATP-binding protein PotG (EC 7.6.2.16),IM,,P31
 mcrA,protein,Type IV methyl-directed restriction enzyme EcoKMcrA (EcoKMcrA) (EC 3.1.21.-) (5-methylcytosine-specific restriction enzyme A),CYTO,,P24200,mcrA,pdb,6ghc,A,1.00,2.85,X-ray diffraction,,,,6ghc-assembly1.cif.gz,assembly 1
 aaaT,protein,L-amino acid N-acetyltransferase AaaT (L-methionine N-acetyltransferase) (EC 2.3.1.-) (L-phenylalanine N-acetyltransferase) (EC 2.3.1.53),CYTO,,P46854,aaaT,afdb,,,,,,,,,AF-P46854-F1-model_v6.cif,AlphaFold model
 ymgF,protein,Inner membrane protein YmgF,IM,,P58034,ymgF,afdb,,,,,,,,,AF-P58034-F1-model_v6.cif,AlphaFold model
-ogt,protein,Methylated-DNA--protein-cysteine methyltransferase (EC 2.1.1.63) (6-O-methylguanine-DNA methyltransferase) (MGMT) (O-6-methylguanine-DNA-alkyltransferase),CYTO,,P0AFH0,ogt,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AFH0-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-hypF,protein,Carbamoyltransferase HypF (EC 6.2.-.-) (Carbamoyl phosphate-converting enzyme HypF) ([NiFe]-hydrogenase maturation factor HypF) (Hydrogenase maturation protein HypF),CYTO,,P30131,hypF,afdb,,,,,,best PDB 1gxt covers only 12%,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P30131-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-fetB,protein,Probable iron export permease protein FetB,IM,,P77307,fetB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77307-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yidZ,protein,HTH-type transcriptional regulator YidZ,CYTO,,P31463,yidZ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P31463-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-gfcE,protein,Putative polysaccharide export protein GfcE (Group 4 capsule protein E homolog),OM,,P0A932,gfcE,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0A932-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ogt,protein,Methylated-DNA--protein-cysteine methyltransferase (EC 2.1.1.63) (6-O-methylguanine-DNA methyltransferase) (MGMT) (O-6-methylguanine-DNA-alkyltransferase),CYTO,,P0AFH0,ogt,afdb,,,,,,,,,AF-P0AFH0-F1-model_v6.cif,AlphaFold model
+hypF,protein,Carbamoyltransferase HypF (EC 6.2.-.-) (Carbamoyl phosphate-converting enzyme HypF) ([NiFe]-hydrogenase maturation factor HypF) (Hydrogenase maturation protein HypF),CYTO,,P30131,hypF,afdb,,,,,,best PDB 1gxt covers only 12%,,,AF-P30131-F1-model_v6.cif,AlphaFold model
+fetB,protein,Probable iron export permease protein FetB,IM,,P77307,fetB,afdb,,,,,,,,,AF-P77307-F1-model_v6.cif,AlphaFold model
+yidZ,protein,HTH-type transcriptional regulator YidZ,CYTO,,P31463,yidZ,afdb,,,,,,,,,AF-P31463-F1-model_v6.cif,AlphaFold model
+gfcE,protein,Putative polysaccharide export protein GfcE (Group 4 capsule protein E homolog),OM,,P0A932,gfcE,afdb,,,,,,,,,AF-P0A932-F1-model_v6.cif,AlphaFold model
 yhjR,protein,Protein YhjR,CYTO,,P0ADJ3,yhjR,pdb,6yb3,C,1.00,1.59,X-ray diffraction,,,,6yb3-assembly1.cif.gz,assembly 1
 yjcB,protein,Uncharacterized protein YjcB,CYTO,,P32700,yjcB,afdb,,,,,,,,,AF-P32700-F1-model_v6.cif,AlphaFold model
 talA,protein,Transaldolase A (EC 2.2.1.2),CYTO,,P0A867,talA,afdb,,,,,,,,,AF-P0A867-F1-model_v6.cif,AlphaFold model
@@ -2298,12 +2298,12 @@ arsB,protein,Arsenical pump membrane protein (Arsenic efflux pump protein),IM,,P
 nanQ,protein,N-acetylneuraminate anomerase NanQ (N-acetylneuraminate openase),CYTO,,P45424,nanQ,afdb,,,,,,,,,AF-P45424-F1-model_v6.cif,AlphaFold model
 yjiR,protein,Uncharacterized HTH-type transcriptional regulator YjiR,CYTO,,P39389,yjiR,afdb,,,,,,,,,AF-P39389-F1-model_v6.cif,AlphaFold model
 hisQ,protein,Histidine/lysine/arginine/ornithine transport system permease protein HisQ,IM,,P52094,hisQ,afdb,,,,,,,,,AF-P52094-F1-model_v6.cif,AlphaFold model
-yjaH,protein,Uncharacterized protein YjaH,CYTO,,P32681,yjaH,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P32681-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-aaeA,protein,p-hydroxybenzoic acid efflux pump subunit AaeA (pHBA efflux pump protein A),IM,,P46482,aaeA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P46482-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-insQ,protein,Putative RNA-guided DNA endonuclease InsQ (EC 3.1.21.-),CYTO,,P76102,insQ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76102-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-fadE,protein,Acyl-coenzyme A dehydrogenase (ACDH) (Acyl-CoA dehydrogenase) (EC 1.3.8.7) (EC 1.3.8.8),CYTO,,Q47146,fadE,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q47146-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-nimR,protein,HTH-type transcriptional regulator NimR (Regulator of nimT),CYTO,,P76241,nimR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76241-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yhjC,protein,Uncharacterized HTH-type transcriptional regulator YhjC,CYTO,,P37641,yhjC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P37641-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+yjaH,protein,Uncharacterized protein YjaH,CYTO,,P32681,yjaH,afdb,,,,,,,,,AF-P32681-F1-model_v6.cif,AlphaFold model
+aaeA,protein,p-hydroxybenzoic acid efflux pump subunit AaeA (pHBA efflux pump protein A),IM,,P46482,aaeA,afdb,,,,,,,,,AF-P46482-F1-model_v6.cif,AlphaFold model
+insQ,protein,Putative RNA-guided DNA endonuclease InsQ (EC 3.1.21.-),CYTO,,P76102,insQ,afdb,,,,,,,,,AF-P76102-F1-model_v6.cif,AlphaFold model
+fadE,protein,Acyl-coenzyme A dehydrogenase (ACDH) (Acyl-CoA dehydrogenase) (EC 1.3.8.7) (EC 1.3.8.8),CYTO,,Q47146,fadE,afdb,,,,,,,,,AF-Q47146-F1-model_v6.cif,AlphaFold model
+nimR,protein,HTH-type transcriptional regulator NimR (Regulator of nimT),CYTO,,P76241,nimR,afdb,,,,,,,,,AF-P76241-F1-model_v6.cif,AlphaFold model
+yhjC,protein,Uncharacterized HTH-type transcriptional regulator YhjC,CYTO,,P37641,yhjC,afdb,,,,,,,,,AF-P37641-F1-model_v6.cif,AlphaFold model
 kefB,protein,Glutathione-regulated potassium-efflux system protein KefB (K(+)/H(+) antiporter) (NEM-activable K(+)/H(+) antiporter),IM,,P45522,kefB,afdb,,,,,,,,,AF-P45522-F1-model_v6.cif,AlphaFold model
 viaA,protein,Regulatory protein ViaA (VWA interacting with AAA+ ATPase),CYTO,,P0ADN0,viaA,afdb,,,,,,best PDB 7ugc covers only 40%,,,AF-P0ADN0-F1-model_v6.cif,AlphaFold model
 hisM,protein,Histidine/lysine/arginine/ornithine transport system permease protein HisM,IM,,P0AEU3,hisM,afdb,,,,,,,,,AF-P0AEU3-F1-model_v6.cif,AlphaFold model
@@ -2459,15 +2459,15 @@ slp,protein,Outer membrane protein Slp,OM,,P37194,slp,afdb,,,,,,,,,AF-P37194-F1-
 kefG,protein,Glutathione-regulated potassium-efflux system ancillary protein KefG (Putative quinone oxidoreductase KefG) (EC 1.6.5.2),IM,,P0A756,kefG,afdb,,,,,,,,,AF-P0A756-F1-model_v6.cif,AlphaFold model
 recE,protein,Exodeoxyribonuclease 8 (EC 3.1.11.-) (Exodeoxyribonuclease VIII) (EXO VIII),CYTO,,P15032,recE,afdb,,,,,,best PDB 3h4r covers only 30%,,,AF-P15032-F1-model_v6.cif,AlphaFold model
 murP,protein,PTS system N-acetylmuramic acid-specific EIIBC component (EIIBC-MurNAc) [Includes: N-acetylmuramic acid-specific phosphotransferase enzyme IIB component (EC 2.7.1.192) (PTS system N-acetylmuramic acid-specific EIIB component); N-acetylmuramic acid permease IIC component (PTS system N-acetylmuramic acid-specific EIIC component)],IM,,P77272,murP,afdb,,,,,,,,,AF-P77272-F1-model_v6.cif,AlphaFold model
-gntU,protein,Low-affinity gluconate transporter (Gluconate permease) (Gnt-I system),IM,,P0AC96,gntU,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AC96-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yccJ,protein,Uncharacterized protein YccJ,CYTO,,P0AB14,yccJ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AB14-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-umuC,protein,Protein UmuC (DNA polymerase V) (Pol V),CYTO,,P04152,umuC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P04152-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-bssS,protein,Biofilm regulator BssS,CYTO,,P0AB33,bssS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AB33-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+gntU,protein,Low-affinity gluconate transporter (Gluconate permease) (Gnt-I system),IM,,P0AC96,gntU,afdb,,,,,,,,,AF-P0AC96-F1-model_v6.cif,AlphaFold model
+yccJ,protein,Uncharacterized protein YccJ,CYTO,,P0AB14,yccJ,afdb,,,,,,,,,AF-P0AB14-F1-model_v6.cif,AlphaFold model
+umuC,protein,Protein UmuC (DNA polymerase V) (Pol V),CYTO,,P04152,umuC,afdb,,,,,,,,,AF-P04152-F1-model_v6.cif,AlphaFold model
+bssS,protein,Biofilm regulator BssS,CYTO,,P0AB33,bssS,afdb,,,,,,,,,AF-P0AB33-F1-model_v6.cif,AlphaFold model
 malF,protein,Maltose/maltodextrin transport system permease protein MalF,IM,,P02916,malF,pdb,3rlf,F,1.00,2.2,X-ray diffraction,,,,3rlf-assembly1.cif.gz,assembly 1
-torZ,protein,Trimethylamine-N-oxide reductase 2 (TMAO reductase 2) (Trimethylamine oxidase 2) (EC 1.7.2.3),PERI,,P46923,torZ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P46923-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+torZ,protein,Trimethylamine-N-oxide reductase 2 (TMAO reductase 2) (Trimethylamine oxidase 2) (EC 1.7.2.3),PERI,,P46923,torZ,afdb,,,,,,,,,AF-P46923-F1-model_v6.cif,AlphaFold model
 vsr,protein,DNA mismatch endonuclease Vsr (EC 3.1.-.-) (Type II nicking enzyme) (V.EcoKDcm) (Very short patch repair protein) (Vsr mismatch endonuclease),CYTO,,P09184,vsr,pdb,1cw0,A,0.99,2.3,X-ray diffraction,,,,1cw0-assembly1.cif.gz,assembly 1
 marR,protein,Multiple antibiotic resistance protein MarR,CYTO,,P27245,marR,pdb,4jba,A,1.00,2.5,X-ray diffraction,,,,4jba-assembly1.cif.gz,assembly 1
-flgM,protein,Negative regulator of flagellin synthesis (Anti-sigma-28 factor),CYTO,,P0AEM4,flgM,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AEM4-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+flgM,protein,Negative regulator of flagellin synthesis (Anti-sigma-28 factor),CYTO,,P0AEM4,flgM,afdb,,,,,,,,,AF-P0AEM4-F1-model_v6.cif,AlphaFold model
 yafP,protein,Uncharacterized N-acetyltransferase YafP (EC 2.3.1.-),CYTO,,Q47158,yafP,afdb,,,,,,,,,AF-Q47158-F1-model_v6.cif,AlphaFold model
 modB,protein,Molybdenum transport system permease protein ModB,IM,,P0AF01,modB,afdb,,,,,,,,,AF-P0AF01-F1-model_v6.cif,AlphaFold model
 ycaL,protein,Metalloprotease YcaL (EC 3.4.-.-),IM,,P43674,ycaL,afdb,,,,,,,,,AF-P43674-F1-model_v6.cif,AlphaFold model
@@ -2604,16 +2604,16 @@ alkA,protein,"DNA-3-methyladenine glycosylase 2 (EC 3.2.2.21) (3-methyladenine-D
 bcsA,protein,Cellulose synthase catalytic subunit [UDP-forming] (EC 2.4.1.12),IM,,P37653,bcsA,pdb,9fnn,A,1.00,2.85,Electron Microscopy,,,,9fnn-assembly1.cif.gz,assembly 1
 ygbE,protein,Inner membrane protein YgbE,IM,,P46141,ygbE,afdb,,,,,,,,,AF-P46141-F1-model_v6.cif,AlphaFold model
 xylA,protein,Xylose isomerase (EC 5.3.1.5) (D-xylulose keto-isomerase),CYTO,,P00944,xylA,afdb,,,,,,,,,AF-P00944-F1-model_v6.cif,AlphaFold model
-potH,protein,Putrescine transport system permease protein PotH,IM,,P31135,potH,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P31135-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+potH,protein,Putrescine transport system permease protein PotH,IM,,P31135,potH,afdb,,,,,,,,,AF-P31135-F1-model_v6.cif,AlphaFold model
 cheZ,protein,Protein phosphatase CheZ (EC 3.1.3.-) (Chemotaxis protein CheZ),CYTO,,P0A9H9,cheZ,pdb,1kmi,Z,1.00,2.9,X-ray diffraction,,,,1kmi-assembly1.cif.gz,assembly 1
 tqsA,protein,AI-2 transport protein TqsA (Transport of quorum-sensing signal protein),IM,,P0AFS5,tqsA,pdb,7nb6,A,1.00,3.3,Electron Microscopy,,,,7nb6-assembly1.cif.gz,assembly 1
-yafO,protein,mRNA interferase toxin YafO (EC 3.1.-.-) (Endoribonuclease YafO) (Toxin YafO),CYTO,,Q47157,yafO,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q47157-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+yafO,protein,mRNA interferase toxin YafO (EC 3.1.-.-) (Endoribonuclease YafO) (Toxin YafO),CYTO,,Q47157,yafO,afdb,,,,,,,,,AF-Q47157-F1-model_v6.cif,AlphaFold model
 gcl,protein,Glyoxylate carboligase (EC 4.1.1.47) (Tartronate-semialdehyde synthase),CYTO,,P0AEP7,gcl,pdb,8i08,A,1.00,1.91,X-ray diffraction,,,,8i08-assembly1.cif.gz,assembly 1
-hcaD,protein,3-phenylpropionate/cinnamic acid dioxygenase ferredoxin--NAD(+) reductase component (EC 1.18.1.3),CYTO,,P77650,hcaD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77650-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+hcaD,protein,3-phenylpropionate/cinnamic acid dioxygenase ferredoxin--NAD(+) reductase component (EC 1.18.1.3),CYTO,,P77650,hcaD,afdb,,,,,,,,,AF-P77650-F1-model_v6.cif,AlphaFold model
 nrdI,protein,Protein NrdI,CYTO,,P0A772,nrdI,pdb,3n3a,C,0.98,1.99,X-ray diffraction,,,,3n3a-assembly1.cif.gz,assembly 1
-lpxP,protein,Lipid A biosynthesis palmitoleoyltransferase (EC 2.3.1.242) (Kdo(2)-lipid IV(A) palmitoleoyltransferase),IM,,P0ACV2,lpxP,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ACV2-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yoaK,protein,Uncharacterized membrane protein YoaK,IM,,C1P602,yoaK,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-C1P602-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-caiF,protein,Transcriptional activatory protein CaiF,CYTO,,P0AE58,caiF,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AE58-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+lpxP,protein,Lipid A biosynthesis palmitoleoyltransferase (EC 2.3.1.242) (Kdo(2)-lipid IV(A) palmitoleoyltransferase),IM,,P0ACV2,lpxP,afdb,,,,,,,,,AF-P0ACV2-F1-model_v6.cif,AlphaFold model
+yoaK,protein,Uncharacterized membrane protein YoaK,IM,,C1P602,yoaK,afdb,,,,,,,,,AF-C1P602-F1-model_v6.cif,AlphaFold model
+caiF,protein,Transcriptional activatory protein CaiF,CYTO,,P0AE58,caiF,afdb,,,,,,,,,AF-P0AE58-F1-model_v6.cif,AlphaFold model
 yqeI,protein,Uncharacterized protein YqeI,CYTO,,Q46942,yqeI,afdb,,,,,,,,,AF-Q46942-F1-model_v6.cif,AlphaFold model
 dmsC,protein,Anaerobic dimethyl sulfoxide reductase chain C (DMSO reductase anchor subunit),IM,,P18777,dmsC,afdb,,,,,,,,,AF-P18777-F1-model_v6.cif,AlphaFold model
 yfeC,protein,Uncharacterized protein YfeC,CYTO,,P0AD37,yfeC,afdb,,,,,,,,,AF-P0AD37-F1-model_v6.cif,AlphaFold model
@@ -2741,12 +2741,12 @@ yfjS,protein,Lipoprotein YfjS,IM,,O52982,yfjS,afdb,,,,,,,,,AF-O52982-F1-model_v6
 yieL,protein,Uncharacterized protein YieL,CYTO,,P31471,yieL,afdb,,,,,,,,,AF-P31471-F1-model_v6.cif,AlphaFold model
 ygbA,protein,Uncharacterized protein YgbA,CYTO,,P25728,ygbA,afdb,,,,,,,,,AF-P25728-F1-model_v6.cif,AlphaFold model
 gsiC,protein,Glutathione transport system permease protein GsiC,IM,,P75798,gsiC,afdb,,,,,,,,,AF-P75798-F1-model_v6.cif,AlphaFold model
-chbC,protein,"PTS system N,N'-diacetylchitobiose-specific EIIC component (EIIC-Chb) (IIcel) (N,N'-diacetylchitobiose-specific phosphotransferase enzyme IIC component)",IM,,P17334,chbC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P17334-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-sgcE,protein,Probable epimerase SgcE (EC 5.1.3.-),CYTO,,P39362,sgcE,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P39362-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yaaJ,protein,Putative sodium/alanine symporter YaaJ,IM,,P30143,yaaJ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P30143-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yeaG,protein,Serine/threonine kinase YeaG (Ser/Thr kinase YeaG) (EC 2.7.11.1) (Protein kinase YeaG) (Stress kinase YeaG),CYTO,,P0ACY3,yeaG,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ACY3-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-fixB,protein,Protein FixB,CYTO,,P31574,fixB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P31574-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-dicC,protein,Repressor protein of division inhibition gene dicB,CYTO,,P06965,dicC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P06965-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+chbC,protein,"PTS system N,N'-diacetylchitobiose-specific EIIC component (EIIC-Chb) (IIcel) (N,N'-diacetylchitobiose-specific phosphotransferase enzyme IIC component)",IM,,P17334,chbC,afdb,,,,,,,,,AF-P17334-F1-model_v6.cif,AlphaFold model
+sgcE,protein,Probable epimerase SgcE (EC 5.1.3.-),CYTO,,P39362,sgcE,afdb,,,,,,,,,AF-P39362-F1-model_v6.cif,AlphaFold model
+yaaJ,protein,Putative sodium/alanine symporter YaaJ,IM,,P30143,yaaJ,afdb,,,,,,,,,AF-P30143-F1-model_v6.cif,AlphaFold model
+yeaG,protein,Serine/threonine kinase YeaG (Ser/Thr kinase YeaG) (EC 2.7.11.1) (Protein kinase YeaG) (Stress kinase YeaG),CYTO,,P0ACY3,yeaG,afdb,,,,,,,,,AF-P0ACY3-F1-model_v6.cif,AlphaFold model
+fixB,protein,Protein FixB,CYTO,,P31574,fixB,afdb,,,,,,,,,AF-P31574-F1-model_v6.cif,AlphaFold model
+dicC,protein,Repressor protein of division inhibition gene dicB,CYTO,,P06965,dicC,afdb,,,,,,,,,AF-P06965-F1-model_v6.cif,AlphaFold model
 pheM,protein,Phenylalanine--tRNA ligase operon leader peptide (pheST attenuator peptide),CYTO,,P0AD74,pheM,none,,,,,,,,,,no structure
 yghW,protein,Uncharacterized protein YghW,CYTO,,P64574,yghW,afdb,,,,,,,,,AF-P64574-F1-model_v6.cif,AlphaFold model
 yfiR,protein,Protein YfiR,PERI,,P64548,yfiR,afdb,,,,,,,,,AF-P64548-F1-model_v6.cif,AlphaFold model
@@ -2877,15 +2877,15 @@ yncL,protein,Uncharacterized protein YncL,IM,,A5A615,yncL,afdb,,,,,,,,,AF-A5A615
 oxc,protein,Oxalyl-CoA decarboxylase (EC 4.1.1.8),CYTO,,P0AFI0,oxc,pdb,2q28,A,1.00,1.74,X-ray diffraction,,,,2q28-assembly1.cif.gz,assembly 1
 ybjC,protein,Uncharacterized protein YbjC,CYTO,,P46119,ybjC,afdb,,,,,,,,,AF-P46119-F1-model_v6.cif,AlphaFold model
 ybfC,protein,Uncharacterized protein YbfC,CYTO,,P28915,ybfC,afdb,,,,,,,,,AF-P28915-F1-model_v6.cif,AlphaFold model
-rtcR,protein,Transcriptional regulatory protein RtcR,CYTO,,P38035,rtcR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P38035-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+rtcR,protein,Transcriptional regulatory protein RtcR,CYTO,,P38035,rtcR,afdb,,,,,,,,,AF-P38035-F1-model_v6.cif,AlphaFold model
 yhfG,protein,Uncharacterized protein YhfG,CYTO,,P0ADX5,yhfG,pdb,5jff,B,1.00,2.0,X-ray diffraction,,,,5jff-assembly1.cif.gz,assembly 1
 yegP,protein,UPF0339 protein YegP,CYTO,,P76402,yegP,pdb,2k8e,A,1.00,,Solution NMR,,,,2k8e-assembly1.cif.gz,assembly 1
-ydeI,protein,Uncharacterized protein YdeI,CYTO,,P31130,ydeI,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P31130-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ecpD,protein,Fimbria adhesin EcpD,EXT,,P77694,ecpD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77694-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-abrB,protein,Putative regulator AbrB (AidB regulator),IM,,P75747,abrB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P75747-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-nanS,protein,"Probable 9-O-acetyl-N-acetylneuraminic acid deacetylase (Neu5,9Ac2 deacetylase) (EC 3.1.1.-) (Probable 9-O-acetyl-N-acetylneuraminate esterase) (Probable sialyl esterase NanS)",PERI,,P39370,nanS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P39370-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ydeI,protein,Uncharacterized protein YdeI,CYTO,,P31130,ydeI,afdb,,,,,,,,,AF-P31130-F1-model_v6.cif,AlphaFold model
+ecpD,protein,Fimbria adhesin EcpD,EXT,,P77694,ecpD,afdb,,,,,,,,,AF-P77694-F1-model_v6.cif,AlphaFold model
+abrB,protein,Putative regulator AbrB (AidB regulator),IM,,P75747,abrB,afdb,,,,,,,,,AF-P75747-F1-model_v6.cif,AlphaFold model
+nanS,protein,"Probable 9-O-acetyl-N-acetylneuraminic acid deacetylase (Neu5,9Ac2 deacetylase) (EC 3.1.1.-) (Probable 9-O-acetyl-N-acetylneuraminate esterase) (Probable sialyl esterase NanS)",PERI,,P39370,nanS,afdb,,,,,,,,,AF-P39370-F1-model_v6.cif,AlphaFold model
 mhpC,protein,"2-hydroxy-6-oxononadienedioate/2-hydroxy-6-oxononatrienedioate hydrolase (EC 3.7.1.14) (2-hydroxy-6-ketonona-2,4-diene-1,9-dioic acid 5,6-hydrolase) (2-hydroxy-6-oxonona-2,4,7-triene-1,9-dioic acid 5,6-hydrolase) (2-hydroxy-6-oxonona-2,4-diene-1,9-dioic acid 5,6-hydrolase)",CYTO,,P77044,mhpC,pdb,1u2e,A,1.00,2.1,X-ray diffraction,,,,1u2e-assembly1.cif.gz,assembly 1
-yncJ,protein,Uncharacterized protein YncJ,CYTO,,P64459,yncJ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P64459-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+yncJ,protein,Uncharacterized protein YncJ,CYTO,,P64459,yncJ,afdb,,,,,,,,,AF-P64459-F1-model_v6.cif,AlphaFold model
 thiH,protein,2-iminoacetate synthase (EC 4.1.99.19) (Dehydroglycine synthase) (Tyrosine lyase),CYTO,,P30140,thiH,afdb,,,,,,,,,AF-P30140-F1-model_v6.cif,AlphaFold model
 torI,protein,Response regulator inhibitor for tor operon (Tor inhibitor),CYTO,,Q2EES9,torI,pdb,1z4h,A,1.00,,Solution NMR,,,,1z4h-assembly1.cif.gz,assembly 1
 ariR,protein,Probable two-component-system connector protein AriR,CYTO,,P75993,ariR,pdb,2oxl,A,0.73,1.8,X-ray diffraction,,,,2oxl-assembly1.cif.gz,assembly 1
@@ -3021,12 +3021,12 @@ csgG,protein,Curli production assembly/transport component CsgG,IM,,P0AEA2,csgG,
 yhcO,protein,Ribonuclease inhibitor barstar-like protein YhcO,CYTO,,P64616,yhcO,afdb,,,,,,,,,AF-P64616-F1-model_v6.cif,AlphaFold model
 mdtF,protein,Multidrug resistance protein MdtF,IM,,P37637,mdtF,pdb,9lyj,C,1.00,3.14,Electron Microscopy,,,,9lyj-assembly1.cif.gz,assembly 1
 cspF,protein,Cold shock-like protein CspF (CSP-F),CYTO,,P0A976,cspF,afdb,,,,,,,,,AF-P0A976-F1-model_v6.cif,AlphaFold model
-ugpA,protein,sn-glycerol-3-phosphate transport system permease protein UgpA,IM,,P10905,ugpA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P10905-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ygcP,protein,Putative anti-terminator regulatory protein YgcP,CYTO,,Q46906,ygcP,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q46906-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yceJ,protein,Cytochrome b561 homolog 2,IM,,P75925,yceJ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P75925-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-rcsA,protein,Transcriptional regulatory protein RcsA (Colanic acid capsular biosynthesis activation protein A),CYTO,,P0DMC9,rcsA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0DMC9-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-gfcC,protein,Uncharacterized protein GfcC (Group 4 capsule protein C homolog),CYTO,,P75883,gfcC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P75883-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-xdhA,protein,Putative xanthine dehydrogenase molybdenum-binding subunit XdhA (EC 1.17.1.4),CYTO,,Q46799,xdhA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q46799-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ugpA,protein,sn-glycerol-3-phosphate transport system permease protein UgpA,IM,,P10905,ugpA,afdb,,,,,,,,,AF-P10905-F1-model_v6.cif,AlphaFold model
+ygcP,protein,Putative anti-terminator regulatory protein YgcP,CYTO,,Q46906,ygcP,afdb,,,,,,,,,AF-Q46906-F1-model_v6.cif,AlphaFold model
+yceJ,protein,Cytochrome b561 homolog 2,IM,,P75925,yceJ,afdb,,,,,,,,,AF-P75925-F1-model_v6.cif,AlphaFold model
+rcsA,protein,Transcriptional regulatory protein RcsA (Colanic acid capsular biosynthesis activation protein A),CYTO,,P0DMC9,rcsA,afdb,,,,,,,,,AF-P0DMC9-F1-model_v6.cif,AlphaFold model
+gfcC,protein,Uncharacterized protein GfcC (Group 4 capsule protein C homolog),CYTO,,P75883,gfcC,afdb,,,,,,,,,AF-P75883-F1-model_v6.cif,AlphaFold model
+xdhA,protein,Putative xanthine dehydrogenase molybdenum-binding subunit XdhA (EC 1.17.1.4),CYTO,,Q46799,xdhA,afdb,,,,,,,,,AF-Q46799-F1-model_v6.cif,AlphaFold model
 dgcM,protein,Diguanylate cyclase DgcM (DGC) (EC 2.7.7.65),CYTO,,P77302,dgcM,afdb,,,,,,,,,AF-P77302-F1-model_v6.cif,AlphaFold model
 fliZ,protein,Regulator of sigma S factor FliZ,CYTO,,P52627,fliZ,afdb,,,,,,,,,AF-P52627-F1-model_v6.cif,AlphaFold model
 ydcO,protein,Inner membrane protein YdcO,IM,,P76103,ydcO,afdb,,,,,,,,,AF-P76103-F1-model_v6.cif,AlphaFold model
@@ -3158,13 +3158,13 @@ setC,protein,Sugar efflux transporter C,IM,,P31436,setC,afdb,,,,,,,,,AF-P31436-F
 yjjZ,protein,Uncharacterized protein YjjZ,CYTO,,P55914,yjjZ,afdb,,,,,,,,,AF-P55914-F1-model_v6.cif,AlphaFold model
 kdpB,protein,Potassium-transporting ATPase ATP-binding subunit (EC 7.2.2.6) (ATP phosphohydrolase [potassium-transporting] B chain) (Potassium-binding and translocating subunit B) (Potassium-translocating ATPase B chain),IM,,P03960,kdpB,pdb,9oc4,B,1.00,2.1,Electron Microscopy,,,,9oc4-assembly1.cif.gz,assembly 1
 cbl,protein,HTH-type transcriptional regulator cbl,CYTO,,Q47083,cbl,pdb,2fyi,A,0.70,2.8,X-ray diffraction,,,,2fyi-assembly1.cif.gz,assembly 1
-ygcU,protein,Uncharacterized FAD-linked oxidoreductase YgcU (EC 1.-.-.-),CYTO,,Q46911,ygcU,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q46911-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ygcU,protein,Uncharacterized FAD-linked oxidoreductase YgcU (EC 1.-.-.-),CYTO,,Q46911,ygcU,afdb,,,,,,,,,AF-Q46911-F1-model_v6.cif,AlphaFold model
 gspD,protein,Putative secretin GspD (Putative general secretion pathway protein D) (Putative type II secretion system protein D) (T2SS protein D),OM,,P45758,gspD,pdb,5wq7,A,1.00,3.04,Electron Microscopy,,,,5wq7-assembly1.cif.gz,assembly 1
-nikB,protein,Nickel transport system permease protein NikB,IM,,P33591,nikB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P33591-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ygfS,protein,Putative electron transport protein YgfS,CYTO,,Q46819,ygfS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-Q46819-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ebgC,protein,Evolved beta-galactosidase subunit beta,CYTO,,P0AC73,ebgC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0AC73-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ydjX,protein,TVP38/TMEM64 family membrane protein YdjX,IM,,P76219,ydjX,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76219-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-tdcA,protein,HTH-type transcriptional regulator TdcA (Tdc operon transcriptional activator),CYTO,,P0ACQ7,tdcA,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ACQ7-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+nikB,protein,Nickel transport system permease protein NikB,IM,,P33591,nikB,afdb,,,,,,,,,AF-P33591-F1-model_v6.cif,AlphaFold model
+ygfS,protein,Putative electron transport protein YgfS,CYTO,,Q46819,ygfS,afdb,,,,,,,,,AF-Q46819-F1-model_v6.cif,AlphaFold model
+ebgC,protein,Evolved beta-galactosidase subunit beta,CYTO,,P0AC73,ebgC,afdb,,,,,,,,,AF-P0AC73-F1-model_v6.cif,AlphaFold model
+ydjX,protein,TVP38/TMEM64 family membrane protein YdjX,IM,,P76219,ydjX,afdb,,,,,,,,,AF-P76219-F1-model_v6.cif,AlphaFold model
+tdcA,protein,HTH-type transcriptional regulator TdcA (Tdc operon transcriptional activator),CYTO,,P0ACQ7,tdcA,afdb,,,,,,,,,AF-P0ACQ7-F1-model_v6.cif,AlphaFold model
 flgJ,protein,Peptidoglycan hydrolase FlgJ (EC 3.2.1.-) (Muramidase FlgJ),PERI,,P75942,flgJ,afdb,,,,,,,,,AF-P75942-F1-model_v6.cif,AlphaFold model
 rzpD,protein,Prophage Rz endopeptidase RzpD (EC 3.4.-.-),CYTO,,P75719,rzpD,afdb,,,,,,,,,AF-P75719-F1-model_v6.cif,AlphaFold model
 acrE,protein,Multidrug export protein AcrE (Acriflavine resistance protein E) (Protein EnvC),IM,,P24180,acrE,afdb,,,,,,,,,AF-P24180-F1-model_v6.cif,AlphaFold model
@@ -3295,14 +3295,14 @@ yegI,protein,Protein kinase YegI (EC 2.7.-.-),CYTO,,P76393,yegI,afdb,,,,,,,,,AF-
 clsB,protein,Cardiolipin synthase B (CL synthase) (EC 2.7.8.-),IM,,P0AA84,clsB,afdb,,,,,,,,,AF-P0AA84-F1-model_v6.cif,AlphaFold model
 araF,protein,L-arabinose-binding periplasmic protein (ABP),PERI,,P02924,araF,pdb,8abp,A,1.00,1.49,X-ray diffraction,,,,8abp-assembly1.cif.gz,assembly 1
 paaG,protein,"1,2-epoxyphenylacetyl-CoA isomerase (EC 5.3.3.18)",CYTO,,P77467,paaG,pdb,4fzw,C,1.00,2.55,X-ray diffraction,,,,4fzw-assembly1.cif.gz,assembly 1
-frlD,protein,Fructoselysine 6-kinase (EC 2.7.1.218),CYTO,,P45543,frlD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P45543-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+frlD,protein,Fructoselysine 6-kinase (EC 2.7.1.218),CYTO,,P45543,frlD,afdb,,,,,,,,,AF-P45543-F1-model_v6.cif,AlphaFold model
 adiC,protein,Arginine/agmatine antiporter,IM,,P60061,adiC,pdb,7o82,A,1.00,1.69,X-ray diffraction,,,,7o82-assembly1.cif.gz,assembly 1
-sgcC,protein,Putative permease IIC component (Putative PTS system EIIC component),IM,,P39365,sgcC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P39365-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+sgcC,protein,Putative permease IIC component (Putative PTS system EIIC component),IM,,P39365,sgcC,afdb,,,,,,,,,AF-P39365-F1-model_v6.cif,AlphaFold model
 lacY,protein,Lactose permease (Lactose-proton symport),IM,,P02920,lacY,pdb,9xou,G,1.00,2.5,Electron Microscopy,,,,9xou-assembly1.cif.gz,assembly 1
 otnC,protein,3-oxo-tetronate 4-phosphate decarboxylase (EC 4.1.1.104),CYTO,,Q46890,otnC,pdb,6vop,A,1.00,2.65,X-ray diffraction,,,,6vop-assembly1.cif.gz,assembly 1
 ycaC,protein,Probable hydrolase YcaC (EC 4.-.-.-),CYTO,,P21367,ycaC,pdb,1yac,A,1.00,1.8,X-ray diffraction,,,,1yac-assembly1.cif.gz,assembly 1
-yahC,protein,Uncharacterized protein YahC,IM,,P77219,yahC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77219-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-yhcC,protein,Protein YhcC,CYTO,,P0ADW6,yhcC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P0ADW6-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+yahC,protein,Uncharacterized protein YahC,IM,,P77219,yahC,afdb,,,,,,,,,AF-P77219-F1-model_v6.cif,AlphaFold model
+yhcC,protein,Protein YhcC,CYTO,,P0ADW6,yhcC,afdb,,,,,,,,,AF-P0ADW6-F1-model_v6.cif,AlphaFold model
 thiE,protein,Thiamine-phosphate synthase (TP synthase) (TPS) (EC 2.5.1.3) (Thiamine-phosphate pyrophosphorylase) (TMP pyrophosphorylase) (TMP-PPase),CYTO,,P30137,thiE,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P30137-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
 ydiQ,protein,Putative electron transfer flavoprotein subunit YdiQ,CYTO,,P76201,ydiQ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76201-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
 fixC,protein,Protein FixC,CYTO,,P68644,fixC,afdb,,,,,,,,,AF-P68644-F1-model_v6.cif,AlphaFold model
@@ -3434,9 +3434,9 @@ yeiL,protein,Regulatory protein YeiL,CYTO,,P0A9E9,yeiL,afdb,,,,,,,,,,"error: HTT
 yhbO,protein,Protein/nucleic acid deglycase 2 (EC 3.1.2.-) (EC 3.5.1.-) (EC 3.5.1.124) (Maillard deglycase),CYTO,,P45470,yhbO,pdb,1oi4,A,1.00,2.03,X-ray diffraction,,,,1oi4-assembly1.cif.gz,assembly 1
 csgF,protein,Curli production assembly/transport component CsgF,OM,,P0AE98,csgF,pdb,6lqh,a,1.00,2.94,Electron Microscopy,,,,6lqh-assembly1.cif.gz,assembly 1
 tfaQ,protein,Prophage tail fiber assembly protein homolog TfaQ (Tail fiber assembly protein homolog from lambdoid prophage Qin),CYTO,,P76155,tfaQ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P76155-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-tfaR,protein,Prophage tail fiber assembly protein homolog TfaR (Tail fiber assembly protein homolog from lambdoid prophage Rac),CYTO,,P77163,tfaR,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77163-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+tfaR,protein,Prophage tail fiber assembly protein homolog TfaR (Tail fiber assembly protein homolog from lambdoid prophage Rac),CYTO,,P77163,tfaR,afdb,,,,,,,,,AF-P77163-F1-model_v6.cif,AlphaFold model
 paaI,protein,Acyl-coenzyme A thioesterase PaaI (EC 3.1.2.-) (Phenylacetic acid degradation protein PaaI),CYTO,,P76084,paaI,pdb,1psu,A,1.00,2.2,X-ray diffraction,,,,1psu-assembly1.cif.gz,assembly 1
-frwC,protein,Fructose-like permease IIC component 2 (PTS system fructose-like EIIC component 2),IM,,P32672,frwC,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P32672-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+frwC,protein,Fructose-like permease IIC component 2 (PTS system fructose-like EIIC component 2),IM,,P32672,frwC,afdb,,,,,,,,,AF-P32672-F1-model_v6.cif,AlphaFold model
 ydcT,protein,Uncharacterized ABC transporter ATP-binding protein YdcT,CYTO,,P77795,ydcT,afdb,,,,,,,,,AF-P77795-F1-model_v6.cif,AlphaFold model
 yehA,protein,Uncharacterized fimbrial-like protein YehA,CYTO,,P33340,yehA,afdb,,,,,,best PDB 9n4i covers only 53%,,,AF-P33340-F1-model_v6.cif,AlphaFold model
 hokB,protein,Toxic protein HokB,IM,,P77494,hokB,afdb,,,,,,,,,AF-P77494-F1-model_v6.cif,AlphaFold model
@@ -3566,14 +3566,14 @@ ypdI,protein,Probable lipoprotein YpdI,IM,,O32528,ypdI,afdb,,,,,,,,,AF-O32528-F1
 ybgD,protein,Uncharacterized fimbrial-like protein YbgD,EXT,,P37909,ybgD,afdb,,,,,,,,,AF-P37909-F1-model_v6.cif,AlphaFold model
 ybiI,protein,Uncharacterized protein YbiI,CYTO,,P41039,ybiI,pdb,2kgo,A,1.00,,Solution NMR,,,,2kgo-assembly1.cif.gz,assembly 1
 phnI,protein,Alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnI (RPnTP synthase subunit PhnI) (EC 2.7.8.37) (Ribose 1-methylphosphonate 5-triphosphate synthase nucleosidase subunit),CYTO,,P16687,phnI,pdb,4xb6,C,1.00,1.7,X-ray diffraction,,,,4xb6-assembly1.cif.gz,assembly 1
-ycjS,protein,D-glucoside 3-dehydrogenase (EC 1.1.1.-),CYTO,,P77503,ycjS,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77503-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+ycjS,protein,D-glucoside 3-dehydrogenase (EC 1.1.1.-),CYTO,,P77503,ycjS,afdb,,,,,,,,,AF-P77503-F1-model_v6.cif,AlphaFold model
 frwD,protein,PTS system fructose-like EIIB component 3 (EC 2.7.1.202) (Fructose-like phosphotransferase enzyme IIB component 3),CYTO,,P32676,frwD,pdb,4tn5,A,1.00,2.285,X-ray diffraction,,,,4tn5-assembly1.cif.gz,assembly 1
-cheB,protein,Protein-glutamate methylesterase/protein-glutamine glutaminase (EC 3.1.1.61) (EC 3.5.1.44) (Chemotaxis response regulator protein-glutamate methylesterase/glutamine deamidase) (Methyl-accepting chemotaxis proteins-specific methylesterase/deamidase) (MCP-specific methylesterase/deamidase),CYTO,,P07330,cheB,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P07330-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-phnD,protein,Phosphonates-binding periplasmic protein,PERI,,P16682,phnD,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P16682-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+cheB,protein,Protein-glutamate methylesterase/protein-glutamine glutaminase (EC 3.1.1.61) (EC 3.5.1.44) (Chemotaxis response regulator protein-glutamate methylesterase/glutamine deamidase) (Methyl-accepting chemotaxis proteins-specific methylesterase/deamidase) (MCP-specific methylesterase/deamidase),CYTO,,P07330,cheB,afdb,,,,,,,,,AF-P07330-F1-model_v6.cif,AlphaFold model
+phnD,protein,Phosphonates-binding periplasmic protein,PERI,,P16682,phnD,afdb,,,,,,,,,AF-P16682-F1-model_v6.cif,AlphaFold model
 glaH,protein,Glutarate 2-hydroxylase (G-2-H) (EC 1.14.11.64) (Carbon starvation induced protein D),CYTO,,P76621,glaH,pdb,6gpe,A,1.00,2.2,X-ray diffraction,,,,6gpe-assembly1.cif.gz,assembly 1
-rhaT,protein,L-rhamnose-proton symporter (L-rhamnose-H(+) transport protein),IM,,P27125,rhaT,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P27125-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-ybeQ,protein,Sel1-repeat-containing protein YbeQ,CYTO,,P77234,ybeQ,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P77234-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
-rem,protein,Uncharacterized protein Rem,CYTO,,P07010,rem,afdb,,,,,,,,,,"error: HTTPSConnectionPool(host='alphafold.ebi.ac.uk', port=443): Max retries exceeded with url: /files/AF-P07010-F1-model_v6.cif (Caused by ResponseError('too many 429 error responses'))"
+rhaT,protein,L-rhamnose-proton symporter (L-rhamnose-H(+) transport protein),IM,,P27125,rhaT,afdb,,,,,,,,,AF-P27125-F1-model_v6.cif,AlphaFold model
+ybeQ,protein,Sel1-repeat-containing protein YbeQ,CYTO,,P77234,ybeQ,afdb,,,,,,,,,AF-P77234-F1-model_v6.cif,AlphaFold model
+rem,protein,Uncharacterized protein Rem,CYTO,,P07010,rem,afdb,,,,,,,,,AF-P07010-F1-model_v6.cif,AlphaFold model
 ydeR,protein,Uncharacterized fimbrial-like protein YdeR,EXT,,P77294,ydeR,afdb,,,,,,,,,AF-P77294-F1-model_v6.cif,AlphaFold model
 eutD,protein,Phosphate acetyltransferase EutD (EC 2.3.1.8) (Ethanolamine utilization protein EutD),CYTO,,P77218,eutD,pdb,1vmi,A,1.00,2.32,X-ray diffraction,,,,1vmi-assembly1.cif.gz,assembly 1
 ybhD,protein,Uncharacterized HTH-type transcriptional regulator YbhD,CYTO,,P52696,ybhD,afdb,,,,,,,,,AF-P52696-F1-model_v6.cif,AlphaFold model

@@ -505,20 +505,20 @@ yggX,protein,CYTO,7132,11.0,8,32.13,pdb,1yhd,1yhd-assembly1.cif.gz,
 gloA,protein,CYTO,2605,29.8,21,37.09,pdb,1f9z,1f9z-assembly1.cif.gz,
 zipA,protein,IM,118,656.5,50,133.07,pdb,9iue,9iue-assembly1.cif.gz,
 pheA,protein,CYTO,1783,43.1,32,53.06,afdb,,AF-P0A9J8-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-udk,protein,CYTO,,0.0,0,,afdb,,,no structure file
+udk,protein,CYTO,3151,24.4,17,31.67,afdb,,AF-P0A8F4-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mfd,protein,CYTO,588,130.0,80,69.41,pdb,2eyq,2eyq-assembly1.cif.gz,
-cpxR,protein,CYTO,,0.0,0,,afdb,,,no structure file
-metH,protein,CYTO,,0.0,0,,afdb,,,no structure file
+cpxR,protein,CYTO,2893,26.3,19,34.45,afdb,,AF-P0AE88-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+metH,protein,CYTO,559,136.0,80,64.47,afdb,,AF-P13009-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 gshA,protein,CYTO,1300,58.3,42,39.4,pdb,1va6,1va6-assembly1.cif.gz,
 uraA,protein,IM,1679,45.1,34,42.22,pdb,3qe7,3qe7-assembly1.cif.gz,
 purF,protein,CYTO,335,226.0,80,66.0,pdb,8w7d,8w7d-assembly1.cif.gz,
-dadA,protein,IM,,0.0,0,,afdb,,,no structure file
-yggE,protein,CYTO,,0.0,0,,afdb,,,no structure file
+dadA,protein,IM,1586,47.6,35,38.04,afdb,,AF-P0A6J5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yggE,protein,CYTO,2830,26.6,20,80.2,afdb,,AF-P0ADS6-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 def,protein,CYTO,3887,19.3,14,30.06,pdb,8ofe,8ofe-assembly1.cif.gz,
 yedD,protein,IM,5007,15.0,10,24.91,pdb,9fz5,9fz5-assembly1.cif.gz,
 udp,protein,CYTO,460,163.0,80,56.19,pdb,1rxy,1rxy-assembly1.cif.gz,
 selB,protein,CYTO,1083,68.9,51,79.47,pdb,5lzd,5lzd-assembly1.cif.gz,
-ftsK,protein,IM,,0.0,0,,afdb,,,no structure file
+ftsK,protein,IM,508,146.7,66,82.83,afdb,,AF-P46889-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 manY,protein,IM,898,82.9,62,66.11,pdb,7dyr,7dyr-assembly1.cif.gz,
 sstT,protein,IM,1712,43.5,33,43.88,afdb,,AF-P0AGE4-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 fdx,protein,CYTO,6027,12.3,9,25.55,pdb,1i7h,1i7h-assembly1.cif.gz,
@@ -784,22 +784,22 @@ spoT,protein,CYTO,472,79.3,57,49.65,afdb,,AF-P0AG24-F1-model_v6.cif,AlphaFold mo
 pstS,protein,PERI,1011,37.0,27,38.6,pdb,1ixh,1ixh-assembly1.cif.gz,
 mdoD,protein,PERI,298,125.5,80,65.02,pdb,8ip1,8ip1-assembly1.cif.gz,
 pnuC,protein,IM,1384,27.0,20,37.13,afdb,,AF-P0AFK2-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-lpoA,protein,OM,,0.0,0,,afdb,,,no structure file
+lpoA,protein,OM,513,72.8,47,79.33,afdb,,AF-P45464-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mltB,protein,OM,926,40.3,26,47.37,pdb,1qus,1qus-assembly1.cif.gz,
 murJ,protein,IM,674,55.3,42,40.4,pdb,11xy,11xy-assembly1.cif.gz,
-frsA,protein,CYTO,,0.0,0,,afdb,,,no structure file
+frsA,protein,CYTO,791,47.0,34,53.19,afdb,,AF-P04335-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 coaA,protein,CYTO,510,72.7,52,52.03,pdb,1esm,1esm-assembly1.cif.gz,
-ycfP,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ycfP,protein,CYTO,1741,21.2,15,27.58,afdb,,AF-P0A8E1-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 glpX,protein,CYTO,1029,35.9,27,35.03,pdb,3big,3big-assembly1.cif.gz,
 efeO,protein,PERI,448,82.3,58,73.07,pdb,7wgu,7wgu-assembly1.cif.gz,
 minE,protein,CYTO,1798,20.5,12,37.12,pdb,3r9j,3r9j-assembly1.cif.gz,
 sppA,protein,IM,137,268.9,80,63.47,pdb,3bf0,3bf0-assembly1.cif.gz,no hydrophobic belt found (structure may lack its membrane part); placed against the membrane
 yfcE,protein,CYTO,456,80.5,61,44.56,pdb,1su1,1su1-assembly1.cif.gz,
-pheP,protein,IM,,0.0,0,,afdb,,,no structure file
-ubiA,protein,IM,,0.0,0,,afdb,,,no structure file
+pheP,protein,IM,720,50.7,36,41.83,afdb,,AF-P24207-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ubiA,protein,IM,1121,32.5,24,42.5,afdb,,AF-P0AGK1-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mltA,protein,OM,901,40.4,28,42.93,pdb,2ae0,2ae0-assembly1.cif.gz,
 dnaB,protein,CYTO,116,314.3,80,87.96,pdb,9oa1,9oa1-assembly1.cif.gz,
-cyaA,protein,CYTO,,0.0,0,,afdb,,,no structure file
+cyaA,protein,CYTO,372,97.6,65,62.95,afdb,,AF-P00936-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hemY,protein,IM,798,45.2,33,105.19,afdb,,AF-P0ACB7-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 tcyJ,protein,PERI,1242,29.0,21,71.23,afdb,,AF-P0AEM9-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 gph,protein,CYTO,1316,27.4,20,41.98,afdb,,AF-P32662-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -1032,15 +1032,15 @@ yejG,protein,CYTO,1879,12.5,9,29.22,pdb,6bi6,6bi6-assembly1.cif.gz,
 yigL,protein,CYTO,789,29.7,22,34.59,afdb,,AF-P27848-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 dcd,protein,CYTO,367,63.7,48,37.73,pdb,1xs1,1xs1-assembly1.cif.gz,
 lipB,protein,CYTO,980,23.9,18,33.02,afdb,,AF-P60720-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-dnaG,protein,CYTO,,0.0,0,,afdb,,,no structure file
+dnaG,protein,CYTO,356,65.6,47,65.74,afdb,,AF-P0ABS5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 bolA,protein,CYTO,1945,12.0,9,43.11,pdb,2dhm,2dhm-assembly1.cif.gz,
-djlA,protein,IM,,0.0,0,,afdb,,,no structure file
+djlA,protein,IM,762,30.6,21,55.09,afdb,,AF-P31680-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 glpG,protein,IM,124,187.8,80,54.6,pdb,5mtf,5mtf-assembly1.cif.gz,
-acnA,protein,CYTO,,0.0,0,,afdb,,,no structure file
-leuD,protein,CYTO,,0.0,0,,afdb,,,no structure file
+acnA,protein,CYTO,238,97.7,74,50.24,afdb,,AF-P25516-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+leuD,protein,CYTO,1031,22.5,17,47.7,afdb,,AF-P30126-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hdhA,protein,CYTO,216,107.1,80,49.06,pdb,1fmc,1fmc-assembly1.cif.gz,
-cdsA,protein,IM,,0.0,0,,afdb,,,no structure file
-yffS,protein,CYTO,,0.0,0,,afdb,,,no structure file
+cdsA,protein,IM,735,31.5,24,34.45,afdb,,AF-P0ABG1-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yffS,protein,CYTO,777,29.8,18,40.76,afdb,,AF-P76550-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 cydC,protein,IM,367,62.9,48,74.32,pdb,7zdt,7zdt-assembly1.cif.gz,
 glnE,protein,CYTO,212,108.4,78,74.33,afdb,,AF-P30870-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mrdA,protein,IM,324,70.9,41,77.67,pdb,8tj3,8tj3-assembly1.cif.gz,
@@ -1251,16 +1251,16 @@ deoA,protein,CYTO,174,94.4,73,61.22,pdb,2tpt,2tpt-assembly1.cif.gz,
 smrB,protein,CYTO,784,21.0,3,32.72,pdb,7qgn,7qgn-assembly1.cif.gz,
 amiB,protein,PERI,343,48.0,29,80.96,afdb,,AF-P26365-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 panZ,protein,CYTO,283,58.0,43,60.67,pdb,5ls7,5ls7-assembly1.cif.gz,
-truC,protein,CYTO,,0.0,0,,afdb,,,no structure file
+truC,protein,CYTO,553,29.7,21,33.7,afdb,,AF-P0AA41-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ynhF,protein,IM,2721,6.0,5,52.95,pdb,9rzv,9rzv-assembly1.cif.gz,
 rsmD,protein,CYTO,745,21.7,15,27.51,pdb,2fpo,2fpo-assembly1.cif.gz,
 gstA,protein,CYTO,353,45.7,32,33.81,pdb,1n2a,1n2a-assembly1.cif.gz,
-yhiI,protein,CYTO,,0.0,0,,afdb,,,no structure file
-ygdQ,protein,IM,,0.0,0,,afdb,,,no structure file
+yhiI,protein,CYTO,413,38.8,30,102.07,afdb,,AF-P37626-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ygdQ,protein,IM,613,26.2,19,39.51,afdb,,AF-P67127-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 sbcC,protein,CYTO,68,237.4,62,54.33,pdb,7yzo,7yzo-assembly1.cif.gz,
-ycfS,protein,PERI,,0.0,0,,afdb,,,no structure file
-yeiR,protein,CYTO,,0.0,0,,afdb,,,no structure file
-dcm,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ycfS,protein,PERI,461,34.6,25,92.31,afdb,,AF-P75954-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yeiR,protein,CYTO,442,36.1,26,37.34,afdb,,AF-P33030-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+dcm,protein,CYTO,298,53.5,37,49.85,afdb,,AF-P0AED9-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 lasT,protein,CYTO,630,25.3,19,58.35,afdb,,AF-P37005-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ispE,protein,CYTO,513,30.9,24,36.61,pdb,8qco,8qco-assembly1.cif.gz,
 yegD,protein,CYTO,321,49.4,38,45.54,afdb,,AF-P36928-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -1449,16 +1449,16 @@ yjbB,protein,IM,192,59.5,44,66.2,afdb,,AF-P0AF43-F1-model_v6.cif,AlphaFold monom
 trpR,protein,CYTO,462,24.7,17,35.62,pdb,6eni,6eni-assembly1.cif.gz,
 metAS,protein,CYTO,159,71.5,48,43.58,pdb,7cbe,7cbe-assembly1.cif.gz,
 yeaQ,protein,IM,1309,8.7,7,24.25,afdb,,AF-P64485-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-ulaR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ulaR,protein,CYTO,411,27.6,21,44.37,afdb,,AF-P0A9W0-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 pliG,protein,PERI,761,14.9,16,27.93,pdb,4g9s,4g9s-assembly1.cif.gz,could not identify target chains; kept all chains
-trmO,protein,CYTO,,0.0,0,,afdb,,,no structure file
+trmO,protein,CYTO,430,26.4,20,35.55,afdb,,AF-P28634-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 glpE,protein,CYTO,934,12.1,9,23.49,pdb,1gmx,1gmx-assembly1.cif.gz,
-ypfM,protein,CYTO,,0.0,0,,afdb,,,no structure file
-perM,protein,IM,,0.0,0,,afdb,,,no structure file
-ydcR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ypfM,protein,CYTO,4679,2.4,2,18.36,afdb,,AF-A5A621-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+perM,protein,IM,287,39.2,29,51.92,afdb,,AF-P0AFI9-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ydcR,protein,CYTO,213,52.8,39,45.12,afdb,,AF-P77730-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 msrA,protein,CYTO,482,23.3,17,34.52,pdb,7ot4,7ot4-assembly1.cif.gz,
 mntR,protein,CYTO,318,35.3,21,40.51,pdb,2h09,2h09-assembly1.cif.gz,
-hxpA,protein,CYTO,,0.0,0,,afdb,,,no structure file
+hxpA,protein,CYTO,488,23.0,18,33.56,afdb,,AF-P77625-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ycjF,protein,IM,284,39.4,28,62.52,afdb,,AF-P0A8R7-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 selO,protein,CYTO,205,54.4,39,41.6,pdb,6lna,6lna-assembly1.cif.gz,
 fiu,protein,OM,136,82.0,55,51.57,pdb,6bpn,6bpn-assembly1.cif.gz,
@@ -1633,13 +1633,13 @@ elaB,protein,IM,738,11.3,7,46.51,afdb,,AF-P0AEH5-F1-model_v6.cif,AlphaFold monom
 ynaI,protein,IM,31,271.3,80,78.17,pdb,9h95,9h95-assembly1.cif.gz,
 mngR,protein,CYTO,292,28.3,20,46.48,afdb,,AF-P13669-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 rimJ,protein,CYTO,362,22.7,16,35.45,afdb,,AF-P0A948-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-ygaZ,protein,IM,,0.0,0,,afdb,,,no structure file
+ygaZ,protein,IM,314,26.1,20,57.46,afdb,,AF-P76630-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 treR,protein,CYTO,118,69.1,42,43.39,pdb,4xxh,4xxh-assembly1.cif.gz,
-fumD,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yoaF,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yrdB,protein,CYTO,,0.0,0,,afdb,,,no structure file
-livM,protein,IM,,0.0,0,,afdb,,,no structure file
-dcuR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+fumD,protein,CYTO,1033,7.9,6,29.45,afdb,,AF-P0ACX5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yoaF,protein,CYTO,911,8.9,7,80.33,afdb,,AF-P64493-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yrdB,protein,CYTO,814,10.0,7,23.35,afdb,,AF-P45795-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+livM,protein,IM,176,46.3,34,52.62,afdb,,AF-P22729-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+dcuR,protein,CYTO,296,27.5,19,41.01,afdb,,AF-P0AD01-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 greB,protein,CYTO,439,18.5,13,42.5,pdb,2p4v,2p4v-assembly1.cif.gz,
 betA,protein,IM,131,61.9,46,39.59,afdb,,AF-P17444-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yiiS,protein,CYTO,750,10.8,9,52.04,pdb,2k3i,2k3i-assembly1.cif.gz,
@@ -1824,16 +1824,16 @@ flgE,protein,EXT,138,42.0,34,85.94,afdb,,AF-P75937-F1-model_v6.cif,AlphaFold mon
 glrR,protein,CYTO,118,49.1,36,50.14,afdb,,AF-P0AFU4-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 pepE,protein,CYTO,236,24.6,19,36.62,afdb,,AF-P0A7C6-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 puuA,protein,CYTO,109,53.2,39,46.23,afdb,,AF-P78061-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-etk,protein,IM,,0.0,0,,afdb,,,no structure file
-drpB,protein,IM,,0.0,0,,afdb,,,no structure file
+etk,protein,IM,71,81.2,57,102.08,afdb,,AF-P38134-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+drpB,protein,IM,509,11.3,7,45.61,afdb,,AF-P76334-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 lpxH,protein,CYTO,214,26.9,18,37.91,pdb,5wly,5wly-assembly1.cif.gz,
-ymiA,protein,IM,,0.0,0,,afdb,,,no structure file
+ymiA,protein,IM,1077,5.3,4,50.74,afdb,,AF-P0CB62-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 nudG,protein,CYTO,381,15.0,12,33.06,pdb,2rrk,2rrk-assembly1.cif.gz,
 msyB,protein,CYTO,402,14.3,10,32.73,pdb,8imq,8imq-assembly1.cif.gz,
 rsd,protein,CYTO,314,18.2,13,36.35,pdb,2p7v,2p7v-assembly1.cif.gz,
-sapC,protein,IM,,0.0,0,,afdb,,,no structure file
-ygeA,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yjjU,protein,CYTO,,0.0,0,,afdb,,,no structure file
+sapC,protein,IM,181,31.5,25,57.94,afdb,,AF-P0AGH5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ygeA,protein,CYTO,226,25.2,19,33.39,afdb,,AF-P03813-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yjjU,protein,CYTO,143,39.8,26,65.65,afdb,,AF-P39407-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ybgE,protein,CYTO,520,10.9,8,30.15,afdb,,AF-P0AAV0-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ygbI,protein,CYTO,207,27.4,21,41.47,afdb,,AF-P52598-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ftsL,protein,IM,416,13.6,7,58.97,pdb,8hhf,8hhf-assembly1.cif.gz,
@@ -1985,17 +1985,17 @@ yeeA,protein,IM,108,40.0,29,56.13,afdb,,AF-P33011-F1-model_v6.cif,AlphaFold mono
 gltK,protein,IM,173,24.9,19,43.57,afdb,,AF-P0AER5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 narX,protein,IM,64,67.1,47,136.77,afdb,,AF-P0AFA2-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hicB,protein,CYTO,140,30.5,23,44.72,pdb,6hpc,6hpc-assembly1.cif.gz,
-ypdB,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ypdB,protein,CYTO,148,28.7,20,41.98,afdb,,AF-P0AE39-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yjgR,protein,CYTO,78,54.3,40,45.09,pdb,11kk,11kk-assembly1.cif.gz,
-decR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+decR,protein,CYTO,243,17.4,13,37.73,afdb,,AF-P0ACJ5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 relE,protein,CYTO,377,11.2,8,24.24,pdb,4fxi,4fxi-assembly1.cif.gz,
 flhD,protein,CYTO,158,26.6,15,31.31,pdb,1g8e,1g8e-assembly1.cif.gz,
-trpGD,protein,CYTO,,0.0,0,,afdb,,,no structure file
-malM,protein,PERI,,0.0,0,,afdb,,,no structure file
-nfi,protein,CYTO,,0.0,0,,afdb,,,no structure file
-lplT,protein,IM,,0.0,0,,afdb,,,no structure file
+trpGD,protein,CYTO,74,56.9,44,51.4,afdb,,AF-P00904-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+malM,protein,PERI,131,31.9,21,86.4,afdb,,AF-P03841-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+nfi,protein,CYTO,169,24.7,19,32.86,afdb,,AF-P68739-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+lplT,protein,IM,100,41.7,33,35.21,afdb,,AF-P39196-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 btsR,protein,CYTO,152,27.4,20,42.35,afdb,,AF-P0AFT5-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-hprR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+hprR,protein,CYTO,166,25.0,18,36.45,afdb,,AF-P76340-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ampE,protein,IM,129,32.1,24,38.88,afdb,,AF-P0AE14-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 btuF,protein,PERI,141,29.4,19,34.48,pdb,5m29,5m29-assembly1.cif.gz,
 mdtA,protein,IM,93,44.5,30,82.82,afdb,,AF-P76397-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2139,11 +2139,11 @@ potG,protein,IM,75,41.9,30,45.74,afdb,,AF-P31134-F1-model_v6.cif,AlphaFold monom
 mcrA,protein,CYTO,50,62.8,47,67.38,pdb,6ghc,6ghc-assembly1.cif.gz,
 aaaT,protein,CYTO,167,18.8,14,29.45,afdb,,AF-P46854-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ymgF,protein,IM,379,8.3,6,32.91,afdb,,AF-P58034-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-ogt,protein,CYTO,,0.0,0,,afdb,,,no structure file
-hypF,protein,CYTO,,0.0,0,,afdb,,,no structure file
-fetB,protein,IM,,0.0,0,,afdb,,,no structure file
-yidZ,protein,CYTO,,0.0,0,,afdb,,,no structure file
-gfcE,protein,OM,,0.0,0,,afdb,,,no structure file
+ogt,protein,CYTO,163,19.2,14,28.94,afdb,,AF-P0AFH0-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+hypF,protein,CYTO,38,82.1,62,57.5,afdb,,AF-P30131-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+fetB,protein,IM,110,28.2,21,40.79,afdb,,AF-P77307-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yidZ,protein,CYTO,84,36.9,26,47.73,afdb,,AF-P31463-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+gfcE,protein,OM,74,41.7,32,85.39,afdb,,AF-P0A932-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yhjR,protein,CYTO,220,14.0,7,39.82,pdb,6yb3,6yb3-assembly1.cif.gz,
 yjcB,protein,CYTO,299,10.3,7,40.71,afdb,,AF-P32700-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 talA,protein,CYTO,86,35.7,26,35.66,afdb,,AF-P0A867-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2298,12 +2298,12 @@ arsB,protein,IM,48,45.5,36,37.35,afdb,,AF-P0AB93-F1-model_v6.cif,AlphaFold monom
 nanQ,protein,CYTO,128,17.0,13,26.35,afdb,,AF-P45424-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yjiR,protein,CYTO,41,53.0,39,49.53,afdb,,AF-P39389-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hisQ,protein,IM,88,24.6,19,41.3,afdb,,AF-P52094-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-yjaH,protein,CYTO,,0.0,0,,afdb,,,no structure file
-aaeA,protein,IM,,0.0,0,,afdb,,,no structure file
-insQ,protein,CYTO,,0.0,0,,afdb,,,no structure file
-fadE,protein,CYTO,,0.0,0,,afdb,,,no structure file
-nimR,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yhjC,protein,CYTO,,0.0,0,,afdb,,,no structure file
+yjaH,protein,CYTO,82,26.3,19,72.43,afdb,,AF-P32681-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+aaeA,protein,IM,62,34.8,26,81.83,afdb,,AF-P46482-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+insQ,protein,CYTO,47,45.7,32,47.59,afdb,,AF-P76102-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+fadE,protein,CYTO,24,89.2,68,70.32,afdb,,AF-Q47146-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+nimR,protein,CYTO,70,30.6,22,37.89,afdb,,AF-P76241-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yhjC,protein,CYTO,64,33.3,25,45.66,afdb,,AF-P37641-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 kefB,protein,IM,32,66.4,48,59.29,afdb,,AF-P45522-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 viaA,protein,CYTO,38,55.9,40,100.43,afdb,,AF-P0ADN0-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hisM,protein,IM,79,26.9,19,41.78,afdb,,AF-P0AEU3-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2459,15 +2459,15 @@ slp,protein,OM,69,21.0,14,52.89,afdb,,AF-P37194-F1-model_v6.cif,AlphaFold monome
 kefG,protein,IM,69,21.0,15,30.38,afdb,,AF-P0A756-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 recE,protein,CYTO,15,96.4,58,86.97,afdb,,AF-P15032-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 murP,protein,IM,29,49.8,37,51.65,afdb,,AF-P77272-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-gntU,protein,IM,,0.0,0,,afdb,,,no structure file
-yccJ,protein,CYTO,,0.0,0,,afdb,,,no structure file
-umuC,protein,CYTO,,0.0,0,,afdb,,,no structure file
-bssS,protein,CYTO,,0.0,0,,afdb,,,no structure file
+gntU,protein,IM,31,46.4,37,40.02,afdb,,AF-P0AC96-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yccJ,protein,CYTO,168,8.5,6,25.52,afdb,,AF-P0AB14-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+umuC,protein,CYTO,30,47.7,35,47.46,afdb,,AF-P04152-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+bssS,protein,CYTO,148,9.7,7,30.31,afdb,,AF-P0AB33-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 malF,protein,IM,25,57.0,41,65.18,pdb,3rlf,3rlf-assembly1.cif.gz,
-torZ,protein,PERI,,0.0,0,,afdb,,,no structure file
+torZ,protein,PERI,16,89.0,64,64.92,afdb,,AF-P46923-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 vsr,protein,CYTO,79,18.0,13,32.45,pdb,1cw0,1cw0-assembly1.cif.gz,
 marR,protein,CYTO,44,32.1,22,34.48,pdb,4jba,4jba-assembly1.cif.gz,
-flgM,protein,CYTO,,0.0,0,,afdb,,,no structure file
+flgM,protein,CYTO,136,10.3,6,49.13,afdb,,AF-P0AEM4-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yafP,protein,CYTO,80,17.6,12,30.27,afdb,,AF-Q47158-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 modB,protein,IM,56,24.9,19,40.41,afdb,,AF-P0AF01-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ycaL,protein,IM,52,26.7,19,47.77,afdb,,AF-P43674-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2604,16 +2604,16 @@ alkA,protein,CYTO,32,31.4,24,37.19,pdb,1mpg,1mpg-assembly1.cif.gz,
 bcsA,protein,IM,10,99.8,66,76.03,pdb,9fnn,9fnn-assembly1.cif.gz,
 ygbE,protein,IM,83,12.0,9,56.33,afdb,,AF-P46141-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 xylA,protein,CYTO,20,49.7,37,57.19,afdb,,AF-P00944-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-potH,protein,IM,,0.0,0,,afdb,,,no structure file
+potH,protein,IM,28,35.5,26,75.28,afdb,,AF-P31135-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 cheZ,protein,CYTO,20,48.0,30,73.83,pdb,1kmi,1kmi-assembly1.cif.gz,
 tqsA,protein,IM,5,187.7,80,62.83,pdb,7nb6,7nb6-assembly1.cif.gz,
-yafO,protein,CYTO,,0.0,0,,afdb,,,no structure file
+yafO,protein,CYTO,63,15.5,11,26.64,afdb,,AF-Q47157-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 gcl,protein,CYTO,4,258.9,80,62.21,pdb,8i08,8i08-assembly1.cif.gz,
-hcaD,protein,CYTO,,0.0,0,,afdb,,,no structure file
+hcaD,protein,CYTO,22,44.0,33,41.34,afdb,,AF-P77650-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 nrdI,protein,CYTO,32,30.7,22,55.76,pdb,3n3a,3n3a-assembly1.cif.gz,
-lpxP,protein,IM,,0.0,0,,afdb,,,no structure file
-yoaK,protein,IM,,0.0,0,,afdb,,,no structure file
-caiF,protein,CYTO,,0.0,0,,afdb,,,no structure file
+lpxP,protein,IM,27,35.5,26,38.51,afdb,,AF-P0ACV2-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yoaK,protein,IM,277,3.5,3,30.1,afdb,,AF-C1P602-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+caiF,protein,CYTO,62,15.4,9,39.59,afdb,,AF-P0AE58-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yqeI,protein,CYTO,31,30.9,20,52.97,afdb,,AF-Q46942-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 dmsC,protein,IM,31,30.8,24,41.51,afdb,,AF-P18777-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yfeC,protein,CYTO,75,12.7,8,41.32,afdb,,AF-P0AD37-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2741,12 +2741,12 @@ yfjS,protein,IM,41,16.7,11,73.39,afdb,,AF-O52982-F1-model_v6.cif,AlphaFold monom
 yieL,protein,CYTO,16,42.8,31,75.43,afdb,,AF-P31471-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ygbA,protein,CYTO,49,13.9,10,42.27,afdb,,AF-P25728-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 gsiC,protein,IM,20,34.1,25,50.7,afdb,,AF-P75798-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-chbC,protein,IM,,0.0,0,,afdb,,,no structure file
-sgcE,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yaaJ,protein,IM,,0.0,0,,afdb,,,no structure file
-yeaG,protein,CYTO,,0.0,0,,afdb,,,no structure file
-fixB,protein,CYTO,,0.0,0,,afdb,,,no structure file
-dicC,protein,CYTO,,0.0,0,,afdb,,,no structure file
+chbC,protein,IM,14,48.3,38,50.63,afdb,,AF-P17334-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+sgcE,protein,CYTO,29,23.2,18,28.15,afdb,,AF-P39362-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yaaJ,protein,IM,13,51.7,39,40.03,afdb,,AF-P30143-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yeaG,protein,CYTO,9,74.5,54,72.58,afdb,,AF-P0ACY3-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+fixB,protein,CYTO,20,33.5,26,42.75,afdb,,AF-P31574-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+dicC,protein,CYTO,78,8.6,6,34.33,afdb,,AF-P06965-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 pheM,protein,CYTO,,0.0,0,,none,,,no structure file
 yghW,protein,CYTO,61,10.9,8,26.38,afdb,,AF-P64574-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yfiR,protein,PERI,35,19.0,14,65.46,afdb,,AF-P64548-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -2877,15 +2877,15 @@ yncL,protein,IM,137,3.5,3,25.66,afdb,,AF-A5A615-F1-model_v6.cif,AlphaFold monome
 oxc,protein,CYTO,2,242.3,80,60.34,pdb,2q28,2q28-assembly1.cif.gz,
 ybjC,protein,CYTO,46,10.5,8,63.69,afdb,,AF-P46119-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ybfC,protein,CYTO,22,22.0,15,63.39,afdb,,AF-P28915-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-rtcR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+rtcR,protein,CYTO,8,60.3,44,78.44,afdb,,AF-P38035-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yhfG,protein,CYTO,73,6.6,4,26.99,pdb,5jff,5jff-assembly1.cif.gz,
 yegP,protein,CYTO,40,12.0,10,28.53,pdb,2k8e,2k8e-assembly1.cif.gz,
-ydeI,protein,CYTO,,0.0,0,,afdb,,,no structure file
-ecpD,protein,EXT,,0.0,0,,afdb,,,no structure file
-abrB,protein,IM,,0.0,0,,afdb,,,no structure file
-nanS,protein,PERI,,0.0,0,,afdb,,,no structure file
+ydeI,protein,CYTO,34,14.1,10,82.22,afdb,,AF-P31130-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ecpD,protein,EXT,8,60.0,45,92.58,afdb,,AF-P77694-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+abrB,protein,IM,13,36.9,29,39.2,afdb,,AF-P75747-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+nanS,protein,PERI,13,36.9,27,33.6,afdb,,AF-P39370-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mhpC,protein,CYTO,8,63.9,48,45.88,pdb,1u2e,1u2e-assembly1.cif.gz,
-yncJ,protein,CYTO,,0.0,0,,afdb,,,no structure file
+yncJ,protein,CYTO,55,8.7,6,55.62,afdb,,AF-P64459-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 thiH,protein,CYTO,11,43.3,31,35.36,afdb,,AF-P30140-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 torI,protein,CYTO,62,7.7,6,22.24,pdb,1z4h,1z4h-assembly1.cif.gz,
 ariR,protein,CYTO,24,19.4,10,26.52,pdb,2oxl,2oxl-assembly1.cif.gz,
@@ -3021,12 +3021,12 @@ csgG,protein,IM,1,275.0,80,63.87,pdb,6lqh,6lqh-assembly1.cif.gz,
 yhcO,protein,CYTO,31,10.8,8,23.43,afdb,,AF-P64616-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 mdtF,protein,IM,1,334.6,80,72.71,pdb,9lyj,9lyj-assembly1.cif.gz,
 cspF,protein,CYTO,44,7.6,6,22.33,afdb,,AF-P0A976-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
-ugpA,protein,IM,,0.0,0,,afdb,,,no structure file
-ygcP,protein,CYTO,,0.0,0,,afdb,,,no structure file
-yceJ,protein,IM,,0.0,0,,afdb,,,no structure file
-rcsA,protein,CYTO,,0.0,0,,afdb,,,no structure file
-gfcC,protein,CYTO,,0.0,0,,afdb,,,no structure file
-xdhA,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ugpA,protein,IM,10,33.3,24,51.7,afdb,,AF-P10905-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ygcP,protein,CYTO,16,20.8,16,27.88,afdb,,AF-Q46906-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yceJ,protein,IM,16,20.7,16,38.6,afdb,,AF-P75925-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+rcsA,protein,CYTO,14,23.5,17,38.78,afdb,,AF-P0DMC9-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+gfcC,protein,CYTO,12,27.3,20,78.08,afdb,,AF-P75883-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+xdhA,protein,CYTO,4,81.3,63,57.42,afdb,,AF-Q46799-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 dgcM,protein,CYTO,7,46.5,33,51.95,afdb,,AF-P77302-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 fliZ,protein,CYTO,15,21.7,15,53.39,afdb,,AF-P52627-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ydcO,protein,IM,8,40.6,32,46.2,afdb,,AF-P76103-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -3158,13 +3158,13 @@ setC,protein,IM,5,43.5,31,40.23,afdb,,AF-P31436-F1-model_v6.cif,AlphaFold monome
 yjjZ,protein,CYTO,25,8.7,6,32.38,afdb,,AF-P55914-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 kdpB,protein,IM,3,72.2,57,63.64,pdb,9oc4,9oc4-assembly1.cif.gz,
 cbl,protein,CYTO,3,71.7,37,43.52,pdb,2fyi,2fyi-assembly1.cif.gz,
-ygcU,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ygcU,protein,CYTO,4,53.7,40,44.65,afdb,,AF-Q46911-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 gspD,protein,OM,0,1060.5,80,120.01,pdb,5wq7,5wq7-assembly1.cif.gz,
-nikB,protein,IM,,0.0,0,,afdb,,,no structure file
-ygfS,protein,CYTO,,0.0,0,,afdb,,,no structure file
-ebgC,protein,CYTO,,0.0,0,,afdb,,,no structure file
-ydjX,protein,IM,,0.0,0,,afdb,,,no structure file
-tdcA,protein,CYTO,,0.0,0,,afdb,,,no structure file
+nikB,protein,IM,6,35.2,26,50.29,afdb,,AF-P33591-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ygfS,protein,CYTO,12,17.5,13,36.7,afdb,,AF-Q46819-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ebgC,protein,CYTO,12,17.5,12,27.15,afdb,,AF-P0AC73-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ydjX,protein,IM,8,26.1,19,48.4,afdb,,AF-P76219-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+tdcA,protein,CYTO,6,34.5,25,44.09,afdb,,AF-P0ACQ7-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 flgJ,protein,PERI,6,34.5,21,45.74,afdb,,AF-P75942-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 rzpD,protein,CYTO,12,17.2,13,91.6,afdb,,AF-P75719-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 acrE,protein,IM,5,41.3,30,108.6,afdb,,AF-P24180-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -3295,14 +3295,14 @@ yegI,protein,CYTO,2,71.6,53,100.24,afdb,,AF-P76393-F1-model_v6.cif,AlphaFold mon
 clsB,protein,IM,3,47.6,33,94.55,afdb,,AF-P0AA84-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 araF,protein,PERI,4,35.5,25,37.97,pdb,8abp,8abp-assembly1.cif.gz,
 paaG,protein,CYTO,1,170.4,80,84.54,pdb,4fzw,4fzw-assembly1.cif.gz,
-frlD,protein,CYTO,,0.0,0,,afdb,,,no structure file
+frlD,protein,CYTO,5,28.3,22,31.55,afdb,,AF-P45543-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 adiC,protein,IM,2,93.7,73,53.98,pdb,7o82,7o82-assembly1.cif.gz,
-sgcC,protein,IM,,0.0,0,,afdb,,,no structure file
+sgcC,protein,IM,3,46.7,36,38.26,afdb,,AF-P39365-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 lacY,protein,IM,1,139.5,80,89.1,pdb,9xou,9xou-assembly1.cif.gz,
 otnC,protein,CYTO,2,92.9,69,44.29,pdb,6vop,6vop-assembly1.cif.gz,
 ycaC,protein,CYTO,1,184.8,80,50.43,pdb,1yac,1yac-assembly1.cif.gz,
-yahC,protein,IM,,0.0,0,,afdb,,,no structure file
-yhcC,protein,CYTO,,0.0,0,,afdb,,,no structure file
+yahC,protein,IM,8,17.3,14,42.92,afdb,,AF-P77219-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+yhcC,protein,CYTO,4,34.6,26,32.04,afdb,,AF-P0ADW6-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 thiE,protein,CYTO,,0.0,0,,afdb,,,no structure file
 ydiQ,protein,CYTO,,0.0,0,,afdb,,,no structure file
 fixC,protein,CYTO,3,45.7,36,50.57,afdb,,AF-P68644-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -3434,9 +3434,9 @@ yeiL,protein,CYTO,,0.0,0,,afdb,,,no structure file
 yhbO,protein,CYTO,2,37.7,30,46.51,pdb,1oi4,1oi4-assembly1.cif.gz,
 csgF,protein,OM,1,135.5,26,38.4,pdb,6lqh,6lqh-assembly1.cif.gz,
 tfaQ,protein,CYTO,,0.0,0,,afdb,,,no structure file
-tfaR,protein,CYTO,,0.0,0,,afdb,,,no structure file
+tfaR,protein,CYTO,4,21.3,16,66.46,afdb,,AF-P77163-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 paaI,protein,CYTO,2,29.7,22,40.35,pdb,1psu,1psu-assembly1.cif.gz,
-frwC,protein,IM,,0.0,0,,afdb,,,no structure file
+frwC,protein,IM,2,37.1,30,62.78,afdb,,AF-P32672-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ydcT,protein,CYTO,2,37.0,28,44.51,afdb,,AF-P77795-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 yehA,protein,CYTO,2,36.9,28,71.82,afdb,,AF-P33340-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 hokB,protein,IM,13,5.6,4,40.65,afdb,,AF-P77494-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
@@ -3566,14 +3566,14 @@ ypdI,protein,IM,4,10.2,6,70.39,afdb,,AF-O32528-F1-model_v6.cif,AlphaFold monomer
 ybgD,protein,EXT,2,19.8,15,80.28,afdb,,AF-P37909-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ybiI,protein,CYTO,4,9.8,7,33.75,pdb,2kgo,2kgo-assembly1.cif.gz,
 phnI,protein,CYTO,0,77.7,59,55.45,pdb,4xb6,4xb6-assembly1.cif.gz,
-ycjS,protein,CYTO,,0.0,0,,afdb,,,no structure file
+ycjS,protein,CYTO,1,38.7,29,43.0,afdb,,AF-P77503-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 frwD,protein,CYTO,2,25.3,19,33.72,pdb,4tn5,4tn5-assembly1.cif.gz,
-cheB,protein,CYTO,,0.0,0,,afdb,,,no structure file
-phnD,protein,PERI,,0.0,0,,afdb,,,no structure file
+cheB,protein,CYTO,1,37.5,29,37.23,afdb,,AF-P07330-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+phnD,protein,PERI,1,37.4,27,98.97,afdb,,AF-P16682-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 glaH,protein,CYTO,0,149.4,80,57.6,pdb,6gpe,6gpe-assembly1.cif.gz,
-rhaT,protein,IM,,0.0,0,,afdb,,,no structure file
-ybeQ,protein,CYTO,,0.0,0,,afdb,,,no structure file
-rem,protein,CYTO,,0.0,0,,afdb,,,no structure file
+rhaT,protein,IM,1,37.3,29,38.04,afdb,,AF-P27125-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+ybeQ,protein,CYTO,1,37.0,27,50.79,afdb,,AF-P77234-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
+rem,protein,CYTO,4,9.2,7,25.12,afdb,,AF-P07010-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 ydeR,protein,EXT,2,18.1,13,103.41,afdb,,AF-P77294-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
 eutD,protein,CYTO,0,72.1,55,53.24,pdb,1vmi,1vmi-assembly1.cif.gz,
 ybhD,protein,CYTO,1,36.1,25,49.88,afdb,,AF-P52696-F1-model_v6.cif,AlphaFold monomer: oligomeric state not modelled
